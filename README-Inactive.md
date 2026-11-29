@@ -12075,4 +12075,40 @@
 <tr><td>Sandoz</td><td>Associate Warehouse & Incoming Goods (m/w/d)</td><td>Holzkirchen +1</td><td>2026-11-28</td></tr>
 <tr><td>Telefonica</td><td>Verkäufer / Kundenberater (m/w/d) O2 Shop Dortmund</td><td>Dortmund</td><td>2026-11-28</td></tr>
 <tr><td>Rewe Group</td><td>Fachverkäufer Zoofachhandel Und Heimtierbedarf (m/w/d)</td><td>Hamburg</td><td>2026-11-28</td></tr>
+<tr><td>Essity AB</td><td>Praktikant (d/w/m)</td><td>Kostheim +1</td><td>2026-11-29</td></tr>
+<tr><td>John Deere</td><td>Praktikum Im Bereich Hr (m/w/d)</td><td>Mannheim</td><td>2026-11-29</td></tr>
+<tr><td>Brückner Group</td><td>Initiativbewerbung Student*in</td><td>Freilassing +1</td><td>2026-11-29</td></tr>
+<tr><td>caritas-nah-am-naechsten</td><td>Stellenbezeichnung: Praktikant Im Sozialpädagogischen Einführungsjahr Sej (m/w/d) Kinderhaus Farbenspiel</td><td>Munich</td><td>2026-11-29</td></tr>
+<tr><td>Allianz Technology SE</td><td>Trainee Im Versicherungsmanagement Am Standort Hannover (m/w/d)</td><td>Hannover +1</td><td>2026-11-29</td></tr>
+<tr><td>JPMorgan Chase</td><td>Asset Wealth Management Operations Legal Entity Management Associate</td><td>Newark</td><td>2026-11-29</td></tr>
+<tr><td>Mercedes-Benz</td><td>Werkstudent*in (sw-developer Data Campaigns For Automated Driving & Adas)</td><td>Stuttgart</td><td>2026-11-29</td></tr>
+<tr><td>KNAPP AG</td><td>Softwareentwickler:in Für Mobile Robotersysteme (m/w/d)</td><td>Unknown</td><td>2026-11-29</td></tr>
+<tr><td>KNAPP AG</td><td>Software Engineer - Multi-agent Path Finding &amp; Fleet Optimization (m/f/d)</td><td>Unknown</td><td>2026-11-29</td></tr>
+<tr><td>KNAPP AG</td><td>Sap Abap Developer (m/f/d)</td><td>Unknown</td><td>2026-11-29</td></tr>
+<tr><td>Jobgether</td><td>Welsh Language Specialist - Freelance Ai Trainer Project</td><td>Germany</td><td>2026-11-29</td></tr>
+<tr><td>Sesotec GmbH</td><td>Ki-applikationsingenieur / Ki-applikationstechniker (m/w/d)</td><td>SchöNberg</td><td>2026-11-29</td></tr>
+<tr><td>koerber</td><td>Werkstudent (m/w/d) Bi &amp; Analytics Hub - Business</td><td>Germany</td><td>2026-11-29</td></tr>
+<tr><td>Capco (Greenhouse/capco)</td><td>Copy Of Copy Of Business Analyst* – Capital Markets (middle & Back Office Operations)</td><td>Dusseldorf</td><td>2026-11-29</td></tr>
+<tr><td>Capco (Greenhouse/capco)</td><td>Copy Of Business Analyst* – Capital Markets (middle & Back Office Operations)</td><td>Munich</td><td>2026-11-29</td></tr>
+<tr><td>Allianz SE</td><td>Business Analyst Prozessmodellierung & Prozessorchestrierung (m/w/d)</td><td>UnterföHring (Bei MüNchen)</td><td>2026-11-29</td></tr>
+<tr><td>Allianz Technology SE</td><td>Business Analyst Prozessmodellierung &amp; Prozessorchestrierung (m/w/d)</td><td>Unknown</td><td>2026-11-29</td></tr>
+<tr><td>CGI</td><td>Business Analyst– Transport & Logistics (m/w/d)</td><td>Frankfurt Am Main</td><td>2026-11-29</td></tr>
+<tr><td>Marsh</td><td>Projektleitung (m/w/d) – Financial And Strategy Advisory</td><td>Munich</td><td>2026-11-29</td></tr>
+<tr><td>WTW (Willis Towers Watson)</td><td>Mathematiker (m/w/d) Betriebliche Altersversorgung Als Coach / Ausbilder (in Teilzeit)</td><td>Frankfurt Am Main</td><td>2026-11-29</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Kundendiensttechniker Mobiler Brandschutz (m/w/d)</td><td>Koeln +1</td><td>2026-11-29</td></tr>
+<tr><td>KION North America Corporation</td><td>Werkstatttechniker (m/w/d)</td><td>Hamburg</td><td>2026-11-29</td></tr>
+<tr><td>KONE ELEVATORS PTY</td><td>Mechatroniker, Elektroniker Als Servicetechniker M/w/d Für Das Reparaturgeschäft</td><td>Bochum +4</td><td>2026-11-29</td></tr>
+<tr><td>Schwarz Produktion</td><td>Techniker / Meister Instandhaltung & Mechanik (w/m/d)</td><td>ÜBach</td><td>2026-11-29</td></tr>
+<tr><td>Schwarz Produktion</td><td>Leiter Planung Instandhaltung & Arbeitsvorbereitung (w/m/d)</td><td>ÜBach</td><td>2026-11-29</td></tr>
+<tr><td>Bosch Rexroth</td><td>Kundendiensttechniker Raum Kempten (w/m/div.)</td><td>Kempten (AllgäU)</td><td>2026-11-29</td></tr>
+<tr><td>Nordex SE</td><td>Ausbildung Mechatroniker:in Für Dem Service An Windenergieanlagen (m/w/d) - Fehmarn 2027</td><td>Fehmarn +1</td><td>2026-11-29</td></tr>
+<tr><td>PENNY</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Munster</td><td>2026-11-29</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Cologne</td><td>2026-11-29</td></tr>
+<tr><td>OBI</td><td>Verkäufer Sanitär / Dusche / Bad (alle Geschlechter)</td><td>Nuremberg</td><td>2026-11-29</td></tr>
+<tr><td>OBI</td><td>Verkäufer Garten - Gartenbaustoffe (alle Geschlechter)</td><td>Wuppertal</td><td>2026-11-29</td></tr>
+<tr><td>Nestle SA</td><td>Verkäufer (m/w/d) In Sulzbach Mtz</td><td>Nuremberg</td><td>2026-11-29</td></tr>
+<tr><td>SIXT</td><td>Verkaufsberater / Kundenberater Autovermietung (m/w/d) Teilzeit</td><td>Dusseldorf</td><td>2026-11-29</td></tr>
+<tr><td>Fresenius Medical Care</td><td>Administrative Assistenz Im Fachbereich Erlös- Und Versorgungsmanagement (m/w)</td><td>Frankfurt Am Main</td><td>2026-11-29</td></tr>
+<tr><td>HENSOLDT Sensors GmbH</td><td>Teamassistenz Organisations- Und Programmmanagement (w/m/d)</td><td>Munich</td><td>2026-11-29</td></tr>
+<tr><td>Vestas</td><td>Hse Sales Specialist (m/f/d)</td><td>Hamburg +1</td><td>2026-11-29</td></tr>
 </table>
