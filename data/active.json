@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-29",
+ "asOf": "2026-11-30",
  "count": 793,
  "jobs": {
   "5e64fcd23a181943aaadbc04a26f6a71": {
@@ -962,6 +962,12 @@
    "role": "Trainee Im Versicherungsmanagement Am Standort Karlsruhe (m/w/d)",
    "location": "Karlsruhe +1"
   },
+  "a390b1f00af37b964f028dd671420447": {
+   "id": "a390b1f00af37b964f028dd671420447",
+   "company": "ALDI International Services GmbH & Co. oHG",
+   "role": "Lehrling Im Einzelhandel (m/w/d) Prager Straße 77, 3580 Horn",
+   "location": "Hamburg"
+  },
   "fbd706bf82d681bf4ed9b263d1cec075": {
    "id": "fbd706bf82d681bf4ed9b263d1cec075",
    "company": "lidl",
@@ -1303,6 +1309,18 @@
    "company": "Apple",
    "role": "Early Career Analog Mixed-signal Modeling Software Engineer (m/f/d)",
    "location": "Germany"
+  },
+  "2b93c2f1a9d792204f1a49592bf79997": {
+   "id": "2b93c2f1a9d792204f1a49592bf79997",
+   "company": "EY",
+   "role": "Experte On-site It Support Freiburg In Teilzeit (w/m/d)",
+   "location": "Freiburg I. Br."
+  },
+  "52f9f05f1969bd5b33266d1990c421c4": {
+   "id": "52f9f05f1969bd5b33266d1990c421c4",
+   "company": "HENSOLDT Sensors GmbH",
+   "role": "Junior Gis Software Engineer (m/w/d)",
+   "location": "Pforzheim +1"
   },
   "190375311ff2efa51484ae22a9ff7610": {
    "id": "190375311ff2efa51484ae22a9ff7610",
@@ -1770,18 +1788,6 @@
    "id": "7b02475810b51e7528652b676ca47e99",
    "company": "biotronik",
    "role": "Software Engineer Test (m/w/d)",
-   "location": "Berlin"
-  },
-  "3089c2224ef050fc238e3e4efcfbc3b6": {
-   "id": "3089c2224ef050fc238e3e4efcfbc3b6",
-   "company": "Airbus SE",
-   "role": "Software Engineer Iv&v / Agentic Ai & Complex Systems Iv&v (d/m/w)",
-   "location": "Ulm"
-  },
-  "48fd96173d853e1c11fd36c9c73632bc": {
-   "id": "48fd96173d853e1c11fd36c9c73632bc",
-   "company": "Talon",
-   "role": "Frontend Engineer",
    "location": "Berlin"
   },
   "0934d083679597e14b40234f57f10cfc": {
@@ -2647,12 +2653,6 @@
    "company": "EY",
    "role": "Praktikant Unternehmensberatung - Business Transformation - Consulting (financial Services) (w/m/d)",
    "location": "Munich"
-  },
-  "a672d35f98bfeedb82fbe3bbd54bdca2": {
-   "id": "a672d35f98bfeedb82fbe3bbd54bdca2",
-   "company": "Mercer",
-   "role": "Praktikant:in – People Advisory (m/w/d) – Transformation Team",
-   "location": "Germany"
   },
   "8dc6e07c4f3ff8e3f4b8e230cb84a7c3": {
    "id": "8dc6e07c4f3ff8e3f4b8e230cb84a7c3",

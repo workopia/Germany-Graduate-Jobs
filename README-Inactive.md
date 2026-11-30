@@ -12111,4 +12111,7 @@
 <tr><td>Fresenius Medical Care</td><td>Administrative Assistenz Im Fachbereich Erlös- Und Versorgungsmanagement (m/w)</td><td>Frankfurt Am Main</td><td>2026-11-29</td></tr>
 <tr><td>HENSOLDT Sensors GmbH</td><td>Teamassistenz Organisations- Und Programmmanagement (w/m/d)</td><td>Munich</td><td>2026-11-29</td></tr>
 <tr><td>Vestas</td><td>Hse Sales Specialist (m/f/d)</td><td>Hamburg +1</td><td>2026-11-29</td></tr>
+<tr><td>Airbus SE</td><td>Software Engineer Iv&v / Agentic Ai & Complex Systems Iv&v (d/m/w)</td><td>Ulm</td><td>2026-11-30</td></tr>
+<tr><td>Talon</td><td>Frontend Engineer</td><td>Berlin</td><td>2026-11-30</td></tr>
+<tr><td>Mercer</td><td>Praktikant:in – People Advisory (m/w/d) – Transformation Team</td><td>Germany</td><td>2026-11-30</td></tr>
 </table>
