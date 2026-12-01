@@ -1,7 +1,25 @@
 {
- "asOf": "2026-11-30",
+ "asOf": "2026-12-01",
  "count": 793,
  "jobs": {
+  "53c3a1c7b44c620059d7494b20a9f6eb": {
+   "id": "53c3a1c7b44c620059d7494b20a9f6eb",
+   "company": "Apple",
+   "role": "Internship - Cellular Rf Transmitter Systems Engineering",
+   "location": "Germany"
+  },
+  "ced0fe52c3f16bd0c907b3db3124db8b": {
+   "id": "ced0fe52c3f16bd0c907b3db3124db8b",
+   "company": "Bosch Rexroth AG",
+   "role": "Pflichtpraktikum In Der Entwicklung Und Konstruktion",
+   "location": "Bietigheim +1"
+  },
+  "359edacf19df5823e480e1b5a34addd8": {
+   "id": "359edacf19df5823e480e1b5a34addd8",
+   "company": "Bosch Group",
+   "role": "Pflichtpraktikum Im Bereich Human Resources",
+   "location": "Stuttgart"
+  },
   "5e64fcd23a181943aaadbc04a26f6a71": {
    "id": "5e64fcd23a181943aaadbc04a26f6a71",
    "company": "Bolton Group S.r.l",
@@ -145,6 +163,12 @@
    "company": "HUGO BOSS AG",
    "role": "Internship Studio Outerwear & Leather Boss Ww (m/f/d)",
    "location": "Reutlingen"
+  },
+  "1102ef1be84a3ccbc795ba5531a618d6": {
+   "id": "1102ef1be84a3ccbc795ba5531a618d6",
+   "company": "Amazon",
+   "role": "Security & Loss Prevention Intern",
+   "location": "Bremen"
   },
   "124360fb3cdad06b4e2ae88e9b19867a": {
    "id": "124360fb3cdad06b4e2ae88e9b19867a",
@@ -458,29 +482,17 @@
    "role": "Intern Buying Beauty (all Genders)",
    "location": "Berlin +1"
   },
-  "c02a561acadefc1bc8806d23565e7b91": {
-   "id": "c02a561acadefc1bc8806d23565e7b91",
-   "company": "BMW Group",
-   "role": "Praktikant Oberflächenprüfung Und Umweltsimulation (w/m/x)",
-   "location": "Munich +1"
+  "0e946e58c5c9ce7d8c4da4e85aecd8b8": {
+   "id": "0e946e58c5c9ce7d8c4da4e85aecd8b8",
+   "company": "OBI",
+   "role": "Ausbildung - Fachlagerist / Logistik (alle Geschlechter)",
+   "location": "NüRnberg"
   },
-  "8a12a14e62dc507e5f31f644b8d2e78d": {
-   "id": "8a12a14e62dc507e5f31f644b8d2e78d",
-   "company": "Allianz Technology SE",
-   "role": "Praktikant - Im Marketing Für Kampagnen Und Events Für Junge Familien (m/w/d)",
-   "location": "UnterföHring +2"
-  },
-  "9306f542de31dde2bebde8666888b3b0": {
-   "id": "9306f542de31dde2bebde8666888b3b0",
-   "company": "Testia",
-   "role": "Internship (d/f/m) Within Project Management In The A320 Family Program",
-   "location": "Hamburg Area"
-  },
-  "ac917f5a267f76a9d586e3038ca053dd": {
-   "id": "ac917f5a267f76a9d586e3038ca053dd",
-   "company": "Koninklijke Philips",
-   "role": "Werkstudent/ Praktikum E‑commerce (all Genders)",
-   "location": "Hamburg"
+  "1b6f71530109863be50c5a2cec0e26c1": {
+   "id": "1b6f71530109863be50c5a2cec0e26c1",
+   "company": "OBI",
+   "role": "Ausbildung - Kaufmann / Kauffrau Im Einzelhandel (alle Geschlechter)",
+   "location": "Erlangen +1"
   },
   "883d8c04e2273b30a5afb21c006399f8": {
    "id": "883d8c04e2273b30a5afb21c006399f8",
@@ -950,17 +962,11 @@
    "role": "European Internal Audit Trainee Programme",
    "location": "Frankfurt Am Main +1"
   },
-  "42db9089acf2f6867dad048640966e54": {
-   "id": "42db9089acf2f6867dad048640966e54",
-   "company": "Allianz SE",
-   "role": "Trainee Im Versicherungsmanagement Am Standort Karlsruhe (m/w/d)",
-   "location": "Karlsruhe +1"
-  },
-  "66ee3b3f6c8a0aca8b82f8b7032788e1": {
-   "id": "66ee3b3f6c8a0aca8b82f8b7032788e1",
-   "company": "Allianz Technology SE",
-   "role": "Trainee Im Versicherungsmanagement Am Standort Karlsruhe (m/w/d)",
-   "location": "Karlsruhe +1"
+  "9026493a1a2fb5bc5c4d70413488ceff": {
+   "id": "9026493a1a2fb5bc5c4d70413488ceff",
+   "company": "Lidl & Kaufland Asia",
+   "role": "Abiturientenprogramm Logistik Inkl. Logistikmeister 2027 (m/w/d)",
+   "location": "Germany"
   },
   "a390b1f00af37b964f028dd671420447": {
    "id": "a390b1f00af37b964f028dd671420447",
@@ -991,12 +997,6 @@
    "company": "Arxada",
    "role": "Ausbildungsplatz Chemikant/in",
    "location": "Horhausen"
-  },
-  "0fe821e0e984bcd6b3ff1dce076989c3": {
-   "id": "0fe821e0e984bcd6b3ff1dce076989c3",
-   "company": "Lidl & Kaufland Asia",
-   "role": "Abiturientenprogramm Logistik Inkl. Logistikmeister 2027 (m/w/d)",
-   "location": "Germany"
   },
   "0ba0753bad5669a92061c582f79f06c4": {
    "id": "0ba0753bad5669a92061c582f79f06c4",
@@ -1309,6 +1309,12 @@
    "company": "Apple",
    "role": "Early Career Analog Mixed-signal Modeling Software Engineer (m/f/d)",
    "location": "Germany"
+  },
+  "340e8a294f222e56badbaa979237c671": {
+   "id": "340e8a294f222e56badbaa979237c671",
+   "company": "SAP SE",
+   "role": "Junior Software Developer (front-end/back-end)",
+   "location": "Brno"
   },
   "2b93c2f1a9d792204f1a49592bf79997": {
    "id": "2b93c2f1a9d792204f1a49592bf79997",
@@ -1784,12 +1790,6 @@
    "role": "It Support Analyst – Application Operations",
    "location": "Germany"
   },
-  "7b02475810b51e7528652b676ca47e99": {
-   "id": "7b02475810b51e7528652b676ca47e99",
-   "company": "biotronik",
-   "role": "Software Engineer Test (m/w/d)",
-   "location": "Berlin"
-  },
   "0934d083679597e14b40234f57f10cfc": {
    "id": "0934d083679597e14b40234f57f10cfc",
    "company": "BMW Group",
@@ -2071,6 +2071,12 @@
    "company": "Resonance",
    "role": "Graduate Applied AI Engineer",
    "location": "London +1"
+  },
+  "4304040530f83eb9f102bc4aa9fb870c": {
+   "id": "4304040530f83eb9f102bc4aa9fb870c",
+   "company": "Jobgether",
+   "role": "Ai Research Lab Co-founder / Cto",
+   "location": "Germany"
   },
   "a213d6465c8352b4ecb2ac55df27c9d9": {
    "id": "a213d6465c8352b4ecb2ac55df27c9d9",
@@ -2546,12 +2552,6 @@
    "role": "Ki-architekt (m/w/d)",
    "location": "Unknown"
   },
-  "ec0d6f3641b3437d6f1b592ec4adbd17": {
-   "id": "ec0d6f3641b3437d6f1b592ec4adbd17",
-   "company": "Jobgether",
-   "role": "Artificial Intelligence (ai) Technician",
-   "location": "Germany"
-  },
   "3f0c0cba701a550e276c33b430fe979c": {
    "id": "3f0c0cba701a550e276c33b430fe979c",
    "company": "Allianz SE",
@@ -2671,6 +2671,12 @@
    "company": "Allianz SE",
    "role": "Mint-absolvent Als Business Analyst (m/w/d)",
    "location": "Stuttgart +1"
+  },
+  "a9a8e116ecf2f89e103b2760b22bccfa": {
+   "id": "a9a8e116ecf2f89e103b2760b22bccfa",
+   "company": "DZ PRIVATBANK S.A",
+   "role": "Sachbearbeiter Kreditorenbuchhaltung (m/w/d)",
+   "location": "Germany"
   },
   "18d05e871e9f37ce8e19429c35f9f44f": {
    "id": "18d05e871e9f37ce8e19429c35f9f44f",
@@ -2942,6 +2948,12 @@
    "role": "Mitarbeiter (m/w/d) Auftrags- Und Rechnungsmanagement",
    "location": "Dusseldorf"
   },
+  "f90ba1b258236670975dde475cb45f85": {
+   "id": "f90ba1b258236670975dde475cb45f85",
+   "company": "neo Kanzlei",
+   "role": "Bilanzbuchhalter (m/w/d)",
+   "location": "Ansbach +1"
+  },
   "f230878365ce4d1e0dd959f47eda071f": {
    "id": "f230878365ce4d1e0dd959f47eda071f",
    "company": "Allianz SE",
@@ -3140,17 +3152,11 @@
    "role": "Sachbearbeiter (w/m/d) Buchhaltung",
    "location": "Unknown"
   },
-  "2f968e3768604bdaf950e459e45e0624": {
-   "id": "2f968e3768604bdaf950e459e45e0624",
-   "company": "DekaBank Deutsche Girozentrale",
-   "role": "Business Analyst (w/m/d) Finance & Payments",
-   "location": "Unknown"
-  },
-  "a20c85a02537527199610fb2fdeeefe8": {
-   "id": "a20c85a02537527199610fb2fdeeefe8",
-   "company": "Sopra Steria",
-   "role": "Business Analyst Digital Banking Osplus (m/w/d)",
-   "location": "Bundesweit"
+  "1d869d22f438dce582fa7230385275fa": {
+   "id": "1d869d22f438dce582fa7230385275fa",
+   "company": "Aveanna",
+   "role": "Home Health Weekend Registered Nurse Full Time",
+   "location": "Newark"
   },
   "e5d1ce343797818c604e4a3ec073bf3e": {
    "id": "e5d1ce343797818c604e4a3ec073bf3e",
@@ -3314,11 +3320,17 @@
    "role": "Assistenzarzt Stationärer Und Teilstationärer Bereich Der Kjpp (m/w/d)",
    "location": "Berlin"
   },
-  "7ad657cd44c4b5d11ab74838e1aad191": {
-   "id": "7ad657cd44c4b5d11ab74838e1aad191",
-   "company": "Worldwide Clinical Trials",
-   "role": "Cra Ii - Oncology/neurology - Germany - Remote",
-   "location": "Germany"
+  "bb0a73b74e327a8a2a741d28ba88fc55": {
+   "id": "bb0a73b74e327a8a2a741d28ba88fc55",
+   "company": "Salzgitter AG",
+   "role": "Techniker Elektrotechnik Für Die Technische Instandhaltung (w/m/d)",
+   "location": "Salzgitter +1"
+  },
+  "844a1033395e6f66668b57085f04b605": {
+   "id": "844a1033395e6f66668b57085f04b605",
+   "company": "Bosch Group",
+   "role": "Elektroniker / Sicherheitstechniker - Gebiet Landsberg A. Lech / Kaufbeuren (w/m/div.)",
+   "location": "Landsberg A. Lech +1"
   },
   "0e00886524ab8dbd9d2aea1934e4f3e5": {
    "id": "0e00886524ab8dbd9d2aea1934e4f3e5",
@@ -3788,17 +3800,41 @@
    "role": "Techniker:in Haustechnik & Maschineninstandhaltung",
    "location": "Germany"
   },
-  "f050914ce32a9969a47804e12a97ca07": {
-   "id": "f050914ce32a9969a47804e12a97ca07",
-   "company": "JOHNSON CONTROLS",
-   "role": "Kundendiensttechniker Mobiler Brandschutz (m/w/d)",
-   "location": "Hannover +1"
+  "f4aebf4882a54efe6e96530d4e0460ac": {
+   "id": "f4aebf4882a54efe6e96530d4e0460ac",
+   "company": "PENNY",
+   "role": "Ausbildung Verkäufer (m/w/d)",
+   "location": "Wurzburg"
   },
-  "1d0a6643abad2c0d63744c9a990e3703": {
-   "id": "1d0a6643abad2c0d63744c9a990e3703",
-   "company": "Scania CV AB",
-   "role": "Kundenbetreuer/kfz-meister (m/w/d) Für Inzing",
-   "location": "Inzing"
+  "201bf65c35da3eeb92cc539ae97eb0cf": {
+   "id": "201bf65c35da3eeb92cc539ae97eb0cf",
+   "company": "Rewe Group",
+   "role": "Verkäufer Backshop (m/w/d)",
+   "location": "Munich"
+  },
+  "188582f04a15b47074b4b95cbb6ca72f": {
+   "id": "188582f04a15b47074b4b95cbb6ca72f",
+   "company": "Rewe Group",
+   "role": "Aushilfe / Minijob Mit Kassiertätigkeit (m/w/d)",
+   "location": "Cologne"
+  },
+  "d24ae205c95ba9dc90737518257eb2a2": {
+   "id": "d24ae205c95ba9dc90737518257eb2a2",
+   "company": "Rewe Group",
+   "role": "Verkäufer Mit Kassiertätigkeit (m/w/d)",
+   "location": "Cologne"
+  },
+  "19204ca1c9e82a7d784a882167aefc14": {
+   "id": "19204ca1c9e82a7d784a882167aefc14",
+   "company": "Rewe Group",
+   "role": "Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)",
+   "location": "Dortmund"
+  },
+  "c58717fea33faf2d43d8a29aca1e512c": {
+   "id": "c58717fea33faf2d43d8a29aca1e512c",
+   "company": "Rewe Group",
+   "role": "Verkäufer (m/w/d)",
+   "location": "Cologne"
   },
   "e575c31dc98d32e6c8c23791fae4cc2c": {
    "id": "e575c31dc98d32e6c8c23791fae4cc2c",
@@ -3806,23 +3842,11 @@
    "role": "Verlader (m/w/d) Umschlaglager In Teilzeit",
    "location": "Dortmund"
   },
-  "d4c4cdd189f14d7384cbaf42d7a9caa3": {
-   "id": "d4c4cdd189f14d7384cbaf42d7a9caa3",
-   "company": "Rewe Group",
-   "role": "Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)",
-   "location": "Constance"
-  },
   "24ac9f471af46a32c19b80864efb7c2c": {
    "id": "24ac9f471af46a32c19b80864efb7c2c",
    "company": "Rewe Group",
    "role": "Ausbildung Verkäufer (m/w/d)",
    "location": "Cologne"
-  },
-  "09325d3cfb446569001b89a369d61bc7": {
-   "id": "09325d3cfb446569001b89a369d61bc7",
-   "company": "PENNY",
-   "role": "Ausbildung Verkäufer (m/w/d)",
-   "location": "Dusseldorf"
   },
   "a90c72b3125f33466cf61502aa942cdf": {
    "id": "a90c72b3125f33466cf61502aa942cdf",
@@ -3932,22 +3956,10 @@
    "role": "Verkäufer / Kundenberater (m/w/d) O2 Shop Frankfurt Am Main",
    "location": "Frankfurt Am Main"
   },
-  "1d57944bdc17a7c438a2c9981528b4bd": {
-   "id": "1d57944bdc17a7c438a2c9981528b4bd",
-   "company": "Rewe Group",
-   "role": "Verkäufer Mit Kassiertätigkeit (m/w/d)",
-   "location": "Cologne"
-  },
   "072613f73bb7a1bafe37a3d8523f95bc": {
    "id": "072613f73bb7a1bafe37a3d8523f95bc",
    "company": "Rewe Group",
    "role": "Verkäufer Backwaren & Warme Küche (m/w/d)",
-   "location": "Cologne"
-  },
-  "192ab0ea43a19ad1c8a5ab19b31ff46b": {
-   "id": "192ab0ea43a19ad1c8a5ab19b31ff46b",
-   "company": "Rewe Group",
-   "role": "Aushilfe / Minijob Mit Kassiertätigkeit (m/w/d)",
    "location": "Cologne"
   },
   "69e6704d2ee5072e87a97c8af7ee72a1": {
@@ -4262,23 +4274,23 @@
    "role": "Verkäufer Baustoffe (gn)",
    "location": "Berlin"
   },
-  "b6a87ae5c99a2ee06ed2d7d4f207c374": {
-   "id": "b6a87ae5c99a2ee06ed2d7d4f207c374",
-   "company": "Rewe Group",
-   "role": "Verkäufer (m/w/d)",
-   "location": "Cologne"
-  },
   "13e672b6abbbb5c3bbeca421cd639dca": {
    "id": "13e672b6abbbb5c3bbeca421cd639dca",
    "company": "Rewe Group",
    "role": "Verkäufer Mit Schichtleitung Rewe To Go (m/w/d)",
    "location": "Frankfurt Am Main"
   },
-  "c70508e693977cde0ef6ff8017742a14": {
-   "id": "c70508e693977cde0ef6ff8017742a14",
-   "company": "Rewe Group",
-   "role": "Schangstraße 5 Verkäufer Frischetheke (m/w/d)",
-   "location": "Wuppertal"
+  "7dfd004f165067a89860b2c58dfb58a1": {
+   "id": "7dfd004f165067a89860b2c58dfb58a1",
+   "company": "Tesco",
+   "role": "Asistent/ka",
+   "location": "Germany"
+  },
+  "fc98bb7c40c1c97c8c2cdef7522fe26c": {
+   "id": "fc98bb7c40c1c97c8c2cdef7522fe26c",
+   "company": "Hellmann Worldwide Logistics SE & Co. KG",
+   "role": "Ausbildung Als Kaufmann Für Spedition Und Logistikdienstleistungen (m/w/d) Mit Schwerpunkt Landverkehr Zum 01.08.2027",
+   "location": "Karlsdorf"
   },
   "2e6fdbb60fb47afcbb2e87335202a927": {
    "id": "2e6fdbb60fb47afcbb2e87335202a927",
@@ -4747,18 +4759,6 @@
    "company": "DKMS Donor Center gGmbH",
    "role": "Assistenz (m/w/d) Seminarorganisation",
    "location": "Cologne"
-  },
-  "172f5aa8f2b7fccd7235b2a2be7f9971": {
-   "id": "172f5aa8f2b7fccd7235b2a2be7f9971",
-   "company": "Jebel Ali Free Zone (JAFZA)",
-   "role": "Customer Service Specialist (m/w/d)",
-   "location": "Frankfurt Am Main"
-  },
-  "9b36312367585155e256b1e5c86987e7": {
-   "id": "9b36312367585155e256b1e5c86987e7",
-   "company": "Freudenberg Home and Cleaning Solutions",
-   "role": "Team Assistant (f,m,d) - Fixed-term Contract For Two Years",
-   "location": "Munich"
   }
  }
 }

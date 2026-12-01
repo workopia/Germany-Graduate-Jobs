@@ -12114,4 +12114,26 @@
 <tr><td>Airbus SE</td><td>Software Engineer Iv&v / Agentic Ai & Complex Systems Iv&v (d/m/w)</td><td>Ulm</td><td>2026-11-30</td></tr>
 <tr><td>Talon</td><td>Frontend Engineer</td><td>Berlin</td><td>2026-11-30</td></tr>
 <tr><td>Mercer</td><td>Praktikant:in – People Advisory (m/w/d) – Transformation Team</td><td>Germany</td><td>2026-11-30</td></tr>
+<tr><td>BMW Group</td><td>Praktikant Oberflächenprüfung Und Umweltsimulation (w/m/x)</td><td>Munich +1</td><td>2026-12-01</td></tr>
+<tr><td>Allianz Technology SE</td><td>Praktikant - Im Marketing Für Kampagnen Und Events Für Junge Familien (m/w/d)</td><td>UnterföHring +2</td><td>2026-12-01</td></tr>
+<tr><td>Testia</td><td>Internship (d/f/m) Within Project Management In The A320 Family Program</td><td>Hamburg Area</td><td>2026-12-01</td></tr>
+<tr><td>Koninklijke Philips</td><td>Werkstudent/ Praktikum E‑commerce (all Genders)</td><td>Hamburg</td><td>2026-12-01</td></tr>
+<tr><td>Allianz SE</td><td>Trainee Im Versicherungsmanagement Am Standort Karlsruhe (m/w/d)</td><td>Karlsruhe +1</td><td>2026-12-01</td></tr>
+<tr><td>Allianz Technology SE</td><td>Trainee Im Versicherungsmanagement Am Standort Karlsruhe (m/w/d)</td><td>Karlsruhe +1</td><td>2026-12-01</td></tr>
+<tr><td>Lidl & Kaufland Asia</td><td>Abiturientenprogramm Logistik Inkl. Logistikmeister 2027 (m/w/d)</td><td>Germany</td><td>2026-12-01</td></tr>
+<tr><td>biotronik</td><td>Software Engineer Test (m/w/d)</td><td>Berlin</td><td>2026-12-01</td></tr>
+<tr><td>Jobgether</td><td>Artificial Intelligence (ai) Technician</td><td>Germany</td><td>2026-12-01</td></tr>
+<tr><td>DekaBank Deutsche Girozentrale</td><td>Business Analyst (w/m/d) Finance & Payments</td><td>Unknown</td><td>2026-12-01</td></tr>
+<tr><td>Sopra Steria</td><td>Business Analyst Digital Banking Osplus (m/w/d)</td><td>Bundesweit</td><td>2026-12-01</td></tr>
+<tr><td>Worldwide Clinical Trials</td><td>Cra Ii - Oncology/neurology - Germany - Remote</td><td>Germany</td><td>2026-12-01</td></tr>
+<tr><td>JOHNSON CONTROLS</td><td>Kundendiensttechniker Mobiler Brandschutz (m/w/d)</td><td>Hannover +1</td><td>2026-12-01</td></tr>
+<tr><td>Scania CV AB</td><td>Kundenbetreuer/kfz-meister (m/w/d) Für Inzing</td><td>Inzing</td><td>2026-12-01</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Constance</td><td>2026-12-01</td></tr>
+<tr><td>PENNY</td><td>Ausbildung Verkäufer (m/w/d)</td><td>Dusseldorf</td><td>2026-12-01</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer Mit Kassiertätigkeit (m/w/d)</td><td>Cologne</td><td>2026-12-01</td></tr>
+<tr><td>Rewe Group</td><td>Aushilfe / Minijob Mit Kassiertätigkeit (m/w/d)</td><td>Cologne</td><td>2026-12-01</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer (m/w/d)</td><td>Cologne</td><td>2026-12-01</td></tr>
+<tr><td>Rewe Group</td><td>Schangstraße 5 Verkäufer Frischetheke (m/w/d)</td><td>Wuppertal</td><td>2026-12-01</td></tr>
+<tr><td>Jebel Ali Free Zone (JAFZA)</td><td>Customer Service Specialist (m/w/d)</td><td>Frankfurt Am Main</td><td>2026-12-01</td></tr>
+<tr><td>Freudenberg Home and Cleaning Solutions</td><td>Team Assistant (f,m,d) - Fixed-term Contract For Two Years</td><td>Munich</td><td>2026-12-01</td></tr>
 </table>
