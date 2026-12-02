@@ -12136,4 +12136,51 @@
 <tr><td>Rewe Group</td><td>Schangstraße 5 Verkäufer Frischetheke (m/w/d)</td><td>Wuppertal</td><td>2026-12-01</td></tr>
 <tr><td>Jebel Ali Free Zone (JAFZA)</td><td>Customer Service Specialist (m/w/d)</td><td>Frankfurt Am Main</td><td>2026-12-01</td></tr>
 <tr><td>Freudenberg Home and Cleaning Solutions</td><td>Team Assistant (f,m,d) - Fixed-term Contract For Two Years</td><td>Munich</td><td>2026-12-01</td></tr>
+<tr><td>Mandarin Oriental Hotel Group</td><td>Marketing Intern (m/f/d)</td><td>Munich</td><td>2026-12-02</td></tr>
+<tr><td>BMW Group</td><td>Praktikant Organisationsentwicklung Und Prozessmanagement (w/m/x)</td><td>Munich +1</td><td>2026-12-02</td></tr>
+<tr><td>Lidl Ltd</td><td>Praktikum Controlling International - Sap Bi Reporting</td><td>Germany</td><td>2026-12-02</td></tr>
+<tr><td>Stryker Corp</td><td>Praktikum Im Bereich Controlling & Finanzen – Start März/ April 2027, 6 Monate</td><td>Freiburg Im Breisgau</td><td>2026-12-02</td></tr>
+<tr><td>Deutsche Boerse AG</td><td>Intern - It Project Management (f/m/d)</td><td>Eschborn +1</td><td>2026-12-02</td></tr>
+<tr><td>Valmont Industries, Inc</td><td>Praktikant Sponsoring & Events (w/m/d)</td><td>Frankfurt +1</td><td>2026-12-02</td></tr>
+<tr><td>SICK</td><td>Mandatory internship: Azure for IoT</td><td>Freiburg Im Breisgau</td><td>2026-12-02</td></tr>
+<tr><td>SICK</td><td>Mandatory Internship: Validation of 2D/3D safety sensors</td><td>Freiburg Im Breisgau</td><td>2026-12-02</td></tr>
+<tr><td>Schaeffler</td><td>Internship - Sales Support Europe (bearings & Industrial Solutions) (d/f/m)</td><td>Europe</td><td>2026-12-02</td></tr>
+<tr><td>European Space Agency</td><td>Intern In The Operations Strategy And Coordination Office - Innovation And Knowledge Management</td><td>Darmstadt</td><td>2026-12-02</td></tr>
+<tr><td>Bosch Rexroth</td><td>Werkstudent In Der Entwicklung Mit Fokus Normung (w/m/div.)</td><td>Wetzlar +1</td><td>2026-12-02</td></tr>
+<tr><td>Allianz SE</td><td>Praktikant - Im Marketing Für Kampagnen Und Events Für Junge Familien (m/w/d)</td><td>UnterföHring (Bei MüNchen)</td><td>2026-12-02</td></tr>
+<tr><td>Schneider Electric</td><td>Praktikum It Industrie 4.0 (w/m/d)</td><td>Freiburg Im Breisgau</td><td>2026-12-02</td></tr>
+<tr><td>Zalando</td><td>Intern Buying Beauty (all Genders)</td><td>Berlin +1</td><td>2026-12-02</td></tr>
+<tr><td>OBI</td><td>Ausbildung - Kaufmann / Kauffrau Im Einzelhandel (alle Geschlechter)</td><td>Erlangen +1</td><td>2026-12-02</td></tr>
+<tr><td>tti-careers.eu</td><td>Sales Trainee Milwaukee (w/m/d) Gebiet De Nord-ost</td><td>Milwaukee</td><td>2026-12-02</td></tr>
+<tr><td>Europa</td><td>European Internal Audit Trainee Programme</td><td>Frankfurt Am Main +1</td><td>2026-12-02</td></tr>
+<tr><td>Lidl</td><td>Abiturientenprogramm Vertrieb Inkl. Handelsfachwirt (m/w/d)</td><td>Germany</td><td>2026-12-02</td></tr>
+<tr><td>Clariant Produkte (Deutschland) GmbH</td><td>Ausbildungsplatz Chemielaborant (m/w/d) Am Standort Heufeld</td><td>Heufeld</td><td>2026-12-02</td></tr>
+<tr><td>1KOMMA5°</td><td>Software Engineer - Edge & Cloud (m/w/d)</td><td>Hamburg</td><td>2026-12-02</td></tr>
+<tr><td>Amazon</td><td>Software Development Engineer - 2027</td><td>Berlin</td><td>2026-12-02</td></tr>
+<tr><td>Google</td><td>Software Engineer Iii, Go Google3</td><td>Munich</td><td>2026-12-02</td></tr>
+<tr><td>ResMed Inc</td><td>It Support Specialist 2nd Level (m/w/d)</td><td>De Hildesheim</td><td>2026-12-02</td></tr>
+<tr><td>Jobgether</td><td>It Support Analyst – Application Operations</td><td>Germany</td><td>2026-12-02</td></tr>
+<tr><td>Allianz Technology SE</td><td>Ki-architekt (m/w/d)</td><td>Unknown</td><td>2026-12-02</td></tr>
+<tr><td>CGI</td><td>Business Analyst Energiewirtschaft (m/w/d)</td><td>Leinfelden +1</td><td>2026-12-02</td></tr>
+<tr><td>thermofin GmbH</td><td>Sachbearbeiter (w/m/d) Buchhaltung</td><td>Unknown</td><td>2026-12-02</td></tr>
+<tr><td>Syneos Health</td><td>Clinical Research Associate</td><td>Germany</td><td>2026-12-02</td></tr>
+<tr><td>Kirchliche Hochschule Bethel</td><td>Allgemeinmediziner (m/w/d) Id 34501</td><td>Berlin</td><td>2026-12-02</td></tr>
+<tr><td>Kirchliche Hochschule Bethel</td><td>Assistenzarzt Stationärer Und Teilstationärer Bereich Der Kjpp (m/w/d)</td><td>Berlin</td><td>2026-12-02</td></tr>
+<tr><td>Formlabs</td><td>Field Service Engineer - Remote</td><td>Munich +1</td><td>2026-12-02</td></tr>
+<tr><td>Busch Dienste GmbH</td><td>Technicien D'intervention Sédentaire</td><td>Annecy +1</td><td>2026-12-02</td></tr>
+<tr><td>Grundfos Holding AS</td><td>Servicetechniker (m/w/d)</td><td>Wals</td><td>2026-12-02</td></tr>
+<tr><td>Vaillant</td><td>Servicetechniker Heiztechnik (m/w/d) München-stadt</td><td>MüNchen-Stadt</td><td>2026-12-02</td></tr>
+<tr><td>Vaillant</td><td>Servicetechniker Heiztechnik (m/w/d) Biberach An Der Riß</td><td>Ulm</td><td>2026-12-02</td></tr>
+<tr><td>Vonovia SE</td><td>Hannover Anlagenmechaniker Für Die Instandhaltung Hannover (mwd) Hann 30159</td><td>Hannover +1</td><td>2026-12-02</td></tr>
+<tr><td>Hitachi Ltd</td><td>Service Technician (w/m/d)</td><td>Karlstein Am Main</td><td>2026-12-02</td></tr>
+<tr><td>Honeywell 3</td><td>Field Service Techniker (m/w/d) Gebäudeautomation</td><td>Muenchen +1</td><td>2026-12-02</td></tr>
+<tr><td>BottleCycler</td><td>Servicetechniker* Für Leergutautomaten - Unbefristet</td><td>Heidelberg +2</td><td>2026-12-02</td></tr>
+<tr><td>TOMRA Systems GmbH</td><td>Servicetechniker* Für Leergutautomaten - Unbefristet</td><td>WüRzburg +2</td><td>2026-12-02</td></tr>
+<tr><td>Vonovia SE</td><td>Köln Anlagenmechaniker Hls Für Die Instandhaltung (mwd) Köln Köln 50667</td><td>KöLn +1</td><td>2026-12-02</td></tr>
+<tr><td>Vonovia SE</td><td>Kiel Anlagenmechaniker Shk Für Die Instandhaltung Kiel (mwd) Kiel 24103</td><td>Kiel +1</td><td>2026-12-02</td></tr>
+<tr><td>Greiner AG</td><td>Techniker:in Haustechnik & Maschineninstandhaltung</td><td>Germany</td><td>2026-12-02</td></tr>
+<tr><td>LOVISA</td><td>Aushilfe Gesucht (m/w/d)</td><td>Berlin</td><td>2026-12-02</td></tr>
+<tr><td>Hornbach Baumarkt AG</td><td>Verkäufer Holz / Baustoffe / Baufertigteile (gn)</td><td>Mannheim</td><td>2026-12-02</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer Mit Schichtleitung Rewe To Go (m/w/d)</td><td>Frankfurt Am Main</td><td>2026-12-02</td></tr>
+<tr><td>DKMS Donor Center gGmbH</td><td>Assistenz (m/w/d) Seminarorganisation</td><td>Cologne</td><td>2026-12-02</td></tr>
 </table>
