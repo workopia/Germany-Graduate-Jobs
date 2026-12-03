@@ -12183,4 +12183,59 @@
 <tr><td>Hornbach Baumarkt AG</td><td>Verkäufer Holz / Baustoffe / Baufertigteile (gn)</td><td>Mannheim</td><td>2026-12-02</td></tr>
 <tr><td>Rewe Group</td><td>Verkäufer Mit Schichtleitung Rewe To Go (m/w/d)</td><td>Frankfurt Am Main</td><td>2026-12-02</td></tr>
 <tr><td>DKMS Donor Center gGmbH</td><td>Assistenz (m/w/d) Seminarorganisation</td><td>Cologne</td><td>2026-12-02</td></tr>
+<tr><td>Allianz SE</td><td>Intern In Customer Experience & Insights - Activation & Culture At Allianz Se (m/f/d)</td><td>MüNchen +1</td><td>2026-12-03</td></tr>
+<tr><td>Allianz SE</td><td>Intern - Allianz Consulting - Productivity Excellence - Operations & Productivity Steering (m/f/d)</td><td>UnterföHring Bei MüNchen</td><td>2026-12-03</td></tr>
+<tr><td>Volkswagen</td><td>Internship - Test Automation (m/f/d)</td><td>Germany</td><td>2026-12-03</td></tr>
+<tr><td>Allianz Technology SE</td><td>Intern - Allianz Consulting - Productivity Excellence - Operations &amp; Productivity Steering (m/f/d)</td><td>Munich</td><td>2026-12-03</td></tr>
+<tr><td>Allianz</td><td>Intern In Customer Experience &amp; Insights - Activation &amp; Culture At Allianz Se (m/f/d)</td><td>Germany</td><td>2026-12-03</td></tr>
+<tr><td>HUGO BOSS AG</td><td>Praktikum Textil- & Bekleidungsmanagement (m/w/d)</td><td>Metzingen +1</td><td>2026-12-03</td></tr>
+<tr><td>Allianz SE</td><td>Intern In It Management At Allianz Se (m/f/d)</td><td>MüNchen +1</td><td>2026-12-03</td></tr>
+<tr><td>Lummus Technology</td><td>Corporate Internship</td><td>Mannheim</td><td>2026-12-03</td></tr>
+<tr><td>Microsoft</td><td>Business Program Management INTERN</td><td>Munich</td><td>2026-12-03</td></tr>
+<tr><td>Bosch Rexroth</td><td>Internship International Event Marketing</td><td>Leinfelden +1</td><td>2026-12-03</td></tr>
+<tr><td>Bosch Rexroth</td><td>Junior Managers Program (trainee) - Starte Deine Leadership Journey Im Bereich R&d Semiconductors</td><td>Gerlingen +1</td><td>2026-12-03</td></tr>
+<tr><td>Freudenberg Home and Cleaning Solutions</td><td>Apprentice Technical Dhbw (w/m/d) 2027</td><td>GöRwihl</td><td>2026-12-03</td></tr>
+<tr><td>Freudenberg Home and Cleaning Solutions</td><td>Apprentice As A Plastic And Rubber Technologist 2027 F/m/d</td><td>GöRwihl +1</td><td>2026-12-03</td></tr>
+<tr><td>Vivantes GmbH</td><td>An Verschiedenen Standorten In Mtl Trainee Labordiagnostik & Spezialfachbereiche Erst Orientieren, Dann Spezialisieren</td><td>An Verschiedenen Standorten In</td><td>2026-12-03</td></tr>
+<tr><td>West Pharmaceutical Services</td><td>Auszubildender (m/w/d) Zum Fachinformatiker Für Systemintegration</td><td>Eschweiler +2</td><td>2026-12-03</td></tr>
+<tr><td>AXA UK</td><td>Trainee Financial Accounting & Reporting(m/w/d)</td><td>KöLn</td><td>2026-12-03</td></tr>
+<tr><td>Bechtle AG</td><td>Mitarbeiter It Service (w/m/d)</td><td>78326</td><td>2026-12-03</td></tr>
+<tr><td>Endress+Hauser Group</td><td>Software Engineer - Embedded Systems &amp; System Integration (f/m/d)</td><td>Germany</td><td>2026-12-03</td></tr>
+<tr><td>Jobgether</td><td>Product Engineer (ai-native)</td><td>Germany</td><td>2026-12-03</td></tr>
+<tr><td>Edag Engineering GmbH</td><td>Software Architekt Ai (m/w/d)</td><td>Unknown</td><td>2026-12-03</td></tr>
+<tr><td>SIGNAL IDUNA</td><td>Mitarbeiter (m/w/d) Im Team Data Analytics</td><td>Unknown</td><td>2026-12-03</td></tr>
+<tr><td>EY</td><td>Praktikant Unternehmensberatung - Business Transformation - Consulting (financial Services) (w/m/d)</td><td>Munich</td><td>2026-12-03</td></tr>
+<tr><td>Just Eat Takeaway</td><td>Junior Product Analyst</td><td>Berlin</td><td>2026-12-03</td></tr>
+<tr><td>Dedalus</td><td>Finanzbuchhalter:in / Bilanzbuchhalter:in (m/w/d) Mit Diamant-kenntnissen (--> Ausschlusskriterium!) Für Beratung & Support</td><td>Bonn +1</td><td>2026-12-03</td></tr>
+<tr><td>AXA UK</td><td>Business Analyst Betriebliche Altersvorsorge (m/w/d) Beratungsstrecken</td><td>KöLn +1</td><td>2026-12-03</td></tr>
+<tr><td>Jobgether</td><td>Business Analyst - Health Insurance</td><td>Germany</td><td>2026-12-03</td></tr>
+<tr><td>Sulzer</td><td>Field Service Techniker Wasser- Und Abwassertechnik (w/m/d)</td><td>Munich</td><td>2026-12-03</td></tr>
+<tr><td>SAMSON Group</td><td>Mechatroniker Als Servicetechniker (w/m/d) Im Außendienst - Großraum Karlsruhe/stuttgart</td><td>Karlsruhe +1</td><td>2026-12-03</td></tr>
+<tr><td>Vonovia SE</td><td>Berlin Mechaniker (mwd) Im Berliner Nord Westen Berl 10115</td><td>Berlin +2</td><td>2026-12-03</td></tr>
+<tr><td>Nordex SE</td><td>Servicetechniker (m/w/d) Windenergieanlagen - Kleinkoschen</td><td>Kleinkoschen</td><td>2026-12-03</td></tr>
+<tr><td>Nordex SE</td><td>Elektroniker Für Die Inbetriebnahme (m/w/d) Windenergieanlagen</td><td>Hamburg</td><td>2026-12-03</td></tr>
+<tr><td>Nordex SE</td><td>Servicetechniker (m/w/d) Windenergieanlagen - Stäbelow</td><td>StäBelow</td><td>2026-12-03</td></tr>
+<tr><td>Nordex SE</td><td>Servicetechniker Qualität Rotorblatt (m/w/d)</td><td>Hamburg</td><td>2026-12-03</td></tr>
+<tr><td>Sulzer</td><td>Field Service Techniker Im Außendienst (w/m/d) - Region Rhein-main</td><td>Frankfurt +1</td><td>2026-12-03</td></tr>
+<tr><td>Essity AB</td><td>Industriemechaniker (d/w/m)</td><td>Kostheim +1</td><td>2026-12-03</td></tr>
+<tr><td>United Parcel Service</td><td>Techniker (m/w/d) Für Die Betriebstechnik</td><td>Koeln (Cologne) Airport Facility +2</td><td>2026-12-03</td></tr>
+<tr><td>Infineon</td><td>Werkstudent – Support Maintenance Innovation Group (w/m/div)</td><td>Regensburg +1</td><td>2026-12-03</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Servicetechniker Im Außendienst - Region Dach (hannover/bielefeld/braunschweig Bereich) (m/f/d)</td><td>Hannover +2</td><td>2026-12-03</td></tr>
+<tr><td>Volkswagen Immobilien</td><td>Haustechniker (w/m/d)</td><td>Germany</td><td>2026-12-03</td></tr>
+<tr><td>SAMSON Group</td><td>Mechatroniker Als Servicetechniker (w/m/d) Im Außendienst - Großraum Hamburg/bremen</td><td>Hamburg +1</td><td>2026-12-03</td></tr>
+<tr><td>GEZE GmbH</td><td>Service- Und Montagetechniker (m/w/d) Augsburg</td><td>Augsburg +1</td><td>2026-12-03</td></tr>
+<tr><td>SICK AG</td><td>Servicetechniker Im Außendienst - Machine Vision - Region Hannover (w/m/d)</td><td>Hannover +1</td><td>2026-12-03</td></tr>
+<tr><td>SICK AG</td><td>Servicetechniker Im Außendienst - Machine Vision - Region Stuttgart (w/m/d)</td><td>Stuttgart +1</td><td>2026-12-03</td></tr>
+<tr><td>Henry Schein</td><td>Service-techniker (m/w/d) - Cad/cam Und Röntgen - Raum Freiburg Im Breisgau</td><td>Freiburg Im Breisgau</td><td>2026-12-03</td></tr>
+<tr><td>ITW</td><td>Servicetechniker (m/w/d) Im Außendienst Vom Homeoffice - Raum Mannheim Und Umgebung</td><td>Mannheim +1</td><td>2026-12-03</td></tr>
+<tr><td>Formlabs</td><td>Serviceingenieur Im Außendienst - Remote (m/w/d)</td><td>Munich</td><td>2026-12-03</td></tr>
+<tr><td>MediaMarktSaturn</td><td>Kundenberater Verkauf - Schwerpunkt Haushalt & Gesundheit & Wellness (m/w/d)</td><td>Dusseldorf</td><td>2026-12-03</td></tr>
+<tr><td>Hornbach Baumarkt AG</td><td>Verkäufer Baufertigteile (gn)</td><td>Dortmund</td><td>2026-12-03</td></tr>
+<tr><td>Hornbach Baumarkt AG</td><td>Verkäufer Eisenwaren / Werkzeuge (gn)</td><td>Dortmund</td><td>2026-12-03</td></tr>
+<tr><td>Hornbach Baumarkt AG</td><td>Verkäufer Holz / Baufertigteile / Zuschnitt (gn)</td><td>Wuppertal</td><td>2026-12-03</td></tr>
+<tr><td>Hornbach Baumarkt AG</td><td>Mitarbeiter Logistik / Lager / Drive-in (gn)</td><td>Darmstadt +1</td><td>2026-12-03</td></tr>
+<tr><td>Hornbach Baumarkt AG</td><td>Verkäufer Baustoffe (gn)</td><td>Berlin</td><td>2026-12-03</td></tr>
+<tr><td>Encore Global</td><td>Equipment Coordinator Im Veranstalungstechnik (m/w/d)</td><td>DüSseldorf</td><td>2026-12-03</td></tr>
+<tr><td>Dentsply Sirona Contact US</td><td>Teamassistenz Betriebsrat M/w/d</td><td>Search By Postal Code</td><td>2026-12-03</td></tr>
+<tr><td>LADGOV Corporation</td><td>Acs Administrative Assistant</td><td>Hohenfels</td><td>2026-12-03</td></tr>
 </table>
