@@ -12238,4 +12238,55 @@
 <tr><td>Encore Global</td><td>Equipment Coordinator Im Veranstalungstechnik (m/w/d)</td><td>DüSseldorf</td><td>2026-12-03</td></tr>
 <tr><td>Dentsply Sirona Contact US</td><td>Teamassistenz Betriebsrat M/w/d</td><td>Search By Postal Code</td><td>2026-12-03</td></tr>
 <tr><td>LADGOV Corporation</td><td>Acs Administrative Assistant</td><td>Hohenfels</td><td>2026-12-03</td></tr>
+<tr><td>Recordati Industria Chimica e Farmaceutica S.p.A</td><td>Werkstudent/in (m/w/d) - Marketing Onkologie</td><td>MüNchen +1</td><td>2026-12-04</td></tr>
+<tr><td>Neuberger Berman Group</td><td>Intern - Germany Institutional</td><td>Frankfurt +1</td><td>2026-12-04</td></tr>
+<tr><td>Covestro AG</td><td>Procurement Intern (student Part-time)</td><td>Bratislava</td><td>2026-12-04</td></tr>
+<tr><td>ZS Associates Inc</td><td>Strategy Insights & Planning Consultant Intern - Frankfurt 2027</td><td>Frankfurt Am Main</td><td>2026-12-04</td></tr>
+<tr><td>KKR</td><td>Private Equity – 2027 Off Cycle Intern</td><td>Frankfurt Am Main +1</td><td>2026-12-04</td></tr>
+<tr><td>Lincolninternational</td><td>Capital Advisory Internship - Q1 2027</td><td>Frankfurt +1</td><td>2026-12-04</td></tr>
+<tr><td>3M</td><td>Schülerpraktikum Am Standort In Kempten (m/w/*)</td><td>Kempten +1</td><td>2026-12-04</td></tr>
+<tr><td>Bosch Group</td><td>Junior Managers Program (trainee) - Start Your Leadership Journey In R&d Semiconductors</td><td>Gerlingen +1</td><td>2026-12-04</td></tr>
+<tr><td>Lidl Ltd</td><td>Abiturientenprogramm Vertrieb Inkl. Handelsfachwirt (m/w/d)</td><td>Germany</td><td>2026-12-04</td></tr>
+<tr><td>BMW Group</td><td>Embedded Software Graphic Infrastructure Expert (f/m/x)</td><td>Ulm</td><td>2026-12-04</td></tr>
+<tr><td>flatexDEGIRO AG</td><td>Java Software Entwickler (m/w/d)</td><td>Unknown</td><td>2026-12-04</td></tr>
+<tr><td>Sofidel spa</td><td>Automation Engineer</td><td>Arneburg</td><td>2026-12-04</td></tr>
+<tr><td>Bertrandt Group</td><td>Data Analyst Automotive High-voltage Battery Systems (m/f)</td><td>Unknown</td><td>2026-12-04</td></tr>
+<tr><td>Innomotics</td><td>Working Student (f/m/d) Data Analytics</td><td>Germany</td><td>2026-12-04</td></tr>
+<tr><td>Deutsches Zentrum fuer Luft- und Raumfahrt e.V</td><td>Computer Scientist (f/m/x)-specialized In Ai Methods For Software Quality Assurance In Space Systems</td><td>Oberpfaffenhofen</td><td>2026-12-04</td></tr>
+<tr><td>Deutsche Boerse AG</td><td>Werkstudent*in - Business Process Management (w/m/d)</td><td>Frankfurt Am Main</td><td>2026-12-04</td></tr>
+<tr><td>Accenture</td><td>Experienced Consulting Banking (all Genders)</td><td>Kronberg +1</td><td>2026-12-04</td></tr>
+<tr><td>CGI</td><td>Business Analyst – Payments & Regulatory (m/w/d)</td><td>Eschborn +1</td><td>2026-12-04</td></tr>
+<tr><td>CGI</td><td>Business Analyst – Anti-fraud Management & Governance (m/w/d)</td><td>Eschborn +1</td><td>2026-12-04</td></tr>
+<tr><td>CGI</td><td>Business Analyst – Trading (m/w/d)</td><td>Eschborn +1</td><td>2026-12-04</td></tr>
+<tr><td>Lidl Ltd</td><td>Konzultant Na Oddelení Non Food (m/ž)</td><td>Germany</td><td>2026-12-04</td></tr>
+<tr><td>Captrain Deutschland GmbH</td><td>Mitarbeiter (d/m/w) Finanzbuchhaltung</td><td>Bitterfeld-Wolfen +1</td><td>2026-12-04</td></tr>
+<tr><td>Bosch Sicherheitssysteme Montage und Service GmbH</td><td>Elektroniker / Sicherheitstechniker Im Filialkundengeschäft Für Den Überregionalen Einsatz (w/m/div.)</td><td>MüNchen +1</td><td>2026-12-04</td></tr>
+<tr><td>Bosch Group</td><td>Elektroniker / Sicherheitstechniker Im Filialkundengeschäft Für Den Überregionalen Einsatz (w/m/div.)</td><td>Eschborn +1</td><td>2026-12-04</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Servicetechniker Sicherheitstechnik (m/w/d)</td><td>Berlin +1</td><td>2026-12-04</td></tr>
+<tr><td>Trumpf</td><td>Servicetechniker (w/m/d) Applikation Im Weltweiten Außendienst</td><td>Stuttgart</td><td>2026-12-04</td></tr>
+<tr><td>Zeppelin</td><td>Mechaniker/mechatroniker Im Außendienst Süddeutschland (m/w/d)</td><td>Leipzig</td><td>2026-12-04</td></tr>
+<tr><td>KION North America Corporation</td><td>Ausbildung Mechatroniker Als Servicetechniker (m/w/d) In München</td><td>MüNchen +1</td><td>2026-12-04</td></tr>
+<tr><td>KION North America Corporation</td><td>Ausbildung Mechatroniker Als Servicetechniker (m/w/d) In Passing</td><td>Passing</td><td>2026-12-04</td></tr>
+<tr><td>Alfred Kaercher SE Co KG</td><td>Servicemonteur Straatveegmachines</td><td>Made</td><td>2026-12-04</td></tr>
+<tr><td>Tchibo GmbH</td><td>Schnitttechniker*in Textil (m/w/d)</td><td>Postleitzahl Eingeben</td><td>2026-12-04</td></tr>
+<tr><td>PALFINGER AG</td><td>Werkstattleitung Prototypenbau & Servicetechnik (w/m/d)</td><td>Elsbethen</td><td>2026-12-04</td></tr>
+<tr><td>Sixt</td><td>Verkaufsberater / Kundenberater Autovermietung (m/w/d) Teilzeit</td><td>Dusseldorf</td><td>2026-12-04</td></tr>
+<tr><td>Rewe Group</td><td>Aushilfe / Minijob Mit Kassiertätigkeit (m/w/d)</td><td>Cologne</td><td>2026-12-04</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer Mit Kassiertätigkeit (m/w/d)</td><td>Cologne</td><td>2026-12-04</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Dortmund</td><td>2026-12-04</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer (m/w/d)</td><td>Cologne</td><td>2026-12-04</td></tr>
+<tr><td>PENNY</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Dusseldorf</td><td>2026-12-04</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer Schließfunktion (m/w/d)</td><td>Cologne</td><td>2026-12-04</td></tr>
+<tr><td>H&M</td><td>Verkäufer Teilzeit Befristet - Böblingen (m/w/d)</td><td>Stuttgart</td><td>2026-12-04</td></tr>
+<tr><td>MediaMarktSaturn Deutschland</td><td>(studentische) Aushilfe Im Verkauf (m/w/d)</td><td>Dusseldorf</td><td>2026-12-04</td></tr>
+<tr><td>H&M</td><td>Verkäufer Teilzeit - Schildergasse Köln (m/w/d)</td><td>Cologne</td><td>2026-12-04</td></tr>
+<tr><td>H&M</td><td>Verkäufer Teilzeit Befristet - Mannheim Wasserturm (m/w/d)</td><td>Mannheim</td><td>2026-12-04</td></tr>
+<tr><td>JYSK</td><td>Aushilfe Im Lager (minijobber/in) (m/w/d) - Weil Am Rhein</td><td>Weil Am Rhein +1</td><td>2026-12-04</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Kundenberater Verkauf (m/w/d)</td><td>Berlin</td><td>2026-12-04</td></tr>
+<tr><td>Infineon</td><td>Werkstudent – Laborlogistik Und Zuverlässigkeitstests (w/m/div)</td><td>Mch CAMP</td><td>2026-12-04</td></tr>
+<tr><td>lto.de</td><td>Administrative Assistant – Front Office & Standortorganisation (m/w/d)</td><td>Munich</td><td>2026-12-04</td></tr>
+<tr><td>United Parcel Service</td><td>Administrative Assistenz (m/w/d) – Bem & Arbeitsrecht</td><td>Cologne</td><td>2026-12-04</td></tr>
+<tr><td>ENERCON IT Service GmbH</td><td>Logistikkoordinator/in Cne (m/w/d)</td><td>Germany</td><td>2026-12-04</td></tr>
+<tr><td>ENERCON IT Service GmbH</td><td>Logistikkoordinator/in (m/w/d)</td><td>Germany</td><td>2026-12-04</td></tr>
+<tr><td>DHL Group</td><td>Assistenz Interne Services (m/w/d)</td><td>Cologne</td><td>2026-12-04</td></tr>
 </table>
