@@ -12289,4 +12289,39 @@
 <tr><td>ENERCON IT Service GmbH</td><td>Logistikkoordinator/in Cne (m/w/d)</td><td>Germany</td><td>2026-12-04</td></tr>
 <tr><td>ENERCON IT Service GmbH</td><td>Logistikkoordinator/in (m/w/d)</td><td>Germany</td><td>2026-12-04</td></tr>
 <tr><td>DHL Group</td><td>Assistenz Interne Services (m/w/d)</td><td>Cologne</td><td>2026-12-04</td></tr>
+<tr><td>Mercedes-Benz</td><td>Intern Customer Account And Master Data (mandatory Internship)</td><td>Stuttgart +1</td><td>2026-12-05</td></tr>
+<tr><td>Allianz Technology SE</td><td>Intern In Real Estate Portfolio Management (f/m/d)</td><td>Munich</td><td>2026-12-05</td></tr>
+<tr><td>Canon Production Printing Netherlands B.V</td><td>Working Student (m/f/d) - Strategy & Alliances</td><td>Unknown +1</td><td>2026-12-05</td></tr>
+<tr><td>Moody’s Corporation</td><td>Ratings And Research Support Intern - Sovereign And Sub-sovereign Group</td><td>Frankfurt +1</td><td>2026-12-05</td></tr>
+<tr><td>Moody’s Corporation</td><td>Ratings And Research Support Intern - Corporate Finance Group</td><td>Frankfurt Am Main</td><td>2026-12-05</td></tr>
+<tr><td>Nestlé</td><td>Praktikum Internationales Projektmanagement (m/w/d)</td><td>Frankfurt Am Main +1</td><td>2026-12-05</td></tr>
+<tr><td>Nestle Ltd</td><td>Praktikum Supply Chain Management (m/w/d)</td><td>Frankfurt Am Main</td><td>2026-12-05</td></tr>
+<tr><td>Nestle</td><td>Praktikum Supply Chain Management (m/w/d)</td><td>Frankfurt Am Main</td><td>2026-12-05</td></tr>
+<tr><td>Mars</td><td>Praktikum Im Key Account – Grocery Team</td><td>Munich</td><td>2026-12-05</td></tr>
+<tr><td>Bosch Group</td><td>Junior Managers Program (trainee) - Starte Deine Leadership Journey Im Bereich Hr, Business Und Strategy</td><td>Gerlingen +1</td><td>2026-12-05</td></tr>
+<tr><td>HENSOLDT Sensors GmbH</td><td>Werkstudent Software Engineering (w/m/d)</td><td>Munich</td><td>2026-12-05</td></tr>
+<tr><td>Amazon</td><td>Front-End Engineer II, PartyRock</td><td>Berlin</td><td>2026-12-05</td></tr>
+<tr><td>Jobgether</td><td>I2nd Level Supporter - E-banking</td><td>Germany</td><td>2026-12-05</td></tr>
+<tr><td>Bjak</td><td>Applied Ai Engineer</td><td>Germany</td><td>2026-12-05</td></tr>
+<tr><td>Knorr-Bremse AG</td><td>Aldersbach Ai & Data Solutions Engineer (mwd) 94501</td><td>Aldersbach</td><td>2026-12-05</td></tr>
+<tr><td>CGI</td><td>Business Analyst Data Science (m/w/d)</td><td>Frankfurt Am Main</td><td>2026-12-05</td></tr>
+<tr><td>CGI</td><td>Junior Berater Business Process Automation (m/w/d)</td><td>Eschborn +1</td><td>2026-12-05</td></tr>
+<tr><td>GFT Technologies Canada Inc</td><td>Business Analyst Guidewire (w/m/d) - Insurance</td><td>Stuttgart</td><td>2026-12-05</td></tr>
+<tr><td>EOS GmbH / Eos Energy Enterprises (ambiguous)</td><td>Service Technician (m/f/d) Eindhoven Region</td><td>Eindhoven +1</td><td>2026-12-05</td></tr>
+<tr><td>GE Vernova</td><td>Field Service Engineer(w/m/d)</td><td>Essen +1</td><td>2026-12-05</td></tr>
+<tr><td>Power Solutions</td><td>Fachkraft Ersatzteillager / Instandhaltung (m/w/d)</td><td>Friedrichshafen +1</td><td>2026-12-05</td></tr>
+<tr><td>KNAPP AG</td><td>Technischer Helfer (m/w/d) Großbeeren</td><td>Berlin</td><td>2026-12-05</td></tr>
+<tr><td>Rolls-Royce Motor Cars</td><td>Fachkraft Ersatzteillager / Instandhaltung (m/w/d)</td><td>Friedrichshafen +1</td><td>2026-12-05</td></tr>
+<tr><td>KONE GmbH</td><td>Mechatroniker, Elektriker Als Servicetechniker M/w/d Für tür- Und Toranlagen</td><td>Karlsruhe +1</td><td>2026-12-05</td></tr>
+<tr><td>Alstom</td><td>Servicetechniker - Ganz Deutschland (w/m/d)</td><td>Hennigsdorf</td><td>2026-12-05</td></tr>
+<tr><td>Sixt</td><td>Verkaufsberater / Kundenberater Autovermietung (m/w/d) Teilzeit</td><td>Nuremberg</td><td>2026-12-05</td></tr>
+<tr><td>Hornbach Baumarkt AG</td><td>Verkäufer Holz / Baustoffe / Baufertigteile (gn)</td><td>Cologne</td><td>2026-12-05</td></tr>
+<tr><td>My Jewellery</td><td>Werkstudent Berlin (m/w/d)</td><td>Berlin</td><td>2026-12-05</td></tr>
+<tr><td>aldi-sued</td><td>Verkäufer (m/w/d)</td><td>Cologne</td><td>2026-12-05</td></tr>
+<tr><td>JYSK</td><td>Aushilfe Im Verkauf (minijobber/in) (m/w/d) - Homburg/saar</td><td>Saarbruecken</td><td>2026-12-05</td></tr>
+<tr><td>Free People (URBN)</td><td>Urban Outfitters Sales Associate / Mitarbeiter In Im Verkauf - Nürnberg, De</td><td>Nuremberg</td><td>2026-12-05</td></tr>
+<tr><td>Skechers U.S.A.</td><td>Verkäufer (m/w/d) Als Wochenendaushilfe - Berlin Wustermark</td><td>Berlin</td><td>2026-12-05</td></tr>
+<tr><td>Fastenal Company</td><td>Customer Site Warehouse Support</td><td>Newark</td><td>2026-12-05</td></tr>
+<tr><td>Hellmann Worldwide Logistics SE & Co. KG</td><td>Ausbildung Als Kaufmann Für Spedition Und Logistikdienstleistungen (m/w/d) Mit Schwerpunkt Landverkehr Zum 01.08.2027</td><td>Karlsdorf</td><td>2026-12-05</td></tr>
+<tr><td>Celonis</td><td>Executive Assistant</td><td>Munich</td><td>2026-12-05</td></tr>
 </table>
