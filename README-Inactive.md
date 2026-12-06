@@ -12324,4 +12324,39 @@
 <tr><td>Fastenal Company</td><td>Customer Site Warehouse Support</td><td>Newark</td><td>2026-12-05</td></tr>
 <tr><td>Hellmann Worldwide Logistics SE & Co. KG</td><td>Ausbildung Als Kaufmann Für Spedition Und Logistikdienstleistungen (m/w/d) Mit Schwerpunkt Landverkehr Zum 01.08.2027</td><td>Karlsdorf</td><td>2026-12-05</td></tr>
 <tr><td>Celonis</td><td>Executive Assistant</td><td>Munich</td><td>2026-12-05</td></tr>
+<tr><td>Allianz SE</td><td>Intern - It Finance / Ai-driven It Economics (m/f/d)</td><td>MüNchen +1</td><td>2026-12-06</td></tr>
+<tr><td>Allianz SE</td><td>Intern In Real Estate Portfolio Management (f/m/d)</td><td>MüNchen +1</td><td>2026-12-06</td></tr>
+<tr><td>Nestlé Ltd</td><td>Praktikum Internationales Projektmanagement (m/w/d)</td><td>Frankfurt Am Main</td><td>2026-12-06</td></tr>
+<tr><td>Zalando</td><td>Intern Buying & Partner Consulting (all Genders)</td><td>Berlin +1</td><td>2026-12-06</td></tr>
+<tr><td>Reckitt</td><td>Intern Household Marketing (all Genders)</td><td>Heidelberg</td><td>2026-12-06</td></tr>
+<tr><td>Roche</td><td>Praktikum Im Energiemanagement & Nachhaltigkeit (m/w/d)</td><td>Munich</td><td>2026-12-06</td></tr>
+<tr><td>Mercedes-Benz</td><td>Praktikant*in Disziplinarmanagement / Arbeitsrechtliche Maßnahmen (pflicht-praktikum)</td><td>Esslingen Am Neckar +1</td><td>2026-12-06</td></tr>
+<tr><td>Bosch Group</td><td>Junior Managers Program (trainee) - Start Your Leadership Journey In Hr, Business & Strategy</td><td>Gerlingen +1</td><td>2026-12-06</td></tr>
+<tr><td>Kraftverkehr Nagel SE & Co. KG</td><td>Schülerpraktikum Mechatroniker (m/w/d) Produktionstechnik</td><td>Emleben</td><td>2026-12-06</td></tr>
+<tr><td>Apple</td><td>Early Career Analog Mixed-signal Modeling Software Engineer (m/f/d)</td><td>Germany</td><td>2026-12-06</td></tr>
+<tr><td>Eositsolutions</td><td>Desktop Support Associate</td><td>Berlin</td><td>2026-12-06</td></tr>
+<tr><td>GODELMANN</td><td>It-spezialist (m/w/d) Für Automatisierung & Künstliche Intelligenz</td><td>Fensterbach</td><td>2026-12-06</td></tr>
+<tr><td>Jobgether</td><td>Staff Data Analyst</td><td>Germany</td><td>2026-12-06</td></tr>
+<tr><td>CGI</td><td>Junior Business Analyst (m/w/d)</td><td>Eschborn +1</td><td>2026-12-06</td></tr>
+<tr><td>CGI</td><td>Business Analyst Payments & Ai (m/w/d)</td><td>Eschborn +1</td><td>2026-12-06</td></tr>
+<tr><td>Vertiv</td><td>Customer Engineer Thermal</td><td>Frankfurt Am Main</td><td>2026-12-06</td></tr>
+<tr><td>Vonovia SE</td><td>Köln Monteur Tischler (mwd) Türen, Fenster & Wartung Köln Köln 50667</td><td>KöLn +1</td><td>2026-12-06</td></tr>
+<tr><td>velux.hr</td><td>Service Technician (m/w/d) Region München Und Umland (plz 8)</td><td>Jakob</td><td>2026-12-06</td></tr>
+<tr><td>SAMSON Group</td><td>Mechatroniker Als Servicetechniker (w/m/d) Im Außendienst - Großraum München, Augsburg, Ingolstadt</td><td>MüNchen +2</td><td>2026-12-06</td></tr>
+<tr><td>Max Weishaupt GmbH</td><td>Kundendiensttechniker (m/w/d)</td><td>Germany</td><td>2026-12-06</td></tr>
+<tr><td>tabel-personal.de</td><td>Servicetechniker Für Lichttechnik (m/w/d) - Bis Zu 22,00€ Stunde + Benefits + Sonderzahlungen</td><td>Berlin</td><td>2026-12-06</td></tr>
+<tr><td>Northland</td><td>Service Technician</td><td>Norden</td><td>2026-12-06</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Servicetechniker Feuerschutz (m/w/d)</td><td>KöLn +1</td><td>2026-12-06</td></tr>
+<tr><td>FANUC Europe</td><td>Repair Technician (m/f/d)</td><td>Echternach +1</td><td>2026-12-06</td></tr>
+<tr><td>Salomon</td><td>Sales Associate - 10h/ Week</td><td>Hamburg</td><td>2026-12-06</td></tr>
+<tr><td>Salomon</td><td>Sales Associate - 30h/ Week</td><td>Hamburg</td><td>2026-12-06</td></tr>
+<tr><td>Salomon</td><td>Sales Associate - 20h/ Week</td><td>Hamburg</td><td>2026-12-06</td></tr>
+<tr><td>Salomon</td><td>Sales Associate - 40h/ Week</td><td>Hamburg</td><td>2026-12-06</td></tr>
+<tr><td>PENNY</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Dusseldorf</td><td>2026-12-06</td></tr>
+<tr><td>LOVISA</td><td>Aushilfe Gesucht (m/w/d)</td><td>Berlin</td><td>2026-12-06</td></tr>
+<tr><td>Skechers U.S.A., Inc</td><td>Verkäufer (m/w/d) - Berlin Wustermark</td><td>Berlin</td><td>2026-12-06</td></tr>
+<tr><td>Skechers U.S.A., Inc</td><td>Verkäufer (m/w/d) Als Wochenendaushilfe - Berlin Wustermark</td><td>Berlin</td><td>2026-12-06</td></tr>
+<tr><td>TransPerfect</td><td>Sales Associate</td><td>Frankfurt Am Main</td><td>2026-12-06</td></tr>
+<tr><td>H&M</td><td>Verkäufer Kurzfristige Beschäftigung - Forum Hanau (m/w/d)</td><td>Frankfurt Am Main</td><td>2026-12-06</td></tr>
+<tr><td>SHAPING NEW TOMORROW</td><td>Studentische Aushilfe (m/w/d) Im Verkauf - Hamburg</td><td>Hamburg</td><td>2026-12-06</td></tr>
 </table>
