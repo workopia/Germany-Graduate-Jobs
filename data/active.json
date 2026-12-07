@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-06",
- "count": 810,
+ "asOf": "2026-12-07",
+ "count": 809,
  "jobs": {
   "c53a746889f274f90be0d4863363bed4": {
    "id": "c53a746889f274f90be0d4863363bed4",
@@ -3416,11 +3416,11 @@
    "role": "Clinical Research Physician",
    "location": "Berlin"
   },
-  "30d0881d5d3c84f35c4e00b49246d7a8": {
-   "id": "30d0881d5d3c84f35c4e00b49246d7a8",
-   "company": "SyneosHealth",
-   "role": "Experienced Cra Oncology",
-   "location": "Germany"
+  "c439174d1145319330e31d88fb9dd6c5": {
+   "id": "c439174d1145319330e31d88fb9dd6c5",
+   "company": "ELIA SYSTEM OPERATOR NVSA",
+   "role": "High Voltage Maintenance Specialist - Mobile Substations (f/m/d)",
+   "location": "Berlin"
   },
   "2fb3a2a52bd2a34b536663f5b9520e4f": {
    "id": "2fb3a2a52bd2a34b536663f5b9520e4f",
@@ -3613,12 +3613,6 @@
    "company": "Suewag Energie AG",
    "role": "Serviceteammonteur Strom & Gas (m/w/d)",
    "location": "Karlstein"
-  },
-  "63a7b57d8eb099963b32c2f58d8511f6": {
-   "id": "63a7b57d8eb099963b32c2f58d8511f6",
-   "company": "ELIA SYSTEM OPERATOR NVSA",
-   "role": "High Voltage Maintenance Specialist - Mobile Substations (f/m/d)",
-   "location": "Neuenhagen Bei Berlin +11"
   },
   "07619bf46bc159baf4867906bfcfaf05": {
    "id": "07619bf46bc159baf4867906bfcfaf05",
@@ -4382,6 +4376,12 @@
    "role": "Michael Kors Verkaufsberater ( M/w/d) In Teilzeit Für 20h/woche In Breuningerland - Ludwigsburg, Deutschland",
    "location": "Stuttgart"
   },
+  "2d5206d939ae3bb0699541151eac9766": {
+   "id": "2d5206d939ae3bb0699541151eac9766",
+   "company": "DSV Panalpina AS",
+   "role": "Customer Service Specialist (m/w/d)",
+   "location": "Neufahrn +2"
+  },
   "d0093e95d9236f031584c6b8f8e97af6": {
    "id": "d0093e95d9236f031584c6b8f8e97af6",
    "company": "Hellmann Worldwide Logistics SE & Co. KG",
@@ -4855,12 +4855,6 @@
    "company": "Arvato",
    "role": "Grosszoeberitz Sachbearbeiter Logistik Control Tower (mwx)",
    "location": "Heideloh"
-  },
-  "78ce1ca81eda8f433c8129ca5209f8bd": {
-   "id": "78ce1ca81eda8f433c8129ca5209f8bd",
-   "company": "Easyfairs Group",
-   "role": "Performance Marketing Coordinator Sea &amp; Analytics(w/m/d)",
-   "location": "Munich"
   }
  }
 }

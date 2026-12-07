@@ -12359,4 +12359,7 @@
 <tr><td>TransPerfect</td><td>Sales Associate</td><td>Frankfurt Am Main</td><td>2026-12-06</td></tr>
 <tr><td>H&M</td><td>Verkäufer Kurzfristige Beschäftigung - Forum Hanau (m/w/d)</td><td>Frankfurt Am Main</td><td>2026-12-06</td></tr>
 <tr><td>SHAPING NEW TOMORROW</td><td>Studentische Aushilfe (m/w/d) Im Verkauf - Hamburg</td><td>Hamburg</td><td>2026-12-06</td></tr>
+<tr><td>SyneosHealth</td><td>Experienced Cra Oncology</td><td>Germany</td><td>2026-12-07</td></tr>
+<tr><td>ELIA SYSTEM OPERATOR NVSA</td><td>High Voltage Maintenance Specialist - Mobile Substations (f/m/d)</td><td>Neuenhagen Bei Berlin +11</td><td>2026-12-07</td></tr>
+<tr><td>Easyfairs Group</td><td>Performance Marketing Coordinator Sea &amp; Analytics(w/m/d)</td><td>Munich</td><td>2026-12-07</td></tr>
 </table>
