@@ -12362,4 +12362,42 @@
 <tr><td>SyneosHealth</td><td>Experienced Cra Oncology</td><td>Germany</td><td>2026-12-07</td></tr>
 <tr><td>ELIA SYSTEM OPERATOR NVSA</td><td>High Voltage Maintenance Specialist - Mobile Substations (f/m/d)</td><td>Neuenhagen Bei Berlin +11</td><td>2026-12-07</td></tr>
 <tr><td>Easyfairs Group</td><td>Performance Marketing Coordinator Sea &amp; Analytics(w/m/d)</td><td>Munich</td><td>2026-12-07</td></tr>
+<tr><td>Nvidia</td><td>Developer Technology Intern - Video</td><td>Duren</td><td>2026-12-08</td></tr>
+<tr><td>Westwing</td><td>Intern Design Service Marketing (m/f/d)</td><td>Munich +1</td><td>2026-12-08</td></tr>
+<tr><td>HUGO BOSS AG</td><td>Internship Studio Outerwear & Leather Boss Ww (m/f/d)</td><td>Reutlingen</td><td>2026-12-08</td></tr>
+<tr><td>Amazon</td><td>Security & Loss Prevention Intern</td><td>Bremen</td><td>2026-12-08</td></tr>
+<tr><td>Amazon</td><td>Loss and Prevention Intern</td><td>Pipeline</td><td>2026-12-08</td></tr>
+<tr><td>TRATON Group</td><td>Intern / Tax, Customs & Export Control (m/f/d)</td><td>Munich +1</td><td>2026-12-08</td></tr>
+<tr><td>Ingredion Incorporated</td><td>Intern In Demand Planning – Contract & Order Management And Digitalization (m/f/d) – Fixed-term (6 Months)</td><td>Hamburg +1</td><td>2026-12-08</td></tr>
+<tr><td>Allianz Technology SE</td><td>Intern European Private Credit (f/m/d)</td><td>Munich +1</td><td>2026-12-08</td></tr>
+<tr><td>Nordex SE</td><td>Working Student International Tax (m/f/d)</td><td>Hamburg</td><td>2026-12-08</td></tr>
+<tr><td>OBI</td><td>Ausbildung - Kaufmann / Kauffrau Im Einzelhandel (alle Geschlechter)</td><td>Pegnitz +1</td><td>2026-12-08</td></tr>
+<tr><td>CLO Virtual Fashion</td><td>It Support/tech Support</td><td>Munich +1</td><td>2026-12-08</td></tr>
+<tr><td>Delivery Hero (foodpanda)</td><td>Software Engineer Ii , Android-(vendor)</td><td>Berlin</td><td>2026-12-08</td></tr>
+<tr><td>Smiths Group</td><td>Software Engineer - Computer Vision & Künstliche Intelligenz (m/w/d)</td><td>Wiesbaden +1</td><td>2026-12-08</td></tr>
+<tr><td>Jobgether</td><td>Gtm Software Engineer</td><td>Germany</td><td>2026-12-08</td></tr>
+<tr><td>Zalando</td><td>Fullstack Software Engineer - Logistics Engineering Automation (all Genders)</td><td>Berlin</td><td>2026-12-08</td></tr>
+<tr><td>EndressHauser AG</td><td>Werkstudent Data Analysis & Data Foundation (w/m/d)</td><td>Nesselwang</td><td>2026-12-08</td></tr>
+<tr><td>AXA UK</td><td>Ai Engineer (m/w/d) – Generative Ai & Ai-agenten</td><td>Standort KöLn</td><td>2026-12-08</td></tr>
+<tr><td>Jobgether</td><td>German Audio Evaluations Specialist - Freelance Ai Trainer Project</td><td>Germany</td><td>2026-12-08</td></tr>
+<tr><td>Jobgether</td><td>Biology Specialist - Freelance Ai Trainer Project</td><td>Germany</td><td>2026-12-08</td></tr>
+<tr><td>RED Global</td><td>AI Scientist - 6+ Monate - Remote - Januar 2027</td><td>Western Europe</td><td>2026-12-08</td></tr>
+<tr><td>Airbus Defence and Space GmbH</td><td>Entwickler/in Für Generative Ai/agentic Ai (d/m/w)</td><td>Ulm Area</td><td>2026-12-08</td></tr>
+<tr><td>Rolls-Royce Group</td><td>Wertanalyst (m/w/d) Schwerpunkt Mechanische Konzepte Und Komponentenkalkulation</td><td>Friedrichshafen +1</td><td>2026-12-08</td></tr>
+<tr><td>Rolls-Royce</td><td>Wertanalyst (m/w/d) Schwerpunkt mechanische Konzepte und Komponentenkalkulation</td><td>Friedrichshafen +1</td><td>2026-12-08</td></tr>
+<tr><td>Parexel</td><td>Clinical Research Physician</td><td>Berlin</td><td>2026-12-08</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Servicetechniker (m/w/d) Sicherheitstechnik</td><td>Freiburg Im Breisgau</td><td>2026-12-08</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Servicetechniker Industriekälte (w/m/d)</td><td>Freiburg +3</td><td>2026-12-08</td></tr>
+<tr><td>Agilent Technologies</td><td>Field Service Operations Coordinator (m/f/d)</td><td>Waldbronn +1</td><td>2026-12-08</td></tr>
+<tr><td>Carrier Corporation</td><td>Servicetechniker Im Außendienst (m/w/d) - Region Frankfurt</td><td>Frankfurt A. M. +1</td><td>2026-12-08</td></tr>
+<tr><td>Trumpf</td><td>Servicetechniker (w/m/d) Nationaler Außendienst (region Fulda)</td><td>Stuttgart</td><td>2026-12-08</td></tr>
+<tr><td>KONE GmbH</td><td>Technischer Spezialist M/w/d Service</td><td>Offenbach +3</td><td>2026-12-08</td></tr>
+<tr><td>Thermo Fisher Scientific</td><td>Field Service Engineer/ Servicetechniker (m/w/d) ICP -MS - Ostdeutschland</td><td>Leipzig</td><td>2026-12-08</td></tr>
+<tr><td>Vonovia SE</td><td>Kiel Tischler Für Die Instandhaltung In Kiel (mwd) Kiel 24103</td><td>Kiel +1</td><td>2026-12-08</td></tr>
+<tr><td>Telefonica</td><td>Verkäufer / Kundenberater (m/w/d) O2 Shop München</td><td>Munich</td><td>2026-12-08</td></tr>
+<tr><td>TJX Australia (TK Maxx)</td><td>Ausbildung Zum*zur Verkäufer*in (m/w/d)</td><td>Cologne</td><td>2026-12-08</td></tr>
+<tr><td>TJX Deutschland Ltd. & Co. KG</td><td>Ausbildung Zum*zur Verkäufer*in (m/w/d)</td><td>Dusseldorf</td><td>2026-12-08</td></tr>
+<tr><td>Gianni Versace</td><td>Michael Kors Verkaufsberater ( M/w/d) In Teilzeit Für 20h/woche In Breuningerland - Ludwigsburg, Deutschland</td><td>Stuttgart</td><td>2026-12-08</td></tr>
+<tr><td>SIXT</td><td>Executive Assistant To Legal & Compliance (m/w/d)</td><td>Munich</td><td>2026-12-08</td></tr>
+<tr><td>Arvato</td><td>Grosszoeberitz Sachbearbeiter Logistik Control Tower (mwx)</td><td>Heideloh</td><td>2026-12-08</td></tr>
 </table>
