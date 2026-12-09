@@ -12400,4 +12400,62 @@
 <tr><td>Gianni Versace</td><td>Michael Kors Verkaufsberater ( M/w/d) In Teilzeit Für 20h/woche In Breuningerland - Ludwigsburg, Deutschland</td><td>Stuttgart</td><td>2026-12-08</td></tr>
 <tr><td>SIXT</td><td>Executive Assistant To Legal & Compliance (m/w/d)</td><td>Munich</td><td>2026-12-08</td></tr>
 <tr><td>Arvato</td><td>Grosszoeberitz Sachbearbeiter Logistik Control Tower (mwx)</td><td>Heideloh</td><td>2026-12-08</td></tr>
+<tr><td>SAS</td><td>Prospect Development Intern (customer Intelligence)/ Careerstart Internship Program 2027</td><td>Frankfurt Am Main</td><td>2026-12-09</td></tr>
+<tr><td>Tiffany & Co</td><td>Intern Pr (m/f/d)</td><td>MüNchen +1</td><td>2026-12-09</td></tr>
+<tr><td>FC Bayern Muenchen AG</td><td>Werkstudent Online Marketing (m/w/d)</td><td>Munich +1</td><td>2026-12-09</td></tr>
+<tr><td>Tiffany & Co</td><td>Intern Retail Operations (m/f/d)</td><td>MüNchen +1</td><td>2026-12-09</td></tr>
+<tr><td>Allianz SE</td><td>Intern European Private Credit (f/m/d)</td><td>MüNchen +1</td><td>2026-12-09</td></tr>
+<tr><td>Bosch Group</td><td>Junior Managers Program (trainee) - Starte Deine Leadership Journey Im Bereich Controlling</td><td>Gerlingen +1</td><td>2026-12-09</td></tr>
+<tr><td>Bosch Group</td><td>Junior Managers Program (trainee) - Start Your Leadership Journey In Information Technology</td><td>Gerlingen +1</td><td>2026-12-09</td></tr>
+<tr><td>Bosch Group</td><td>Junior Managers Program (trainee) - Start Your Leadership Journey In Supply Chain Management</td><td>Gerlingen +1</td><td>2026-12-09</td></tr>
+<tr><td>Bosch Group</td><td>Junior Managers Program (trainee) - Starte Deine Leadership Journey Im Bereich Supply Chain Management</td><td>Gerlingen +1</td><td>2026-12-09</td></tr>
+<tr><td>Bosch Group</td><td>Junior Managers Program (trainee) - Start Your Leadership Journey In Manufacturing</td><td>Gerlingen +1</td><td>2026-12-09</td></tr>
+<tr><td>Bosch Group</td><td>Junior Managers Program (trainee) - Starte Deine Leadership Journey Im Bereich Manufacturing</td><td>Gerlingen +1</td><td>2026-12-09</td></tr>
+<tr><td>lidl</td><td>Abiturientenprogramm Vertrieb Inkl. Handelsfachwirt (m/w/d)</td><td>Germany</td><td>2026-12-09</td></tr>
+<tr><td>OBI</td><td>Abiturientenprogramm - Handelsfachwirt (alle Geschlechter)</td><td>Velbert Bei Essen</td><td>2026-12-09</td></tr>
+<tr><td>Festo</td><td>Umschulung Mechatroniker (m/w/d)</td><td>St. Ingbert</td><td>2026-12-09</td></tr>
+<tr><td>MSA Safety Inc.</td><td>Duales Studium - Fachrichtung Informatik - Bachelor Of Science (w/m/d)</td><td>Berlin</td><td>2026-12-09</td></tr>
+<tr><td>Bechtle AG</td><td>It Support Engineer (w/m/d)</td><td>Bochum +8</td><td>2026-12-09</td></tr>
+<tr><td>Edag Engineering GmbH</td><td>Ai & Data Software Engineer Metys (m/w/d)</td><td>Ingolstadt +1</td><td>2026-12-09</td></tr>
+<tr><td>Jobgether</td><td>Applied Ai Engineer</td><td>Germany</td><td>2026-12-09</td></tr>
+<tr><td>Jobgether</td><td>Ai Research Engineer (agentic Reinforcement Learning)</td><td>Germany</td><td>2026-12-09</td></tr>
+<tr><td>Scandinavian Tobacco Group Eersel B.V</td><td>Business Analyst</td><td>Bremen +1</td><td>2026-12-09</td></tr>
+<tr><td>Schwarz Produktion</td><td>Industriemechaniker / Instandhaltung (w/m/d)</td><td>Neuensalz</td><td>2026-12-09</td></tr>
+<tr><td>Ariston Holding N.V</td><td>Servicetechniker (m/w/d) Gebiet Köln Und Umgebung</td><td>Erkrath +1</td><td>2026-12-09</td></tr>
+<tr><td>Ariston Holding N.V</td><td>Servicetechniker (m/w/d) Gebiet Essen/gelsenkirchen Und Umgebung</td><td>Erkrath +2</td><td>2026-12-09</td></tr>
+<tr><td>RWE AG</td><td>Offshore Service Technician Wtg Windfarm Nordseecluster D/f/m</td><td>Jemgum</td><td>2026-12-09</td></tr>
+<tr><td>BWB</td><td>Berlin Instandhaltungsmechanikerin (wmd) Be 13597</td><td>Berlin +1</td><td>2026-12-09</td></tr>
+<tr><td>BWB</td><td>Berlin Metallhandwerkerin Pumpwerke (wmd) Region Nord Be 13509</td><td>Berlin</td><td>2026-12-09</td></tr>
+<tr><td>RATIONAL AG</td><td>Aushilfe Serviceteile</td><td>Landsberg Am Lech +1</td><td>2026-12-09</td></tr>
+<tr><td>RATIONAL AG</td><td>Aushilfstätigkeit Im Bereich Serviceteileversand</td><td>Unknown +1</td><td>2026-12-09</td></tr>
+<tr><td>Sherwin-Williams</td><td>Technischer Außendienst Mitarbeiter (m/w/d) Holzbeschichtung</td><td>Munich</td><td>2026-12-09</td></tr>
+<tr><td>Salzgitter AG</td><td>Techniker Elektrotechnik Für Die Technische Instandhaltung (w/m/d)</td><td>Salzgitter +1</td><td>2026-12-09</td></tr>
+<tr><td>Bosch Group</td><td>Elektroniker / Sicherheitstechniker - Gebiet Landsberg A. Lech / Kaufbeuren (w/m/div.)</td><td>Landsberg A. Lech +1</td><td>2026-12-09</td></tr>
+<tr><td>1KOMMA5°</td><td>Servicetechniker SHK (m/w/d) Wärmepumpen & Heiztechnik - 1KOMMA5° Potsdam</td><td>Berlin</td><td>2026-12-09</td></tr>
+<tr><td>Schwarz Produktion</td><td>Mechatroniker / Instandhalter (m/w/d)</td><td>Neuensalz</td><td>2026-12-09</td></tr>
+<tr><td>Vonovia SE</td><td>Leipzig Tischler (mwd) Vonovia Technischer Service Leipzig Leip 04109</td><td>Leipzig +1</td><td>2026-12-09</td></tr>
+<tr><td>Abbott Laboratories</td><td>Field Technical Engineer/applikationsspezialist (w/m/d) Elektrophysiologie - Region Erfurt/jena</td><td>Erfurt +1</td><td>2026-12-09</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Kundendiensttechniker Mobiler Brandschutz (m/w/d)</td><td>Kassel +1</td><td>2026-12-09</td></tr>
+<tr><td>Thales Group</td><td>Service Techniker Aussendienst (m/w/d)</td><td>Koblenz +1</td><td>2026-12-09</td></tr>
+<tr><td>Roche</td><td>Praktikant:in Im Service Außendienst Medizintechnik Im Raum Münster, Dortmund, Bielefeld, Hamm, Bochum, Kassel (m/w/d)</td><td>MüNster</td><td>2026-12-09</td></tr>
+<tr><td>Carrier Corporation</td><td>Servicetechniker Im Außendienst (m/w/d) - München</td><td>MüNchen +1</td><td>2026-12-09</td></tr>
+<tr><td>Ariston Holding N.V</td><td>Servicetechniker (m/w/d) Heiztechnik & Wärmepumpe In Stuttgart</td><td>Stuttgart</td><td>2026-12-09</td></tr>
+<tr><td>Bosch Group</td><td>Maintenance Engineer Furnace (w/m/div.)</td><td>Dresden +1</td><td>2026-12-09</td></tr>
+<tr><td>Danaher Corporation</td><td>Field Service Engineer (m/f/d) – Centrifugation Raum Frankfurt/würzburg/heilbronn</td><td>Frankfurt +2</td><td>2026-12-09</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Servicemonteur Sicherheitstechnik (m/w/d)</td><td>Hannover +1</td><td>2026-12-09</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Servicemonteur (m/w/d) Sicherheitstechnik</td><td>Stuttgart +2</td><td>2026-12-09</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Servicetechniker (m/w/d) Feuerschutz</td><td>Munich +1</td><td>2026-12-09</td></tr>
+<tr><td>LOVISA</td><td>Aushilfe Gesucht (m/w/d)</td><td>Berlin</td><td>2026-12-09</td></tr>
+<tr><td>Levi Strauss & Co.</td><td>Verkäufer / Sales Stylist (m/w/d) (20-30 Stunden)</td><td>Berlin</td><td>2026-12-09</td></tr>
+<tr><td>Dyson</td><td>Verkaufsberater.in/sales Associate</td><td>Berlin</td><td>2026-12-09</td></tr>
+<tr><td>ALDI International Services GmbH & Co. oHG</td><td>Verkaufsmitarbeiter (m/w/d) Prager Straße 77, 3580 Horn</td><td>Hamburg</td><td>2026-12-09</td></tr>
+<tr><td>MANGO</td><td>Lagerist (m/w/d) In Teilzeit 20 Std./w.</td><td>MüNchen +1</td><td>2026-12-09</td></tr>
+<tr><td>Lidl & Kaufland Asia</td><td>Mitarbeiter Warenverräumung 09-12 Uhr Teilzeit (m/w/d)</td><td>Germany</td><td>2026-12-09</td></tr>
+<tr><td>Eurofins Scientific</td><td>Mitarbeiter Warenannahme & Laborbedarfversorgung Bereich Biologics (m/w/d)</td><td>Munich</td><td>2026-12-09</td></tr>
+<tr><td>Free People (URBN)</td><td>Urban Outfitters Sales Associate / Mitarbeiter In Im Verkauf - Hamburg, Germany</td><td>Hamburg</td><td>2026-12-09</td></tr>
+<tr><td>Mercedes-Benz</td><td>Versand Verpacker (m/w/d)</td><td>Neuhausen A.D. Fildern</td><td>2026-12-09</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer Getränke Midijob (m/w/d)</td><td>Dortmund</td><td>2026-12-09</td></tr>
+<tr><td>WTW / Willis Towers Watson</td><td>Werkstudent (m/w/d) in der Administration</td><td>Reutlingen +1</td><td>2026-12-09</td></tr>
+<tr><td>Pandora Jewellery</td><td>Executive Assistant (m/f/d) - Hamburg (1 Year Fixed-term)</td><td>Hamburg +1</td><td>2026-12-09</td></tr>
+<tr><td>Adstronauts GmbH</td><td>Kauffrau/-mann Für Büromanagement / Assistenz Der Geschäftsführung - Vollzeit (m/w/d)</td><td>Hannover</td><td>2026-12-09</td></tr>
 </table>
