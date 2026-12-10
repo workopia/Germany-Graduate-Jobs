@@ -12458,4 +12458,51 @@
 <tr><td>WTW / Willis Towers Watson</td><td>Werkstudent (m/w/d) in der Administration</td><td>Reutlingen +1</td><td>2026-12-09</td></tr>
 <tr><td>Pandora Jewellery</td><td>Executive Assistant (m/f/d) - Hamburg (1 Year Fixed-term)</td><td>Hamburg +1</td><td>2026-12-09</td></tr>
 <tr><td>Adstronauts GmbH</td><td>Kauffrau/-mann Für Büromanagement / Assistenz Der Geschäftsführung - Vollzeit (m/w/d)</td><td>Hannover</td><td>2026-12-09</td></tr>
+<tr><td>ZEISS Group</td><td>Internship - Internal Venturing (f/m/x)</td><td>Oberkochen +1</td><td>2026-12-10</td></tr>
+<tr><td>Deutz AG</td><td>Köln Werkstudent (mwd) Corporate Governance Internes Kontrollsystem (iks) Nw 51149</td><td>KöLn +1</td><td>2026-12-10</td></tr>
+<tr><td>SAP SE</td><td>Sap Ixp Intern (f/m/d) - Hcm (human Capital Management) Solution Advisory</td><td>Walldorf +1</td><td>2026-12-10</td></tr>
+<tr><td>Bosch Group</td><td>Praktikum Im Bereich Commercial Excellence</td><td>MüNchen +1</td><td>2026-12-10</td></tr>
+<tr><td>Auterion</td><td>Gnc Intern</td><td>Munich</td><td>2026-12-10</td></tr>
+<tr><td>Allianz SE</td><td>Intern - Allianz Consulting - Insurance Transformation (m/f/d)</td><td>UnterföHring (Bei MüNchen)</td><td>2026-12-10</td></tr>
+<tr><td>RWE AG</td><td>Business Excellence Internship</td><td>Wuppertal</td><td>2026-12-10</td></tr>
+<tr><td>Bosch Group</td><td>Praktikum In Personalmanagement</td><td>Reutlingen +1</td><td>2026-12-10</td></tr>
+<tr><td>Puma</td><td>Internship Marketing Content Production</td><td>Germany</td><td>2026-12-10</td></tr>
+<tr><td>Qualcomm Technologies GmbH</td><td>Fy27 Intern – Automated Driving Functions - 6 Months, Munich, germany</td><td>Munich</td><td>2026-12-10</td></tr>
+<tr><td>Rolls-Royce Deutschland</td><td>Intern Critical Part Lifing</td><td>Dahlewitz</td><td>2026-12-10</td></tr>
+<tr><td>Ferrero LADM</td><td>Praktikant Marketing (w/m/d)</td><td>Frankfurt Am Main</td><td>2026-12-10</td></tr>
+<tr><td>createyourowncareer</td><td>Bremen Praktikum Redaktion (wmd)</td><td>Bremen</td><td>2026-12-10</td></tr>
+<tr><td>Apple</td><td>Internship - 3d Scene Reconstruction Engineer</td><td>Germany</td><td>2026-12-10</td></tr>
+<tr><td>HUGO BOSS AG</td><td>Internship R&d Fabrics & Trimmings Boss Ww (m/f/d)</td><td>Reutlingen</td><td>2026-12-10</td></tr>
+<tr><td>Bosch Rexroth</td><td>Pflichtpraktikum In Der Entwicklung Und Konstruktion</td><td>Stuttgart</td><td>2026-12-10</td></tr>
+<tr><td>Bosch Group</td><td>Junior Managers Program (trainee) - Start Your Leadership Journey In Hr Tech, Digitalization And Genai</td><td>Gerlingen +1</td><td>2026-12-10</td></tr>
+<tr><td>Bosch Group</td><td>Junior Managers Program (trainee) - Start Your Leadership Journey In Purchasing</td><td>Gerlingen +1</td><td>2026-12-10</td></tr>
+<tr><td>Bosch Group</td><td>Junior Managers Program (trainee) - Start Your Leadership Journey In Controlling</td><td>Gerlingen +1</td><td>2026-12-10</td></tr>
+<tr><td>Bechtle AG</td><td>It Mitarbeiter Support / Service Desk (w/m/d)</td><td>Dortmund +1</td><td>2026-12-10</td></tr>
+<tr><td>Bechtle AG</td><td>Softwareentwickler Microservice (w/m/d)</td><td>Neckarsulm +1</td><td>2026-12-10</td></tr>
+<tr><td>Lovehoney Group</td><td>Sales Data Analyst (part-time)</td><td>Berlin +1</td><td>2026-12-10</td></tr>
+<tr><td>SIXT</td><td>Applied Ai Engineer (m/w/d)</td><td>Munich +1</td><td>2026-12-10</td></tr>
+<tr><td>Smiths Group</td><td>Bilanzbuchhalter (m/w/d)</td><td>Wiesbaden</td><td>2026-12-10</td></tr>
+<tr><td>bk-berater</td><td>Lohn- Und Gehaltsbuchhalter In Ammerbuch (m/w/d)</td><td>Ammerbuch</td><td>2026-12-10</td></tr>
+<tr><td>Bosch Group</td><td>Pflichtpraktikum Hyperautomation Und Business Process Management</td><td>Stuttgart +1</td><td>2026-12-10</td></tr>
+<tr><td>ELIA SYSTEM OPERATOR NVSA</td><td>Business Analyst (f/m/d)</td><td>Germany</td><td>2026-12-10</td></tr>
+<tr><td>Trumpf</td><td>Servicetechniker (w/m/d) Im Service-innendienst</td><td>Freiburg Im Breisgau</td><td>2026-12-10</td></tr>
+<tr><td>Yara International ASA</td><td>Stellvertretender Meister Mechanische Instandhaltung (m/w/d)</td><td>Poppendorf</td><td>2026-12-10</td></tr>
+<tr><td>Zeppelin</td><td>Außendienstmechatroniker (m/w/d) Baumaschinen</td><td>Magdeburg +1</td><td>2026-12-10</td></tr>
+<tr><td>Zeppelin</td><td>Wartungstechniker Baumaschinen Außendienst (m/w/d)</td><td>Magdeburg +1</td><td>2026-12-10</td></tr>
+<tr><td>Chubb Corp</td><td>Servicetechniker (m/w/d)</td><td>Bornaer StraßE</td><td>2026-12-10</td></tr>
+<tr><td>Aerones</td><td>Field Robotic Operator / Vēja Turbīnu Tehniķis</td><td>Latgale Suburb</td><td>2026-12-10</td></tr>
+<tr><td>E.ON</td><td>Anlagenmechaniker (m/w/d)</td><td>17098</td><td>2026-12-10</td></tr>
+<tr><td>Getinge</td><td>Servicetechniker Medizintechnik (m/w/d) Surgical Workflows - Großraum Berlin</td><td>Berlin +1</td><td>2026-12-10</td></tr>
+<tr><td>Getinge</td><td>Servicetechniker (m/w/d) Medizintechnik: Infection Control - Großraum Stuttgart</td><td>GroßRaum Stuttgart</td><td>2026-12-10</td></tr>
+<tr><td>thomas-group</td><td>Mitarbeiter Instandhaltung - Mechatroniker - Industriemechaniker - Elektriker(m/w)</td><td>Rennerod +1</td><td>2026-12-10</td></tr>
+<tr><td>Carrier Global</td><td>Servicetechniker Im Außendienst (m/w/d) – Region Bad Hersfeld / Fulda</td><td>Bad Hersfeld +1</td><td>2026-12-10</td></tr>
+<tr><td>MediaMarktSaturn</td><td>Kundenberater Verkauf - Schwerpunkt Tv & Sounds (m/w/d)</td><td>Dusseldorf</td><td>2026-12-10</td></tr>
+<tr><td>Mango</td><td>Verkäufer (m/w/d) Als Aushilfe 9,5 Std./w.</td><td>Hamburg</td><td>2026-12-10</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer Als Fachkraft / Quereinsteiger Frischetheke (m/w/d)</td><td>Cologne</td><td>2026-12-10</td></tr>
+<tr><td>Skechers U.S.A.</td><td>Verkäufer (m/w/d) Im Einzelhandel, Teilzeit - Berlin, Tauentzienstraße</td><td>Berlin</td><td>2026-12-10</td></tr>
+<tr><td>Hellmann Worldwide Logistics SE & Co. KG</td><td>Ausbildung Als Kaufmann Für Spedition- Und Logistikdienstleistungen (m/w/d) Mit Schwerpunkt Landverkehr Zum 01.08.2027</td><td>OsnabrüCk +1</td><td>2026-12-10</td></tr>
+<tr><td>Gebrueder Weiss GmbH</td><td>Sachbearbeiter*in - Transportkoordinator*in (m/w/d)</td><td>Lauterach +1</td><td>2026-12-10</td></tr>
+<tr><td>Johnson Controls</td><td>Studentische Hilfskraft (m/w/d) Administrative Digitalisierung</td><td>Ratingen +1</td><td>2026-12-10</td></tr>
+<tr><td>Dow</td><td>Site Logistics Verlader (m/w/d)</td><td>Stade +1</td><td>2026-12-10</td></tr>
+<tr><td>caritas-nah-am-naechsten</td><td>Verwaltungsmitarbeiter (m/w/d) Schwerpunkt Buchhaltung</td><td>Lenggries +1</td><td>2026-12-10</td></tr>
 </table>
