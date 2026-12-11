@@ -12505,4 +12505,42 @@
 <tr><td>Johnson Controls</td><td>Studentische Hilfskraft (m/w/d) Administrative Digitalisierung</td><td>Ratingen +1</td><td>2026-12-10</td></tr>
 <tr><td>Dow</td><td>Site Logistics Verlader (m/w/d)</td><td>Stade +1</td><td>2026-12-10</td></tr>
 <tr><td>caritas-nah-am-naechsten</td><td>Verwaltungsmitarbeiter (m/w/d) Schwerpunkt Buchhaltung</td><td>Lenggries +1</td><td>2026-12-10</td></tr>
+<tr><td>Apple</td><td>Internship - Cellular Rf Transmitter Systems Engineering</td><td>Germany</td><td>2026-12-11</td></tr>
+<tr><td>Bosch Rexroth AG</td><td>Pflichtpraktikum In Der Entwicklung Und Konstruktion</td><td>Bietigheim +1</td><td>2026-12-11</td></tr>
+<tr><td>Bosch Group</td><td>Pflichtpraktikum Im Bereich Human Resources</td><td>Stuttgart</td><td>2026-12-11</td></tr>
+<tr><td>Allianz Technology SE</td><td>Intern In Acquisition &amp; Sales (m/f/d)</td><td>Frankfurt +1</td><td>2026-12-11</td></tr>
+<tr><td>Bolton Group S.r.l</td><td>Intern Sustainable Development/ Praktikant Sustainable Development (m/w/d)</td><td>Karlsruhe</td><td>2026-12-11</td></tr>
+<tr><td>PUMA</td><td>Internship Sports Marketing Motorsport</td><td>Germany</td><td>2026-12-11</td></tr>
+<tr><td>Kaufland Stiftung & Co. KG</td><td>Trainee Zur Führungskraft - Filiale (m/w/d) 2027, Großraum Leinefelde</td><td>Leinefelde</td><td>2026-12-11</td></tr>
+<tr><td>Bosch Group</td><td>Junior Managers Program (trainee) - Starte Deine Leadership Journey Im Bereich Sales Mobility</td><td>Gerlingen +1</td><td>2026-12-11</td></tr>
+<tr><td>Bosch Group</td><td>Junior Managers Program (trainee) - Start Your Leadership Journey In Corporate Research</td><td>Gerlingen +1</td><td>2026-12-11</td></tr>
+<tr><td>Jobgether</td><td>Gtm Engineer</td><td>Germany</td><td>2026-12-11</td></tr>
+<tr><td>Jobgether</td><td>Software Engineer: Core</td><td>Germany</td><td>2026-12-11</td></tr>
+<tr><td>Gebrueder Weiss GmbH</td><td>It Support Mitarbeiter*in (m/w/d)</td><td>Lauterach +1</td><td>2026-12-11</td></tr>
+<tr><td>Bechtle AG</td><td>It Support Agent (w/m/d)</td><td>Neckarsulm +2</td><td>2026-12-11</td></tr>
+<tr><td>Publicis Sapient</td><td>Digital Marketing & Data Analyst - Associate</td><td>Viale Stelvio</td><td>2026-12-11</td></tr>
+<tr><td>Publicis Sapient</td><td>Digital Marketing & Data Analyst - Associate - Automotive</td><td>Viale Stelvio</td><td>2026-12-11</td></tr>
+<tr><td>Jobgether</td><td>Ai Automation Specialist For Podcast Production (longform, Shorts, Social Media)</td><td>Germany</td><td>2026-12-11</td></tr>
+<tr><td>Power Solutions</td><td>Wertanalyst (m/w/d) Schwerpunkt Mechanische Konzepte Und Komponentenkalkulation</td><td>Friedrichshafen +1</td><td>2026-12-11</td></tr>
+<tr><td>Heidelberg Materials</td><td>Schlosser/mechaniker/elektriker (m/w/d) In Der Steinfertigung</td><td>Neukloster +1</td><td>2026-12-11</td></tr>
+<tr><td>Ariston Holding N.V</td><td>Servicetechniker (m/w/d) Heiztechnik & Wärmepumpe In Bremen / Oldenburg</td><td>Bremen</td><td>2026-12-11</td></tr>
+<tr><td>Ariston Holding N.V</td><td>Servicetechniker (m/w/d) Heiztechnik & Wärmepumpe In Hannover / Celle / Soltau</td><td>Hanover</td><td>2026-12-11</td></tr>
+<tr><td>Ariston Holding N.V</td><td>Servicetechniker (m/w/d) Heiztechnik & Wärmepumpe In Baden-württemberg</td><td>Karlsruhe</td><td>2026-12-11</td></tr>
+<tr><td>Ariston Holding N.V</td><td>Servicetechniker (m/w/d) Heiztechnik & Wärmepumpe In Ulm</td><td>Ulm</td><td>2026-12-11</td></tr>
+<tr><td>Carrier Global</td><td>Servicetechniker (m/w/d) Im Außendienst</td><td>Morfelden</td><td>2026-12-11</td></tr>
+<tr><td>Carrier Global</td><td>Servicetechniker Außendienst Vn Würzburg</td><td>Bergius</td><td>2026-12-11</td></tr>
+<tr><td>Sulzer</td><td>Field Service Techniker Wasser- Und Abwassertechnik (w/m/d)</td><td>Munich</td><td>2026-12-11</td></tr>
+<tr><td>Grundfos Holding A/S</td><td>Servicetechniker (m/w/d)</td><td>Augsburg +2</td><td>2026-12-11</td></tr>
+<tr><td>Suewag Energie AG</td><td>Serviceteammonteur Strom & Gas (m/w/d)</td><td>Karlstein</td><td>2026-12-11</td></tr>
+<tr><td>Nilfisk</td><td>Servicetechniker/in (w/m/d) Im Außendienst Schleswig Holstein</td><td>Bellenberg</td><td>2026-12-11</td></tr>
+<tr><td>PAE/Amentum</td><td>Maas Technician</td><td>Oconus</td><td>2026-12-11</td></tr>
+<tr><td>Azenta Life Sciences</td><td>Servicetechniker (m/w/d) Für Automatisierungs- Und Kälteanlagen – Biberach (germany)</td><td>Ulm</td><td>2026-12-11</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Dortmund</td><td>2026-12-11</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer Mit Kassiertätigkeit (m/w/d)</td><td>Saarbruecken</td><td>2026-12-11</td></tr>
+<tr><td>H&M</td><td>Verkäufer M/w/d 10-20h</td><td>Cologne</td><td>2026-12-11</td></tr>
+<tr><td>H&M</td><td>Verkäufer Teilzeit - Alsterhaus Hamburg (m/w/d)</td><td>Hamburg</td><td>2026-12-11</td></tr>
+<tr><td>Implenia Schweiz AG</td><td>Logistikkoordinator Baulogistik (m/w/d) - Lübben</td><td>LüBben +1</td><td>2026-12-11</td></tr>
+<tr><td>Implenia Schweiz AG</td><td>Logistikkoordinator Baulogistik (m/w/d) Nürnberg</td><td>NüRnberg +1</td><td>2026-12-11</td></tr>
+<tr><td>Post CH AG</td><td>Lehre Als Logistiker:in Efz Distribution Sortierzentrum</td><td>HäRkingen</td><td>2026-12-11</td></tr>
+<tr><td>Ernst & Young Global Ltd</td><td>Executive Assistant With Fluent German</td><td>Katowice</td><td>2026-12-11</td></tr>
 </table>
