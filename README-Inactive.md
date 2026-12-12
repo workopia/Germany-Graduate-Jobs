@@ -12543,4 +12543,63 @@
 <tr><td>Implenia Schweiz AG</td><td>Logistikkoordinator Baulogistik (m/w/d) Nürnberg</td><td>NüRnberg +1</td><td>2026-12-11</td></tr>
 <tr><td>Post CH AG</td><td>Lehre Als Logistiker:in Efz Distribution Sortierzentrum</td><td>HäRkingen</td><td>2026-12-11</td></tr>
 <tr><td>Ernst & Young Global Ltd</td><td>Executive Assistant With Fluent German</td><td>Katowice</td><td>2026-12-11</td></tr>
+<tr><td>Fraport AG Frankfurt Airport Services Worldwide</td><td>Pflichtpraktikum Mit Schwerpunkt Business Process Management Und Ai</td><td>Frankfurt Am Main</td><td>2026-12-12</td></tr>
+<tr><td>Fraport AG Frankfurt Airport Services Worldwide</td><td>Pflichtpraktikum In Der Fraport Academy Am Flughafen Frankfurt</td><td>Frankfurt Am Main</td><td>2026-12-12</td></tr>
+<tr><td>Fraport AG Frankfurt Airport Services Worldwide</td><td>Pflichtpraktikum / Hochschulpraktikum Im Bereich Ground Services Mit Schwerpunkt Kommunikation</td><td>Frankfurt Am Main</td><td>2026-12-12</td></tr>
+<tr><td>EssilorLuxottica</td><td>Human Resources Information Systems Internship</td><td>Agordo</td><td>2026-12-12</td></tr>
+<tr><td>NEURA Robotics</td><td>Marketing Internship With Focus On Events (human)</td><td>Metzingen +2</td><td>2026-12-12</td></tr>
+<tr><td>Puma</td><td>Internship Teamsports Apparel</td><td>Puma Way Headquarters</td><td>2026-12-12</td></tr>
+<tr><td>Boston Scientific</td><td>Rhythm Management Process & Programs Intern</td><td>Madrid +1</td><td>2026-12-12</td></tr>
+<tr><td>Planet</td><td>Working Student, Professional Services</td><td>Berlin</td><td>2026-12-12</td></tr>
+<tr><td>Bosch Rexroth</td><td>Internship: Global Recruiting Governance & Diversity, Equity And Inclusion (m/f/d)</td><td>Stuttgart</td><td>2026-12-12</td></tr>
+<tr><td>ZEISS Group</td><td>Praktikum - Brand Data Management Im Bereich Brand Intelligence (m/w/x)</td><td>Oberkochen +1</td><td>2026-12-12</td></tr>
+<tr><td>Publicis Sapient</td><td>Praktikant*in People & Culture (w/m/d)</td><td>Dusseldorf</td><td>2026-12-12</td></tr>
+<tr><td>Payback</td><td>Intern Mobile Innovation Marketing & Business Analytics (m/f/d)</td><td>MüNchen +1</td><td>2026-12-12</td></tr>
+<tr><td>Payback</td><td>Internship Gamified Marketing (m/f/d)</td><td>Munich</td><td>2026-12-12</td></tr>
+<tr><td>Tchibo GmbH</td><td>Praktikum Quality Standards & Sustainability Non Food (m/w/d)</td><td>Postleitzahl Eingeben Entfernung 5 Km 10 Km 15 Km 50 Km 75 Km 100 Km 150 Km</td><td>2026-12-12</td></tr>
+<tr><td>RATIONAL AG</td><td>Initiativbewerbung Für Studierende</td><td>Germany</td><td>2026-12-12</td></tr>
+<tr><td>Mondelez</td><td>Project & Data Management Intern - Taste The Future (m/w/d)</td><td>Bremen +1</td><td>2026-12-12</td></tr>
+<tr><td>American Express</td><td>Campus - Internship Programme - Marketing & Business Development - 2027 (frankfurt)</td><td>Frankfurt A. Main</td><td>2026-12-12</td></tr>
+<tr><td>Bosch Rexroth</td><td>Praktikum Im Bereich Commercial Excellence</td><td>MüNchen +1</td><td>2026-12-12</td></tr>
+<tr><td>Raisin</td><td>Intern Bank Intelligence (m/f/d)</td><td>Berlin +1</td><td>2026-12-12</td></tr>
+<tr><td>Allianz SE</td><td>Intern In Acquisition & Sales (m/f/d)</td><td>Frankfurt +1</td><td>2026-12-12</td></tr>
+<tr><td>OBI</td><td>Ausbildung - Kaufmann / Kauffrau Im Einzelhandel (alle Geschlechter)</td><td>Jena +1</td><td>2026-12-12</td></tr>
+<tr><td>Bosch Group</td><td>Junior Managers Program (trainee) - Start Your Leadership Journey In Sales Mobility</td><td>Gerlingen +1</td><td>2026-12-12</td></tr>
+<tr><td>Deutsches Zentrum fuer Luft- und Raumfahrt e.V</td><td>Ingenieur/in (w/m/d) - Software-entw. Von Sicheren Ip-basierten Protokollen Für Satellitenkomm.</td><td>Munich</td><td>2026-12-12</td></tr>
+<tr><td>Deutsches Zentrum fuer Luft- und Raumfahrt e.V</td><td>C++ Softwareentwickler/in (w/m/d) - Optimierung Von Hochgeschwindigkeitsnetzwerken</td><td>Germany</td><td>2026-12-12</td></tr>
+<tr><td>Deutsches Zentrum fuer Luft- und Raumfahrt e.V</td><td>Regelungs- Und Softwareingenieur/in (w/m/d)</td><td>Munich</td><td>2026-12-12</td></tr>
+<tr><td>Accenture</td><td>Backend Developer (all Genders)</td><td>Aachen +1</td><td>2026-12-12</td></tr>
+<tr><td>Snowflake</td><td>Software Engineer - Database Search</td><td>Berlin</td><td>2026-12-12</td></tr>
+<tr><td>Vontobel</td><td>Support Center</td><td>DüSseldorf +1</td><td>2026-12-12</td></tr>
+<tr><td>Konecranes</td><td>It-operational Technology Support-spezialist*in</td><td>Uslar +1</td><td>2026-12-12</td></tr>
+<tr><td>Bosch Rexroth</td><td>Pflichtpraktikum Im Bereich Agile Softwareentwicklung, Automatisierung & Ki</td><td>Abstatt</td><td>2026-12-12</td></tr>
+<tr><td>Bosch Rexroth</td><td>Internship In Genai Knowledge Assistant For Engineering</td><td>Wernau (Neckar)</td><td>2026-12-12</td></tr>
+<tr><td>Avanade</td><td>Ai Engineer (w/m/x) Germany</td><td>Munich +1</td><td>2026-12-12</td></tr>
+<tr><td>Bosch Group</td><td>Expert Engineer - Robotics Ai Deployment (f/m/div.)</td><td>Renningen +1</td><td>2026-12-12</td></tr>
+<tr><td>STMicroelectronics</td><td>Planning Analytics & Reporting Specialist (fixed Term Contract)</td><td>Germany</td><td>2026-12-12</td></tr>
+<tr><td>Jobgether</td><td>Ai Developer</td><td>Germany</td><td>2026-12-12</td></tr>
+<tr><td>DKB AG</td><td>Business Analyst - Fokus Prozesse</td><td>Germany</td><td>2026-12-12</td></tr>
+<tr><td>DKB AG</td><td>Business Analyst Kreditrisikomanagement</td><td>Germany</td><td>2026-12-12</td></tr>
+<tr><td>DKB AG</td><td>Business Analyst (m/w/d) - Bereich Finanzen</td><td>Germany</td><td>2026-12-12</td></tr>
+<tr><td>DZ Bank AG Deutsche Zentral-Genossenschaftsbank</td><td>Business Analyst Kapitalmarkt / Data Analytics M/w/d</td><td>Frankfurt Am Main</td><td>2026-12-12</td></tr>
+<tr><td>Jobgether</td><td>Freelance U.s. Gaap Accountant</td><td>Germany</td><td>2026-12-12</td></tr>
+<tr><td>ISG (Information Services Group)</td><td>Service Delivery Leader, Governance Services, Germany, Switzerland, Or France</td><td>Frankfurt +1</td><td>2026-12-12</td></tr>
+<tr><td>bk-berater</td><td>Finanzbuchhalter (m/w/d)</td><td>Ammerbuch</td><td>2026-12-12</td></tr>
+<tr><td>KION North America Corporation</td><td>Servicetechniker (m/w/d) In Vollzeit</td><td>Bruchsal +1</td><td>2026-12-12</td></tr>
+<tr><td>Roche</td><td>Praktikant:in Im Service Außendienst Medizintechnik Im Raum Köln, Bonn, Aachen, Düsseldorf, Südliches Ruhrgebiet (m/w/d)</td><td>KöLn</td><td>2026-12-12</td></tr>
+<tr><td>Vertiv</td><td>Customer Engineer Thermal</td><td>Frankfurt Am Main</td><td>2026-12-12</td></tr>
+<tr><td>Ariston Holding N.V</td><td>Servicetechniker (m/w/d) Gebiet Ludwigshafen Und Umgebung</td><td>MöRfelden</td><td>2026-12-12</td></tr>
+<tr><td>Mars</td><td>Elektriker / Elektroniker (m/w/d) Instandhaltung</td><td>North Rhine +1</td><td>2026-12-12</td></tr>
+<tr><td>Abbott Laboratories</td><td>Inhouse Service Technician (m/f/d) Molecular Diagnostics, Fixed-term For 1 Year</td><td>Wiesbaden-Delkenheim</td><td>2026-12-12</td></tr>
+<tr><td>Getinge AB</td><td>Servicetechniker (m/w/d) Medizintechnik: Infection Control - Großraum Stuttgart</td><td>Rastatt +1</td><td>2026-12-12</td></tr>
+<tr><td>Getinge AB</td><td>Servicetechniker Medizintechnik (m/w/d) Surgical Workflows - Großraum Berlin</td><td>Karlsruhe</td><td>2026-12-12</td></tr>
+<tr><td>Vonovia SE</td><td>Berlin Schlosser (mwd) Vonovia Technischer Service Berlin Süd Berl 10115</td><td>Berlin +2</td><td>2026-12-12</td></tr>
+<tr><td>Honeywell</td><td>Field Service Techniker (m/w/d) Gebäudeautomation</td><td>Regensburg +1</td><td>2026-12-12</td></tr>
+<tr><td>Siemens AG</td><td>Servicetechniker (w/m/d) Leit- Und Sicherungstechnik</td><td>Halle - Sachsen-Anhalt - Germany +1</td><td>2026-12-12</td></tr>
+<tr><td>OBI</td><td>Verkäufer Garten - Hartware Und Saisonware (alle Geschlechter)</td><td>Munster</td><td>2026-12-12</td></tr>
+<tr><td>Tchibo GmbH</td><td>Verkäufer (m/w/d), Teilzeit, Hamburg (wandsbek)</td><td>Hamburg</td><td>2026-12-12</td></tr>
+<tr><td>Freudenberg Home and Cleaning Solutions</td><td>Customer Service Specialist With German</td><td>Brasov +1</td><td>2026-12-12</td></tr>
+<tr><td>uksh</td><td>Mitarbeitende (m/w/d) Für Verwaltung Und Büroorganisation</td><td>Kiel</td><td>2026-12-12</td></tr>
+<tr><td>Implenia Schweiz AG</td><td>Logistikkoordinator Baulogistik (m/w/d) - Hamburg</td><td>Hamburg +1</td><td>2026-12-12</td></tr>
+<tr><td>Implenia Schweiz AG</td><td>Logistikkoordinator Baulogistik (m/w/d) - Jena</td><td>Jena +2</td><td>2026-12-12</td></tr>
 </table>

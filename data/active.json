@@ -1,7 +1,121 @@
 {
- "asOf": "2026-12-11",
- "count": 835,
+ "asOf": "2026-12-12",
+ "count": 839,
  "jobs": {
+  "08b5d96fb583467bc53fffa366ebc7f3": {
+   "id": "08b5d96fb583467bc53fffa366ebc7f3",
+   "company": "W. L. Gore & Associates Inc",
+   "role": "Internship Digital Marketing & Marketing Communications (f/m/d)",
+   "location": "Munich"
+  },
+  "230fe93beb9eacb047b0a6345211fc44": {
+   "id": "230fe93beb9eacb047b0a6345211fc44",
+   "company": "AGCO",
+   "role": "Praktikant / Werkstudent (m/w/d) Im Bereich Fendt Go-to-market Training (sose 2027)",
+   "location": "Kempten Allgau"
+  },
+  "0dd0544fb3eb07e05946a69fe97cb2dd": {
+   "id": "0dd0544fb3eb07e05946a69fe97cb2dd",
+   "company": "AGCO",
+   "role": "Praktikant / Werkstudent (m/w/d) Im Bereich Fendt Market Management Traktoren (sose 2027)",
+   "location": "Kempten Allgau"
+  },
+  "b8598601e0aef1987e5441775f556edb": {
+   "id": "b8598601e0aef1987e5441775f556edb",
+   "company": "AGCO",
+   "role": "Praktikant / Werkstudent (m/w/d) Im Bereich Für Den Bereicht Fendt Sales Operations (sose 2027)",
+   "location": "Kempten Allgau"
+  },
+  "abe7a66f7d82e1f491258c6de096bfc9": {
+   "id": "abe7a66f7d82e1f491258c6de096bfc9",
+   "company": "AGCO",
+   "role": "Praktikant (m/w/d) Im Bereich Product Content (sose 2027)",
+   "location": "Kempten Allgau"
+  },
+  "909c56eecd9dbaa8daa076c923500da2": {
+   "id": "909c56eecd9dbaa8daa076c923500da2",
+   "company": "AGCO",
+   "role": "Praktikant (m/w/d) Im Bereich Versuch - Getriebe, Bremse, Vorderachse, Pneumatik (sose 2027)",
+   "location": "Kempten Allgau"
+  },
+  "b9c27e07dad9518a686b072e07d18c29": {
+   "id": "b9c27e07dad9518a686b072e07d18c29",
+   "company": "AGCO",
+   "role": "Praktikant (m/w/d) Im Bereich Ai / Data Mining / Big Data / Datenanalyse (sose 2027)",
+   "location": "Kempten Allgau"
+  },
+  "2c00e2f3315113208d319491e7406ff9": {
+   "id": "2c00e2f3315113208d319491e7406ff9",
+   "company": "AGCO",
+   "role": "Praktikant/werkstudent (m/w/d) Im Bereich Globales Qualitätsmanagement/product Integrity (sose 2027)",
+   "location": "Kempten Allgau"
+  },
+  "7d577f479c80c81e88221f85801db276": {
+   "id": "7d577f479c80c81e88221f85801db276",
+   "company": "AGCO",
+   "role": "Praktikant/ Werkstudent (m/w/d) Im Bereich Recht / Wirtschaftsrecht (sose 2027)",
+   "location": "Kempten Allgau"
+  },
+  "d60bd9657a831e6e79719c35c3514936": {
+   "id": "d60bd9657a831e6e79719c35c3514936",
+   "company": "AGCO",
+   "role": "Praktikant / Werkstudent (m/w/d) Im Bereich Fendt Go-to-market - Team Logistics (sose 2027)",
+   "location": "Kempten Allgau"
+  },
+  "93ad07265177e3694cbdf54ec4d503e0": {
+   "id": "93ad07265177e3694cbdf54ec4d503e0",
+   "company": "AGCO",
+   "role": "Praktikant (m/w/d) Im Produktmanagement Traktor & Precision Farming (sose 2027)",
+   "location": "Kempten Allgau"
+  },
+  "a493b41ec987ce44b14452efd8c6f83f": {
+   "id": "a493b41ec987ce44b14452efd8c6f83f",
+   "company": "Fendt",
+   "role": "Praktikant / Werkstudent (m/w/d) Im Bereich Fendt Commercial Pricing (sose 2027)",
+   "location": "Kempten Allgau"
+  },
+  "d8e18912559366282fda5bf3cf45f652": {
+   "id": "d8e18912559366282fda5bf3cf45f652",
+   "company": "SGL Carbon",
+   "role": "Praktikant (m/w/d) Im Bereich Site Environment, Health & Safety",
+   "location": "Augsburg"
+  },
+  "4bf316bbc7b656db2e3aa23a639d5eeb": {
+   "id": "4bf316bbc7b656db2e3aa23a639d5eeb",
+   "company": "Sonova Group",
+   "role": "Intern - Product Sustainability Analyst (m/f/d)",
+   "location": "Hannover +1"
+  },
+  "1ce84239c2c76419202b322899f055dd": {
+   "id": "1ce84239c2c76419202b322899f055dd",
+   "company": "Zalando",
+   "role": "Intern Merchandising And Planning - Private Labels (all Genders)",
+   "location": "Berlin +1"
+  },
+  "09ca0f5d2bb8508ab5f53d086871116c": {
+   "id": "09ca0f5d2bb8508ab5f53d086871116c",
+   "company": "Baker Hughes",
+   "role": "Intern – System Engineering – 2027 (m/f/d)",
+   "location": "Strasse 1"
+  },
+  "405ba3f89feb011aad87b3d8f616febe": {
+   "id": "405ba3f89feb011aad87b3d8f616febe",
+   "company": "Halfspace ApS",
+   "role": "Praktikum Industry Consulting – Energy & Utilities (all Genders)",
+   "location": "Kronberg +1"
+  },
+  "a2d9e9edf12f2afe9fbbcc530509775f": {
+   "id": "a2d9e9edf12f2afe9fbbcc530509775f",
+   "company": "Freudenberg Home and Cleaning Solutions",
+   "role": "Intern (f/m/d) Corporate Treasury And Finance",
+   "location": "Weinheim +1"
+  },
+  "a7a5d903f3b884d44f4f97161618c3a4": {
+   "id": "a7a5d903f3b884d44f4f97161618c3a4",
+   "company": "Sonova",
+   "role": "Intern - Product Sustainability Analyst (m/f/d)",
+   "location": "Germany"
+  },
   "5e67e4f62d7eafd61b2c4c6f296ba827": {
    "id": "5e67e4f62d7eafd61b2c4c6f296ba827",
    "company": "Infineon",
@@ -37,6 +151,12 @@
    "company": "Neumann Kaffee Gruppe",
    "role": "Legal Intern (f/m/d) For Two Months In March And April 2027",
    "location": "Hamburg"
+  },
+  "34530d764dfee68401aaf4ef7dddc54d": {
+   "id": "34530d764dfee68401aaf4ef7dddc54d",
+   "company": "Boston Consulting Group",
+   "role": "Intern — Recruiting And Event Management (all Genders)",
+   "location": "MüNchen +1"
   },
   "8bf7f3e78dd32ad0cdfabc49f6f8b7da": {
    "id": "8bf7f3e78dd32ad0cdfabc49f6f8b7da",
@@ -362,131 +482,23 @@
    "role": "Saint Laurent Intern - Retail Management Central Europe W/m/d",
    "location": "Munich +1"
   },
-  "dbb80424dc62e2babf918c570794fe6f": {
-   "id": "dbb80424dc62e2babf918c570794fe6f",
-   "company": "Fraport AG Frankfurt Airport Services Worldwide",
-   "role": "Pflichtpraktikum Mit Schwerpunkt Business Process Management Und Ai",
-   "location": "Frankfurt Am Main"
-  },
-  "3714251ecc89157b1578103095700a47": {
-   "id": "3714251ecc89157b1578103095700a47",
-   "company": "Fraport AG Frankfurt Airport Services Worldwide",
-   "role": "Pflichtpraktikum In Der Fraport Academy Am Flughafen Frankfurt",
-   "location": "Frankfurt Am Main"
-  },
-  "13a44714a01c265e3342ec1b99ffdf94": {
-   "id": "13a44714a01c265e3342ec1b99ffdf94",
-   "company": "Fraport AG Frankfurt Airport Services Worldwide",
-   "role": "Pflichtpraktikum / Hochschulpraktikum Im Bereich Ground Services Mit Schwerpunkt Kommunikation",
-   "location": "Frankfurt Am Main"
-  },
-  "7658db40b4c2e46505c2d022c6ddd8aa": {
-   "id": "7658db40b4c2e46505c2d022c6ddd8aa",
-   "company": "EssilorLuxottica",
-   "role": "Human Resources Information Systems Internship",
-   "location": "Agordo"
-  },
-  "4c00e3b206c37204ac7a6632cfdfa359": {
-   "id": "4c00e3b206c37204ac7a6632cfdfa359",
-   "company": "NEURA Robotics",
-   "role": "Marketing Internship With Focus On Events (human)",
-   "location": "Metzingen +2"
-  },
-  "2ae216022ea8adb81971a10784e00d9c": {
-   "id": "2ae216022ea8adb81971a10784e00d9c",
-   "company": "Puma",
-   "role": "Internship Teamsports Apparel",
-   "location": "Puma Way Headquarters"
-  },
-  "45c2e4f569327173f3d5a4e5f9c155b8": {
-   "id": "45c2e4f569327173f3d5a4e5f9c155b8",
-   "company": "Boston Scientific",
-   "role": "Rhythm Management Process & Programs Intern",
-   "location": "Madrid +1"
-  },
-  "c79a86b1c39c260d7875aef72b016628": {
-   "id": "c79a86b1c39c260d7875aef72b016628",
-   "company": "Planet",
-   "role": "Working Student, Professional Services",
-   "location": "Berlin"
-  },
-  "dc37dda3fecda6b721284a2871a35905": {
-   "id": "dc37dda3fecda6b721284a2871a35905",
-   "company": "Bosch Rexroth",
-   "role": "Internship: Global Recruiting Governance & Diversity, Equity And Inclusion (m/f/d)",
-   "location": "Stuttgart"
-  },
-  "859d6ce637e641ed396f9bc82ce126d5": {
-   "id": "859d6ce637e641ed396f9bc82ce126d5",
-   "company": "ZEISS Group",
-   "role": "Praktikum - Brand Data Management Im Bereich Brand Intelligence (m/w/x)",
-   "location": "Oberkochen +1"
-  },
-  "9c13b5d74f02041043ef478ed49ba9a1": {
-   "id": "9c13b5d74f02041043ef478ed49ba9a1",
-   "company": "Publicis Sapient",
-   "role": "Praktikant*in People & Culture (w/m/d)",
-   "location": "Dusseldorf"
-  },
-  "a154d4fff063f33183b17eba1cbe1779": {
-   "id": "a154d4fff063f33183b17eba1cbe1779",
-   "company": "Payback",
-   "role": "Intern Mobile Innovation Marketing & Business Analytics (m/f/d)",
-   "location": "MüNchen +1"
-  },
-  "4849c7e73951e55c8712b59d41a878af": {
-   "id": "4849c7e73951e55c8712b59d41a878af",
-   "company": "Payback",
-   "role": "Internship Gamified Marketing (m/f/d)",
-   "location": "Munich"
-  },
-  "a1e923e391d7b4b678413c5153b5fb31": {
-   "id": "a1e923e391d7b4b678413c5153b5fb31",
-   "company": "Tchibo GmbH",
-   "role": "Praktikum Quality Standards & Sustainability Non Food (m/w/d)",
-   "location": "Postleitzahl Eingeben Entfernung 5 Km 10 Km 15 Km 50 Km 75 Km 100 Km 150 Km"
-  },
-  "91d0cb0c647a0a77d7201327ed5ea8d3": {
-   "id": "91d0cb0c647a0a77d7201327ed5ea8d3",
-   "company": "RATIONAL AG",
-   "role": "Initiativbewerbung Für Studierende",
-   "location": "Germany"
-  },
-  "fff96122f99397d63d72d57e9d473550": {
-   "id": "fff96122f99397d63d72d57e9d473550",
-   "company": "Mondelez",
-   "role": "Project & Data Management Intern - Taste The Future (m/w/d)",
-   "location": "Bremen +1"
-  },
-  "b6213cb6fed15ab7ead771cc31e965ac": {
-   "id": "b6213cb6fed15ab7ead771cc31e965ac",
-   "company": "American Express",
-   "role": "Campus - Internship Programme - Marketing & Business Development - 2027 (frankfurt)",
-   "location": "Frankfurt A. Main"
-  },
-  "8b15e0e7da2bb8401a7e8f60069e46bb": {
-   "id": "8b15e0e7da2bb8401a7e8f60069e46bb",
-   "company": "Bosch Rexroth",
-   "role": "Praktikum Im Bereich Commercial Excellence",
-   "location": "MüNchen +1"
-  },
-  "8d08f7c61661c99ad6e9aeeca93a4e34": {
-   "id": "8d08f7c61661c99ad6e9aeeca93a4e34",
-   "company": "Raisin",
-   "role": "Intern Bank Intelligence (m/f/d)",
-   "location": "Berlin +1"
-  },
-  "fc0ca7d21c6819ac31f926f50f1f1ce3": {
-   "id": "fc0ca7d21c6819ac31f926f50f1f1ce3",
-   "company": "Allianz SE",
-   "role": "Intern In Acquisition & Sales (m/f/d)",
-   "location": "Frankfurt +1"
+  "6efbab99d2b63ff8dc1e8f8be27ca1fc": {
+   "id": "6efbab99d2b63ff8dc1e8f8be27ca1fc",
+   "company": "UPS",
+   "role": "Operations Management Trainee (m/w/d)",
+   "location": "Koeln (Cologne) +1"
   },
   "a31c983fbc71b5a5d4d1a2a07dc7dc11": {
    "id": "a31c983fbc71b5a5d4d1a2a07dc7dc11",
    "company": "Kaufland Stiftung & Co. KG",
    "role": "Trainee Zur Führungskraft - Filiale (m/w/d) 2027, Großraum Leinefelde",
    "location": "Leinefelde"
+  },
+  "efdbd4b6dd5a5ab3442aca7e84ad31be": {
+   "id": "efdbd4b6dd5a5ab3442aca7e84ad31be",
+   "company": "OBI",
+   "role": "Ausbildung - Kaufmann / Kauffrau Im Einzelhandel (alle Geschlechter)",
+   "location": "Cologne"
   },
   "55ae600177ef9df7f1de12e423680766": {
    "id": "55ae600177ef9df7f1de12e423680766",
@@ -547,12 +559,6 @@
    "company": "BCD Chemie GmbH",
    "role": "Trainee Ai In It (m/w/d)",
    "location": "Essen +1"
-  },
-  "3c51135e0c0f47f49721e0b01b52035b": {
-   "id": "3c51135e0c0f47f49721e0b01b52035b",
-   "company": "OBI",
-   "role": "Ausbildung - Kaufmann / Kauffrau Im Einzelhandel (alle Geschlechter)",
-   "location": "Jena +1"
   },
   "5cec651eb7b8289164456ace9ae6bace": {
    "id": "5cec651eb7b8289164456ace9ae6bace",
@@ -956,12 +962,6 @@
    "role": "Junior Managers Program (trainee) - Initiativbewerbung",
    "location": "Gerlingen +1"
   },
-  "cc9b7da1d67e498f917534268dd5cbc8": {
-   "id": "cc9b7da1d67e498f917534268dd5cbc8",
-   "company": "Bosch Group",
-   "role": "Junior Managers Program (trainee) - Start Your Leadership Journey In Sales Mobility",
-   "location": "Gerlingen +1"
-  },
   "a89bb290ba542b9ad761a85af7f3c041": {
    "id": "a89bb290ba542b9ad761a85af7f3c041",
    "company": "OBI",
@@ -1105,6 +1105,18 @@
    "company": "BMW Group",
    "role": "Azubi Zum Mechatroniker (w/m/x) - Werk [19 Plätze]",
    "location": "Berlin"
+  },
+  "bbee7d402676a6637f8ebb1edf123853": {
+   "id": "bbee7d402676a6637f8ebb1edf123853",
+   "company": "BMW Group",
+   "role": "Werkstudent Softwareentwicklung Cost Engineering (w/m/x)",
+   "location": "Munich"
+  },
+  "6f3d9a546394881c24b70b833d3b0ab5": {
+   "id": "6f3d9a546394881c24b70b833d3b0ab5",
+   "company": "Mercedes-Benz",
+   "role": "Werkstudent*in Diagnose Und Softwareentwicklung",
+   "location": "Stuttgart"
   },
   "27b644a1a3165f3226a648130e7cb499": {
    "id": "27b644a1a3165f3226a648130e7cb499",
@@ -1346,6 +1358,30 @@
    "role": "Software Engineer - New Grad (2027 Start) - Berlin",
    "location": "Berlin"
   },
+  "7465c7234a6e213821c8455c8cdc1ade": {
+   "id": "7465c7234a6e213821c8455c8cdc1ade",
+   "company": "Infineon",
+   "role": "Working Student – Post-silicon Validation (f/m/div)",
+   "location": "Munich +1"
+  },
+  "3d72efcf4a9cbed7aa5a68d14d830f24": {
+   "id": "3d72efcf4a9cbed7aa5a68d14d830f24",
+   "company": "Danfoss AS",
+   "role": "It Site Support / Fachinformatiker Systemintegration (m/w/d)",
+   "location": "Germany"
+  },
+  "c243d9c85aa60411a699063062c9be93": {
+   "id": "c243d9c85aa60411a699063062c9be93",
+   "company": "Trumpf",
+   "role": "Softwareentwickler Hmi Euv (w/m/d)",
+   "location": "Stuttgart"
+  },
+  "b180312ef8fe61c8c19ca6bf55133c8d": {
+   "id": "b180312ef8fe61c8c19ca6bf55133c8d",
+   "company": "Covestro",
+   "role": "R&d Full-stack Engineer – Agentic Systems (m/f/d) – With Salary Details",
+   "location": "Leverkusen +2"
+  },
   "ca8045e4590e3c66b3e8922f6616c733": {
    "id": "ca8045e4590e3c66b3e8922f6616c733",
    "company": "Korber AG",
@@ -1364,11 +1400,35 @@
    "role": "Stellenbezeichnung: Hil Engineer / Developer (w/m/d)",
    "location": "Munich"
   },
+  "7c6642b6aebd48434060ac2e5a4f5a21": {
+   "id": "7c6642b6aebd48434060ac2e5a4f5a21",
+   "company": "Helsing",
+   "role": "Flight Control Software Engineer",
+   "location": "Munich +1"
+  },
   "8b05e74333a34e3f88574eba47abc59e": {
    "id": "8b05e74333a34e3f88574eba47abc59e",
    "company": "Trumpf",
    "role": "Fullstack Ai-enabled Software Engineer (w/m/d)",
    "location": "Ditzingen +1"
+  },
+  "6d4e1d6c623c5214e26ca835982fca65": {
+   "id": "6d4e1d6c623c5214e26ca835982fca65",
+   "company": "koerber",
+   "role": "Software Projects Engineer - Big Data (m/w/d)",
+   "location": "Market Schwaben"
+  },
+  "6cf51bba59b8f9f598173c9ee2785512": {
+   "id": "6cf51bba59b8f9f598173c9ee2785512",
+   "company": "koerber",
+   "role": "Studiumplus Softwareengineering (m/w/d) In Leingarten 2027",
+   "location": "Leingarten +1"
+  },
+  "b20032e42ab3d55265e170956a9ea320": {
+   "id": "b20032e42ab3d55265e170956a9ea320",
+   "company": "DP World",
+   "role": "Tms Support",
+   "location": "Germany"
   },
   "6ebead54859cc877c4c5553b902572b7": {
    "id": "6ebead54859cc877c4c5553b902572b7",
@@ -1778,53 +1838,17 @@
    "role": "Software Developer Mulesoft (all Genders)",
    "location": "Essen"
   },
-  "5dac8ee628e1ee2c4eacf26657b3c89c": {
-   "id": "5dac8ee628e1ee2c4eacf26657b3c89c",
-   "company": "Deutsches Zentrum fuer Luft- und Raumfahrt e.V",
-   "role": "Ingenieur/in (w/m/d) - Software-entw. Von Sicheren Ip-basierten Protokollen Für Satellitenkomm.",
-   "location": "Munich"
+  "f9ec233c5dc82745d2a861a3138562db": {
+   "id": "f9ec233c5dc82745d2a861a3138562db",
+   "company": "ZEISS Group",
+   "role": "Praktikum Ai Enablement & Process Improvement (m/w/x)",
+   "location": "Oberkochen +1"
   },
-  "aeab9693294a535669e4d2a1743c4ae9": {
-   "id": "aeab9693294a535669e4d2a1743c4ae9",
-   "company": "Deutsches Zentrum fuer Luft- und Raumfahrt e.V",
-   "role": "C++ Softwareentwickler/in (w/m/d) - Optimierung Von Hochgeschwindigkeitsnetzwerken",
-   "location": "Germany"
-  },
-  "0d36908b2ae9e6160f9adf8d2c38ea71": {
-   "id": "0d36908b2ae9e6160f9adf8d2c38ea71",
-   "company": "Deutsches Zentrum fuer Luft- und Raumfahrt e.V",
-   "role": "Regelungs- Und Softwareingenieur/in (w/m/d)",
-   "location": "Munich"
-  },
-  "dcd747aa5d84787353ca3df2bcbf8f77": {
-   "id": "dcd747aa5d84787353ca3df2bcbf8f77",
-   "company": "Accenture",
-   "role": "Backend Developer (all Genders)",
-   "location": "Aachen +1"
-  },
-  "b79edfc1505af2dd6cf001bb3f00229c": {
-   "id": "b79edfc1505af2dd6cf001bb3f00229c",
-   "company": "Snowflake",
-   "role": "Software Engineer - Database Search",
-   "location": "Berlin"
-  },
-  "7155e7ecfa8613e54426940ffe69dadf": {
-   "id": "7155e7ecfa8613e54426940ffe69dadf",
-   "company": "Vontobel",
-   "role": "Support Center",
-   "location": "DüSseldorf +1"
-  },
-  "d3f27d8bc82b61e3048debd65306ee11": {
-   "id": "d3f27d8bc82b61e3048debd65306ee11",
-   "company": "Konecranes",
-   "role": "It-operational Technology Support-spezialist*in",
-   "location": "Uslar +1"
-  },
-  "ae4053ec8400a67338b6106993fd7da9": {
-   "id": "ae4053ec8400a67338b6106993fd7da9",
-   "company": "Bosch Rexroth",
-   "role": "Pflichtpraktikum Im Bereich Agile Softwareentwicklung, Automatisierung & Ki",
-   "location": "Abstatt"
+  "8e36f4d90ea70294c0a237dc4d1adfa9": {
+   "id": "8e36f4d90ea70294c0a237dc4d1adfa9",
+   "company": "ZEISS Group",
+   "role": "Werkstudent In Digital Operations – Data Analytics & Automation (m/w/x)",
+   "location": "MüNchen +1"
   },
   "0d968a1320f905200b6e2062d8c640eb": {
    "id": "0d968a1320f905200b6e2062d8c640eb",
@@ -2150,12 +2174,6 @@
    "role": "Werkstudent Customer Analytics Im Bereich Kundenerlebnis (m/w/d)",
    "location": "Unknown"
   },
-  "035be80aa16f3d418fd473746c2e7313": {
-   "id": "035be80aa16f3d418fd473746c2e7313",
-   "company": "Bosch Rexroth",
-   "role": "Internship In Genai Knowledge Assistant For Engineering",
-   "location": "Wernau (Neckar)"
-  },
   "110f6a3665891a97c4cbec132b448b9d": {
    "id": "110f6a3665891a97c4cbec132b448b9d",
    "company": "Tennet",
@@ -2186,6 +2204,24 @@
    "role": "Graduate Applied AI Engineer",
    "location": "London +1"
   },
+  "629b37562ae9de93475b5732dc9cda63": {
+   "id": "629b37562ae9de93475b5732dc9cda63",
+   "company": "Cubic Defense",
+   "role": "Data Analyst",
+   "location": "Hamburg +1"
+  },
+  "f9264f8f450582bd1513131e04baa49b": {
+   "id": "f9264f8f450582bd1513131e04baa49b",
+   "company": "Puma",
+   "role": "Working Student Data Analytics & Ai Projects & Communication",
+   "location": "Germany"
+  },
+  "3f330cca487bd4299809db165fb52da9": {
+   "id": "3f330cca487bd4299809db165fb52da9",
+   "company": "Carhartt Work In Progress",
+   "role": "Data Analyst (m/f/x)",
+   "location": "Weil Am Rhein +1"
+  },
   "948ab88927fc90cf853c6ba06c82014e": {
    "id": "948ab88927fc90cf853c6ba06c82014e",
    "company": "Levi Strauss & Co.",
@@ -2203,6 +2239,12 @@
    "company": "Bosch Group",
    "role": "Pflichtpraktikum Künstliche Intelligenz Bei Bosch Ebike Systems",
    "location": "Reutlingen +1"
+  },
+  "15689084517edce9063f2698cc32808c": {
+   "id": "15689084517edce9063f2698cc32808c",
+   "company": "Mercedes-Benz",
+   "role": "Expert Plm & Engineering Transformation (ai-driven Future Engineering) (d/m/w/x)",
+   "location": "BöBlingen +1"
   },
   "881383fa80b680b5bccd969b78326044": {
    "id": "881383fa80b680b5bccd969b78326044",
@@ -2642,30 +2684,6 @@
    "role": "Data Analyst - Forecasting (all Genders)",
    "location": "Berlin +1"
   },
-  "193a07724b82f04e2c240657eb2c5c55": {
-   "id": "193a07724b82f04e2c240657eb2c5c55",
-   "company": "Avanade",
-   "role": "Ai Engineer (w/m/x) Germany",
-   "location": "Munich +1"
-  },
-  "1ac77e5dd141c1791c147d1dcdd840f8": {
-   "id": "1ac77e5dd141c1791c147d1dcdd840f8",
-   "company": "Bosch Group",
-   "role": "Expert Engineer - Robotics Ai Deployment (f/m/div.)",
-   "location": "Renningen +1"
-  },
-  "cd0551a605bb0afdd250803016aabb96": {
-   "id": "cd0551a605bb0afdd250803016aabb96",
-   "company": "STMicroelectronics",
-   "role": "Planning Analytics & Reporting Specialist (fixed Term Contract)",
-   "location": "Germany"
-  },
-  "3f31828f1c61304b9f0c6f48eff36e32": {
-   "id": "3f31828f1c61304b9f0c6f48eff36e32",
-   "company": "Jobgether",
-   "role": "Ai Developer",
-   "location": "Germany"
-  },
   "a389181c18d6815dc4b584b78c84e508": {
    "id": "a389181c18d6815dc4b584b78c84e508",
    "company": "DekaBank Deutsche Girozentrale",
@@ -2822,6 +2840,12 @@
    "role": "Business Analyst Intern (6 months) - 2027",
    "location": "Berlin"
   },
+  "c9f1813a51d5fa1e23ac2997129c8f97": {
+   "id": "c9f1813a51d5fa1e23ac2997129c8f97",
+   "company": "Bechtle AG",
+   "role": "Duales Studium - Bwl - Accounting & Controlling (w/m/d) (start 2027)",
+   "location": "84083"
+  },
   "9a39d36edd752f3b280871971411ceba": {
    "id": "9a39d36edd752f3b280871971411ceba",
    "company": "Accenture",
@@ -2834,11 +2858,53 @@
    "role": "Mint-absolvent Als Business Analyst (m/w/d)",
    "location": "Stuttgart +1"
   },
+  "e2aed61800a8124bd578311a2014140e": {
+   "id": "e2aed61800a8124bd578311a2014140e",
+   "company": "bk-berater",
+   "role": "Finanzbuchhalter (m/w/d)",
+   "location": "Ammerbuch"
+  },
+  "4a0522e058cca8f76a5bb502b8ba22ee": {
+   "id": "4a0522e058cca8f76a5bb502b8ba22ee",
+   "company": "bk-berater",
+   "role": "Lohn- Und Gehaltsbuchhalter In Ammerbuch (m/w/d)",
+   "location": "Ammerbuch"
+  },
+  "78362e37823ace4a1547b47fc8952656": {
+   "id": "78362e37823ace4a1547b47fc8952656",
+   "company": "Amprion GmbH",
+   "role": "Business Analyst &amp; It-architekt (m/w/d) - Marktkommunikation Und Messwerteverarbeitung",
+   "location": "Germany"
+  },
+  "c0c65d4c268954065e3554648a959018": {
+   "id": "c0c65d4c268954065e3554648a959018",
+   "company": "EnBW",
+   "role": "Referent Vertragsmanagement (w/m/d) - Erneuerbare Energien Fernsteuerbarkeit - Befristet Für 2 Jahre",
+   "location": "Karlsruhe +1"
+  },
+  "9b7b4d2c216d382f922c2b123a266dac": {
+   "id": "9b7b4d2c216d382f922c2b123a266dac",
+   "company": "Century Center",
+   "role": "Business Analyst/in (m/w/x)",
+   "location": "Marburg +1"
+  },
+  "7862c09f5cc2a0f6c66a50c5b4ae3d26": {
+   "id": "7862c09f5cc2a0f6c66a50c5b4ae3d26",
+   "company": "Allianz SE",
+   "role": "Dual Master In In Strategic Initiatives And Stakeholder Management Support At Allianz Se (m/f/d)",
+   "location": "MüNchen +1"
+  },
   "d44e99d5b7846f67480b01867a3e6171": {
    "id": "d44e99d5b7846f67480b01867a3e6171",
    "company": "Watts Water Technologies",
    "role": "Financial Accountant (m/w/d)",
    "location": "Landau +1"
+  },
+  "a2db3efef454738b92341bf17b0a6df1": {
+   "id": "a2db3efef454738b92341bf17b0a6df1",
+   "company": "Waystone",
+   "role": "Associate - Business & Change Management",
+   "location": "Senningerberg"
   },
   "ea249530a30a578a216bb5f2218b8eba": {
    "id": "ea249530a30a578a216bb5f2218b8eba",
@@ -3272,48 +3338,6 @@
    "role": "Consulting Partner, Finance and Transformation, DACH (M/F/D)",
    "location": "Frankfurt +2"
   },
-  "c57029ff9168e66b31cf87a416428f66": {
-   "id": "c57029ff9168e66b31cf87a416428f66",
-   "company": "DKB AG",
-   "role": "Business Analyst - Fokus Prozesse",
-   "location": "Germany"
-  },
-  "60ea84faddb5224cf0f4443b9016a51a": {
-   "id": "60ea84faddb5224cf0f4443b9016a51a",
-   "company": "DKB AG",
-   "role": "Business Analyst Kreditrisikomanagement",
-   "location": "Germany"
-  },
-  "fdc23c4f9214a29b4c99294bd0230513": {
-   "id": "fdc23c4f9214a29b4c99294bd0230513",
-   "company": "DKB AG",
-   "role": "Business Analyst (m/w/d) - Bereich Finanzen",
-   "location": "Germany"
-  },
-  "5ad917b2c182d4f88ff1f8e212be5870": {
-   "id": "5ad917b2c182d4f88ff1f8e212be5870",
-   "company": "DZ Bank AG Deutsche Zentral-Genossenschaftsbank",
-   "role": "Business Analyst Kapitalmarkt / Data Analytics M/w/d",
-   "location": "Frankfurt Am Main"
-  },
-  "ef46a09effbed5932b269d14f4648355": {
-   "id": "ef46a09effbed5932b269d14f4648355",
-   "company": "Jobgether",
-   "role": "Freelance U.s. Gaap Accountant",
-   "location": "Germany"
-  },
-  "735daa30ca2b2caa391be386aca87659": {
-   "id": "735daa30ca2b2caa391be386aca87659",
-   "company": "ISG (Information Services Group)",
-   "role": "Service Delivery Leader, Governance Services, Germany, Switzerland, Or France",
-   "location": "Frankfurt +1"
-  },
-  "77879c1b6231ce8f52811e4726c87d47": {
-   "id": "77879c1b6231ce8f52811e4726c87d47",
-   "company": "bk-berater",
-   "role": "Finanzbuchhalter (m/w/d)",
-   "location": "Ammerbuch"
-  },
   "233ba571c275cdfaadb2d5661c95a0c6": {
    "id": "233ba571c275cdfaadb2d5661c95a0c6",
    "company": "AccentCare",
@@ -3572,6 +3596,48 @@
    "role": "Assistant CRA - FSP (m/f/d)",
    "location": "Germany"
   },
+  "c94b115b7f47b7c910770d127ab32b0b": {
+   "id": "c94b115b7f47b7c910770d127ab32b0b",
+   "company": "Allegion",
+   "role": "Servicetechniker / It-systemelektroniker Im Außendienst (m/w/d) – Rhein-main-gebiet",
+   "location": "Rhein-Main-Gebiet"
+  },
+  "3a94e4a530a91c4ad42014cae4115d01": {
+   "id": "3a94e4a530a91c4ad42014cae4115d01",
+   "company": "Allegion",
+   "role": "Servicetechniker / It-systemelektroniker Im Außendienst (m/w/d) – Region Baden-württemberg",
+   "location": "Baden-WüRttemberg +1"
+  },
+  "6d570a55ee9be0704115bc1bfe513181": {
+   "id": "6d570a55ee9be0704115bc1bfe513181",
+   "company": "Thales Group",
+   "role": "Service Techniker Innendienst (m/w/d)",
+   "location": "Koblenz +1"
+  },
+  "77e7bb48e5a4198e7a56cdc63fe16c42": {
+   "id": "77e7bb48e5a4198e7a56cdc63fe16c42",
+   "company": "Ecolab",
+   "role": "Servicetechniker / Technischen Außendienstmitarbeiter (m/w/d)",
+   "location": "Stuttgart"
+  },
+  "7e2217dea6f50fd5b486f32d0566f0f2": {
+   "id": "7e2217dea6f50fd5b486f32d0566f0f2",
+   "company": "Trumpf",
+   "role": "Schulungsreferent (w/m/d) Euv-lasertechnologie",
+   "location": "Freiburg Im Breisgau"
+  },
+  "eaa8d6cc4de06db1241f635ac656f21e": {
+   "id": "eaa8d6cc4de06db1241f635ac656f21e",
+   "company": "GE Vernova",
+   "role": "Method Engineer / Servicetechnologe (m/f)",
+   "location": "Berlin"
+  },
+  "17a085ecf577a1563fc84abd91beec25": {
+   "id": "17a085ecf577a1563fc84abd91beec25",
+   "company": "KION North America Corporation",
+   "role": "Servicetechniker (m/w/d) In Vollzeit",
+   "location": "Northeim +1"
+  },
   "3ad56b53b65696f3647f67ccebfba89c": {
    "id": "3ad56b53b65696f3647f67ccebfba89c",
    "company": "Ingersoll Rand PLC",
@@ -3596,6 +3662,12 @@
    "role": "Servicetechniker / Elektroniker Großraum Karlsruhe (m/w/d)",
    "location": "Karlsruhe"
   },
+  "48798bc63a5316581210fee48ef401dd": {
+   "id": "48798bc63a5316581210fee48ef401dd",
+   "company": "AbbVie",
+   "role": "Set-up Mechaniker I-iii (all Genders) - Vollzeit, 2 Jahre Befristet",
+   "location": "Ludwigshafen +1"
+  },
   "5ae43a4285e25bf28926519f8cc3bf13": {
    "id": "5ae43a4285e25bf28926519f8cc3bf13",
    "company": "Johnson Controls OpenBlue",
@@ -3607,6 +3679,18 @@
    "company": "Nordex SE",
    "role": "Servicetechniker (m/w/d) Windenergieanlagen - Eggebek",
    "location": "Eggebek"
+  },
+  "65b9b712c3cfd93519d4e7bc261b6cb4": {
+   "id": "65b9b712c3cfd93519d4e7bc261b6cb4",
+   "company": "Schneider Electric",
+   "role": "Servicetechniker Nieder- Und Mittelspannung (w/m/d)",
+   "location": "Frankfurt +4"
+  },
+  "d42af2530e23eb04b8684ec573ec81d5": {
+   "id": "d42af2530e23eb04b8684ec573ec81d5",
+   "company": "Schneider Electric",
+   "role": "Servicetechniker Für Gasisolierte Schaltanlagen (gis) In Der Mittelspannung (w/m/d)",
+   "location": "Hamburg +1"
   },
   "6148a722cc7247ce9c7ca4264d5a05e7": {
    "id": "6148a722cc7247ce9c7ca4264d5a05e7",
@@ -3631,6 +3715,18 @@
    "company": "Heidelberg Materials",
    "role": "Schlosser/mechaniker/elektriker (m/w/d) In Der Steinfertigung",
    "location": "Neukloster"
+  },
+  "72e89b3b4df70de2b62501794834ede6": {
+   "id": "72e89b3b4df70de2b62501794834ede6",
+   "company": "International Paper",
+   "role": "Maintenance Mechanic - C",
+   "location": "Dover"
+  },
+  "d8f7303e2fcd10a0971c387c0ec1a3be": {
+   "id": "d8f7303e2fcd10a0971c387c0ec1a3be",
+   "company": "Mercedes-Benz",
+   "role": "Meister*in Elektrotechnik Bereich Instandhaltung",
+   "location": "Ludwigsfelde +1"
   },
   "2f10c0522ba17faeb6be585c230d1f5b": {
    "id": "2f10c0522ba17faeb6be585c230d1f5b",
@@ -3667,12 +3763,6 @@
    "company": "Autoliv",
    "role": "Maintenance Technician",
    "location": "Livbag"
-  },
-  "65b9b712c3cfd93519d4e7bc261b6cb4": {
-   "id": "65b9b712c3cfd93519d4e7bc261b6cb4",
-   "company": "Schneider Electric",
-   "role": "Servicetechniker Nieder- Und Mittelspannung (w/m/d)",
-   "location": "Frankfurt +3"
   },
   "84c03df2e737d050286b7d8400f9b381": {
    "id": "84c03df2e737d050286b7d8400f9b381",
@@ -3980,83 +4070,29 @@
    "role": "Associate Field Service Engineer (m/f/d)",
    "location": "Graz +1"
   },
-  "7d9a567ab8f41530d07f2b31edee7793": {
-   "id": "7d9a567ab8f41530d07f2b31edee7793",
-   "company": "KION North America Corporation",
-   "role": "Servicetechniker (m/w/d) In Vollzeit",
-   "location": "Bruchsal +1"
-  },
   "0f3fb7b8c671c5899e43901e95b507ce": {
    "id": "0f3fb7b8c671c5899e43901e95b507ce",
    "company": "HEINZ-GLAS GmbH",
    "role": "Mitarbeiter Im Bereich Formenreparatur",
    "location": "Kleintettau"
   },
-  "a546d6d01cfb6f90dbb280f279f6cde0": {
-   "id": "a546d6d01cfb6f90dbb280f279f6cde0",
-   "company": "Roche",
-   "role": "Praktikant:in Im Service Außendienst Medizintechnik Im Raum Köln, Bonn, Aachen, Düsseldorf, Südliches Ruhrgebiet (m/w/d)",
-   "location": "KöLn"
-  },
-  "8f0366d477324a767e4587f840e54f81": {
-   "id": "8f0366d477324a767e4587f840e54f81",
-   "company": "Vertiv",
-   "role": "Customer Engineer Thermal",
-   "location": "Frankfurt Am Main"
-  },
-  "1f487a40321a4dcb17ded72e2378be2b": {
-   "id": "1f487a40321a4dcb17ded72e2378be2b",
-   "company": "Ariston Holding N.V",
-   "role": "Servicetechniker (m/w/d) Gebiet Ludwigshafen Und Umgebung",
-   "location": "MöRfelden"
-  },
-  "20cfbfd64269068c77e74965ab745c7a": {
-   "id": "20cfbfd64269068c77e74965ab745c7a",
-   "company": "Mars",
-   "role": "Elektriker / Elektroniker (m/w/d) Instandhaltung",
-   "location": "North Rhine +1"
-  },
-  "076bb182cfd5e1b76567800f1a4cda2f": {
-   "id": "076bb182cfd5e1b76567800f1a4cda2f",
-   "company": "Abbott Laboratories",
-   "role": "Inhouse Service Technician (m/f/d) Molecular Diagnostics, Fixed-term For 1 Year",
-   "location": "Wiesbaden-Delkenheim"
-  },
-  "4b136669724dff0034972f88ef0b6591": {
-   "id": "4b136669724dff0034972f88ef0b6591",
-   "company": "Getinge AB",
-   "role": "Servicetechniker (m/w/d) Medizintechnik: Infection Control - Großraum Stuttgart",
-   "location": "Rastatt +1"
-  },
-  "71e7805463fa36ae4be59925cd90838f": {
-   "id": "71e7805463fa36ae4be59925cd90838f",
-   "company": "Getinge AB",
-   "role": "Servicetechniker Medizintechnik (m/w/d) Surgical Workflows - Großraum Berlin",
-   "location": "Karlsruhe"
-  },
-  "3107c73f245dc3b1e1cafb17225792c6": {
-   "id": "3107c73f245dc3b1e1cafb17225792c6",
-   "company": "Vonovia SE",
-   "role": "Berlin Schlosser (mwd) Vonovia Technischer Service Berlin Süd Berl 10115",
-   "location": "Berlin +2"
-  },
-  "c476eb737948ce5e70b338361fd020f1": {
-   "id": "c476eb737948ce5e70b338361fd020f1",
-   "company": "Honeywell",
-   "role": "Field Service Techniker (m/w/d) Gebäudeautomation",
-   "location": "Regensburg +1"
-  },
-  "853f1bd75990cdd9ad0ae4eef271f317": {
-   "id": "853f1bd75990cdd9ad0ae4eef271f317",
-   "company": "Siemens AG",
-   "role": "Servicetechniker (w/m/d) Leit- Und Sicherungstechnik",
-   "location": "Halle - Sachsen-Anhalt - Germany +1"
-  },
   "95aec776dc0a0e4e6ab3c656c5221c2a": {
    "id": "95aec776dc0a0e4e6ab3c656c5221c2a",
    "company": "Balenciaga",
    "role": "Balenciaga - Sales Associate - Metzingen",
    "location": "Reutlingen"
+  },
+  "8ad14ee4ffc48651ed9aad9662d2b090": {
+   "id": "8ad14ee4ffc48651ed9aad9662d2b090",
+   "company": "OBI",
+   "role": "Verkäufer Garten - Hartware Und Saisonware (alle Geschlechter)",
+   "location": "Nuremberg"
+  },
+  "fefe9ae12a00518224ecba3c7d963ee4": {
+   "id": "fefe9ae12a00518224ecba3c7d963ee4",
+   "company": "OBI",
+   "role": "Verkäufer Raumgestaltung (alle Geschlechter)",
+   "location": "Nuremberg"
   },
   "00068dcb66617802ec217ef51b549efe": {
    "id": "00068dcb66617802ec217ef51b549efe",
@@ -4237,12 +4273,6 @@
    "company": "Ebury",
    "role": "Vertriebsmitarbeiter / Fx Sales Associate (m/w/d)",
    "location": "Hamburg"
-  },
-  "48e655855c0eb19defcd26c2b4d630e4": {
-   "id": "48e655855c0eb19defcd26c2b4d630e4",
-   "company": "OBI",
-   "role": "Verkäufer Garten - Hartware Und Saisonware (alle Geschlechter)",
-   "location": "Munster"
   },
   "81b714be35c7a3dcc19d7822cfdbaf82": {
    "id": "81b714be35c7a3dcc19d7822cfdbaf82",
@@ -4526,11 +4556,17 @@
    "role": "Verkäufer (m/w/d) Im Einzelhandel, Teilzeit - Berlin, Tauentzienstraße",
    "location": "Berlin"
   },
-  "c6535c9315cbd9ca35909da9ce00033d": {
-   "id": "c6535c9315cbd9ca35909da9ce00033d",
-   "company": "Tchibo GmbH",
-   "role": "Verkäufer (m/w/d), Teilzeit, Hamburg (wandsbek)",
-   "location": "Hamburg"
+  "783f3d4234ee99e3b2853b7dd1564955": {
+   "id": "783f3d4234ee99e3b2853b7dd1564955",
+   "company": "Medac",
+   "role": "Auftragskoordinator Customer Service Global Export (m/w/d)",
+   "location": "Tornesch +1"
+  },
+  "348847505305524d50abcd36fdf3b48b": {
+   "id": "348847505305524d50abcd36fdf3b48b",
+   "company": "Freudenberg Home and Cleaning Solutions",
+   "role": "Customer Service Specialist With German",
+   "location": "Brasov"
   },
   "bd00a9f2533a3e02e456064fbd278c13": {
    "id": "bd00a9f2533a3e02e456064fbd278c13",
@@ -4549,6 +4585,18 @@
    "company": "Kardex Remstar",
    "role": "Versandkoordinator (m/w/d)",
    "location": "Neuenstadt Am Kocher +1"
+  },
+  "31a2416388dce4cf15e27079e57c18a6": {
+   "id": "31a2416388dce4cf15e27079e57c18a6",
+   "company": "Mercedes-Benz",
+   "role": "Flexible Studentische Beschäftigung Im Mercedes-benz Logistik-center Köln/ Pulheim Sommer 2027",
+   "location": "KöLn +2"
+  },
+  "c11e2a014afdb57862e148a89d9f0013": {
+   "id": "c11e2a014afdb57862e148a89d9f0013",
+   "company": "1KOMMA5°",
+   "role": "Lager- und Logistikkoordinator (m/w/d) - 1KOMMA5° Köln",
+   "location": "KöLn +1"
   },
   "352e6dcfa4d15b037edba8669bfc8e0d": {
    "id": "352e6dcfa4d15b037edba8669bfc8e0d",
@@ -4964,12 +5012,6 @@
    "role": "Assistenz (m/w/d) Der Lagerleitung Mit Schwerpunkt Personal In Frankfurt Am Main",
    "location": "Frankfurt +1"
   },
-  "3f701b4a02f3d825950d40ce0be40560": {
-   "id": "3f701b4a02f3d825950d40ce0be40560",
-   "company": "Freudenberg Home and Cleaning Solutions",
-   "role": "Customer Service Specialist With German",
-   "location": "Brasov +1"
-  },
   "ec9edd7a9fb7a0fc05318f88ae1b93ee": {
    "id": "ec9edd7a9fb7a0fc05318f88ae1b93ee",
    "company": "Rockwool AS",
@@ -4993,24 +5035,6 @@
    "company": "Biocair International Ltd",
    "role": "Customer Logistics Coordinator - Hamburg",
    "location": "Hamburg +1"
-  },
-  "2b6e35f5b40c7ea16f9fab18fecefed8": {
-   "id": "2b6e35f5b40c7ea16f9fab18fecefed8",
-   "company": "uksh",
-   "role": "Mitarbeitende (m/w/d) Für Verwaltung Und Büroorganisation",
-   "location": "Kiel"
-  },
-  "cdc49c8fcbcb4e92de4af44cf9a683b0": {
-   "id": "cdc49c8fcbcb4e92de4af44cf9a683b0",
-   "company": "Implenia Schweiz AG",
-   "role": "Logistikkoordinator Baulogistik (m/w/d) - Hamburg",
-   "location": "Hamburg +1"
-  },
-  "a7de7bbfdec0589fbbd4a1e3df7626f0": {
-   "id": "a7de7bbfdec0589fbbd4a1e3df7626f0",
-   "company": "Implenia Schweiz AG",
-   "role": "Logistikkoordinator Baulogistik (m/w/d) - Jena",
-   "location": "Jena +2"
   }
  }
 }
