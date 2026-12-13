@@ -12602,4 +12602,36 @@
 <tr><td>uksh</td><td>Mitarbeitende (m/w/d) Für Verwaltung Und Büroorganisation</td><td>Kiel</td><td>2026-12-12</td></tr>
 <tr><td>Implenia Schweiz AG</td><td>Logistikkoordinator Baulogistik (m/w/d) - Hamburg</td><td>Hamburg +1</td><td>2026-12-12</td></tr>
 <tr><td>Implenia Schweiz AG</td><td>Logistikkoordinator Baulogistik (m/w/d) - Jena</td><td>Jena +2</td><td>2026-12-12</td></tr>
+<tr><td>Siemens AG</td><td>Aufbereitet: Working Student (f/m/d) / Intern: Siemens Ai Lab – Tech Ecosystem Management</td><td>Munich</td><td>2026-12-13</td></tr>
+<tr><td>Bosch Rexroth</td><td>Pflichtpraktikum In Der Unternehmenskommunikation Mit Schwerpunkt Redaktion</td><td>Stuttgart</td><td>2026-12-13</td></tr>
+<tr><td>Bosch Rexroth</td><td>Werkstudent Im Betrieblichen Mobilitätsmanagement (w/m/div.)</td><td>Reutlingen +1</td><td>2026-12-13</td></tr>
+<tr><td>Bosch Rexroth</td><td>Praktikum Im Bereich Ui/ux - Design</td><td>MüNchen +1</td><td>2026-12-13</td></tr>
+<tr><td>Kering</td><td>Saint Laurent Intern - Retail Management Central Europe W/m/d</td><td>Munich +1</td><td>2026-12-13</td></tr>
+<tr><td>Bosch Group</td><td>Junior Managers Program (trainee) - Unsolicited Application</td><td>Gerlingen +1</td><td>2026-12-13</td></tr>
+<tr><td>Bosch Group</td><td>Junior Managers Program (trainee) - Initiativbewerbung</td><td>Gerlingen +1</td><td>2026-12-13</td></tr>
+<tr><td>Mercedes-Benz</td><td>Werkstudent*in It – Softwareentwicklung, Cloud & Ai</td><td>Berlin</td><td>2026-12-13</td></tr>
+<tr><td>EWOR GmbH</td><td>Consumer Ai Co-founder / Cso (100 % Remote) (m/f/d)</td><td>Wroclaw</td><td>2026-12-13</td></tr>
+<tr><td>Bosch Group</td><td>Thesis Ai Agent For Automated Machine Diagnostics And Root-cause Analysis</td><td>Elchingen</td><td>2026-12-13</td></tr>
+<tr><td>Bosch Rexroth</td><td>Pflichtpraktikum: Ki-agent Für Automatisierte Maschinendiagnose Und Ursachenanalyse (w/m/div.)</td><td>Elchingen</td><td>2026-12-13</td></tr>
+<tr><td>Zalando</td><td>Data Analyst - Forecasting (all Genders)</td><td>Berlin +1</td><td>2026-12-13</td></tr>
+<tr><td>Allianz</td><td>Business Analyst - Identity- Und Accessmanagement (m/w/d)</td><td>Deutschland</td><td>2026-12-13</td></tr>
+<tr><td>Wipro</td><td>Consulting Partner, Finance and Transformation, DACH (M/F/D)</td><td>Frankfurt +2</td><td>2026-12-13</td></tr>
+<tr><td>ChristianaCare</td><td>Registered Nurse (rn) / Ambulatory Infusion Center</td><td>Newark +1</td><td>2026-12-13</td></tr>
+<tr><td>Ingersoll Rand PLC</td><td>Servicetechniker Turbokompressoren (m/w/d)</td><td>Rheinland-Pfalz</td><td>2026-12-13</td></tr>
+<tr><td>diversey.com.mk</td><td>Servicetechniker Im Außendienst (m/w/d) / Gerne Auch Quereinsteiger (m/w/d)</td><td>Berlin +3</td><td>2026-12-13</td></tr>
+<tr><td>GE Vernova</td><td>Regelmechaniker/in</td><td>Mannheim +1</td><td>2026-12-13</td></tr>
+<tr><td>KAESER KOMPRESSOREN</td><td>Servicemonteur Drucklufttechnik Großraum Bad Wildungen / Kassel (m/w/d) 1</td><td>Bad Wildungen +2</td><td>2026-12-13</td></tr>
+<tr><td>Liebherr Machines Bulle SA</td><td>Servicetechniker Außendienst (m/w/d) - Raum Münster/borken</td><td>MüNster +2</td><td>2026-12-13</td></tr>
+<tr><td>Danaher Corporation</td><td>Associate Field Service Engineer (m/f/d)</td><td>Graz +1</td><td>2026-12-13</td></tr>
+<tr><td>HEINZ-GLAS GmbH</td><td>Mitarbeiter Im Bereich Formenreparatur</td><td>Kleintettau</td><td>2026-12-13</td></tr>
+<tr><td>MANGO</td><td>Verkäufer (m/w/d) Als Aushilfe 9,5 Std./w.</td><td>Dortmund</td><td>2026-12-13</td></tr>
+<tr><td>Rewe Group</td><td>Aushilfe / Minijob Mit Kassiertätigkeit (m/w/d)</td><td>Cologne</td><td>2026-12-13</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer Schließfunktion (m/w/d)</td><td>Cologne</td><td>2026-12-13</td></tr>
+<tr><td>Ralph Lauren</td><td>Sales Associate /verkäufer (m/w/d) Part-time 20h, Pasing Arcaden</td><td>Munich</td><td>2026-12-13</td></tr>
+<tr><td>H&M</td><td>Verkäufer Kurzfristige Beschäftigung - Offenbach Am Main (m/w/d)</td><td>Frankfurt Am Main</td><td>2026-12-13</td></tr>
+<tr><td>TK Maxx</td><td>Mitarbeiter Im Verkauf (m/w/d)</td><td>Cologne</td><td>2026-12-13</td></tr>
+<tr><td>Skechers</td><td>Verkäufer (m/w/d) Im Einzelhandel, Teilzeit - Berlin, Tauentzienstraße</td><td>Berlin</td><td>2026-12-13</td></tr>
+<tr><td>Greif</td><td>Assistenz / Kaufmännische Sachbearbeitung (m/w/d)</td><td>KöLn +1</td><td>2026-12-13</td></tr>
+<tr><td>Ernst & Young</td><td>Executive Assistant (w/m/d)</td><td>Wien</td><td>2026-12-13</td></tr>
+<tr><td>Biocair International Ltd</td><td>Customer Logistics Coordinator - Hamburg</td><td>Hamburg +1</td><td>2026-12-13</td></tr>
 </table>
