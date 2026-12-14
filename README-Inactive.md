@@ -12634,4 +12634,15 @@
 <tr><td>Greif</td><td>Assistenz / Kaufmännische Sachbearbeitung (m/w/d)</td><td>KöLn +1</td><td>2026-12-13</td></tr>
 <tr><td>Ernst & Young</td><td>Executive Assistant (w/m/d)</td><td>Wien</td><td>2026-12-13</td></tr>
 <tr><td>Biocair International Ltd</td><td>Customer Logistics Coordinator - Hamburg</td><td>Hamburg +1</td><td>2026-12-13</td></tr>
+<tr><td>FC Bayern Muenchen AG</td><td>Praktikant Brand Activation (m/w/d)</td><td>Munich</td><td>2026-12-14</td></tr>
+<tr><td>Riese & Muller GmbH</td><td>Ausbildungsplatz Als Fachkraft Für Lagerlogistik (m/w/d) - Start 2027</td><td>MüHltal</td><td>2026-12-14</td></tr>
+<tr><td>Riese & Muller GmbH</td><td>Ausbildungsplatz Als Fahrradmonteur (m/w/d) - Start 2027</td><td>MüHltal</td><td>2026-12-14</td></tr>
+<tr><td>BMW Group</td><td>Schülerpraktikant It Und Wirtschaft (w/m/x)</td><td>Munich</td><td>2026-12-14</td></tr>
+<tr><td>BMW Group</td><td>Azubi Zum Mechatroniker (w/m/x) - Werk [19 Plätze]</td><td>Berlin</td><td>2026-12-14</td></tr>
+<tr><td>Qonto</td><td>Backend Engineer - Internship (6 Months)</td><td>Berlin</td><td>2026-12-14</td></tr>
+<tr><td>Allianz Technology SE</td><td>Werkstudent Customer Analytics Im Bereich Kundenerlebnis (m/w/d)</td><td>Unknown</td><td>2026-12-14</td></tr>
+<tr><td>Resonance</td><td>Graduate Applied AI Engineer</td><td>London +1</td><td>2026-12-14</td></tr>
+<tr><td>Bosch Group</td><td>Abschlussarbeit: Ki-agent Für Automatisierte Maschinendiagnose Und Ursachenanalyse (w/m/div.)</td><td>Elchingen</td><td>2026-12-14</td></tr>
+<tr><td>PAE/Amentum</td><td>Trap Technician</td><td>Oconus</td><td>2026-12-14</td></tr>
+<tr><td>Rockwool AS</td><td>Disponent Transportlogistik (m/w/d)</td><td>Neuburg A.D. Donau</td><td>2026-12-14</td></tr>
 </table>

@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-13",
- "count": 844,
+ "asOf": "2026-12-14",
+ "count": 840,
  "jobs": {
+  "066a9e0f1ce7654034be544cbe6e2178": {
+   "id": "066a9e0f1ce7654034be544cbe6e2178",
+   "company": "Qualcomm Germany GmbH",
+   "role": "Fy27 Working Student - Automotive Marketing Communications - 6 Months, Munich, Germany",
+   "location": "Munich"
+  },
   "fc262fcba553e8d447372cdec1aebf11": {
    "id": "fc262fcba553e8d447372cdec1aebf11",
    "company": "EMBL (European Molecular Biology Laboratory)",
@@ -474,12 +480,6 @@
    "id": "e8520fc87e91c5adb29201f1064fe324",
    "company": "Condé Nast",
    "role": "Intern Editorial Gq (all Genders Welcome!)",
-   "location": "Munich"
-  },
-  "246d2549bd4e43b3bc48f09301c4bd3f": {
-   "id": "246d2549bd4e43b3bc48f09301c4bd3f",
-   "company": "FC Bayern Muenchen AG",
-   "role": "Praktikant Brand Activation (m/w/d)",
    "location": "Munich"
   },
   "551705cfe27781fdd65e68c659794024": {
@@ -962,6 +962,18 @@
    "role": "Junior Managers Program (trainee) - Starte Deine Leadership Journey Im Bereich R&d",
    "location": "Gerlingen +1"
   },
+  "4def48164de1e749cf93880268776508": {
+   "id": "4def48164de1e749cf93880268776508",
+   "company": "ALDI International Services GmbH & Co. oHG",
+   "role": "Apprendista Addetto Vendite (m/f/x) - Treviglio (bg)",
+   "location": "Treviglio +1"
+  },
+  "f1afe3af016886a72f7a78190881e978": {
+   "id": "f1afe3af016886a72f7a78190881e978",
+   "company": "ALDI International Services GmbH & Co. oHG",
+   "role": "Apprendista Addetto Vendite (m/f/x)",
+   "location": "Bolgare BG +1"
+  },
   "a89bb290ba542b9ad761a85af7f3c041": {
    "id": "a89bb290ba542b9ad761a85af7f3c041",
    "company": "OBI",
@@ -1081,30 +1093,6 @@
    "company": "Rosler Oberflachentechnik GmbH",
    "role": "Schülerpraktikum Technische Produktdesigner (m/w/d) 2027",
    "location": "Unknown"
-  },
-  "b9848e237b298a09f1d5f213b5c15107": {
-   "id": "b9848e237b298a09f1d5f213b5c15107",
-   "company": "Riese & Muller GmbH",
-   "role": "Ausbildungsplatz Als Fachkraft Für Lagerlogistik (m/w/d) - Start 2027",
-   "location": "MüHltal"
-  },
-  "cfb8f4ac36984fa84b8f1171ac8b7c84": {
-   "id": "cfb8f4ac36984fa84b8f1171ac8b7c84",
-   "company": "Riese & Muller GmbH",
-   "role": "Ausbildungsplatz Als Fahrradmonteur (m/w/d) - Start 2027",
-   "location": "MüHltal"
-  },
-  "9d28f8b8585f048363615904c9fafb09": {
-   "id": "9d28f8b8585f048363615904c9fafb09",
-   "company": "BMW Group",
-   "role": "Schülerpraktikant It Und Wirtschaft (w/m/x)",
-   "location": "Munich"
-  },
-  "b4439539e704b5f03141e20fcdc0c1b1": {
-   "id": "b4439539e704b5f03141e20fcdc0c1b1",
-   "company": "BMW Group",
-   "role": "Azubi Zum Mechatroniker (w/m/x) - Werk [19 Plätze]",
-   "location": "Berlin"
   },
   "820955e47c4b5819e947c5f6c247e61d": {
    "id": "820955e47c4b5819e947c5f6c247e61d",
@@ -1309,12 +1297,6 @@
    "company": "HENSOLDT Sensors GmbH",
    "role": "Werkstudent Im Bereich Software Development / Games Engineering (w/m/d)",
    "location": "Munich"
-  },
-  "fe8d9bdb876a304ef820c5d53ff33156": {
-   "id": "fe8d9bdb876a304ef820c5d53ff33156",
-   "company": "Qonto",
-   "role": "Backend Engineer - Internship (6 Months)",
-   "location": "Berlin"
   },
   "a296b107851e89fef3dfbdc7b63383d1": {
    "id": "a296b107851e89fef3dfbdc7b63383d1",
@@ -2180,12 +2162,6 @@
    "role": "Praktikum - Data Analyst Im Investment Risikomanagement (m/w/d)",
    "location": "Unknown"
   },
-  "e21081069baa973a79419cda8439d3fc": {
-   "id": "e21081069baa973a79419cda8439d3fc",
-   "company": "Allianz Technology SE",
-   "role": "Werkstudent Customer Analytics Im Bereich Kundenerlebnis (m/w/d)",
-   "location": "Unknown"
-  },
   "110f6a3665891a97c4cbec132b448b9d": {
    "id": "110f6a3665891a97c4cbec132b448b9d",
    "company": "Tennet",
@@ -2210,11 +2186,11 @@
    "role": "Graduate Control And Automation Engineer",
    "location": "Katowice +1"
   },
-  "targetjobs:1b8e46cd-52e6-49ee-84aa-149457bda824": {
-   "id": "targetjobs:1b8e46cd-52e6-49ee-84aa-149457bda824",
-   "company": "Resonance",
-   "role": "Graduate Applied AI Engineer",
-   "location": "London +1"
+  "0a7bd80c5f2eb9b8ae0be327731eaa53": {
+   "id": "0a7bd80c5f2eb9b8ae0be327731eaa53",
+   "company": "Gebrueder Weiss GmbH",
+   "role": "Ai Engineer (m/w/d)*",
+   "location": "Wolfurt +2"
   },
   "ccd775c61f4232dbc6d0b929ae72bbd5": {
    "id": "ccd775c61f4232dbc6d0b929ae72bbd5",
@@ -2689,12 +2665,6 @@
    "company": "Jobgether",
    "role": "Software Engineer, Ai Integrations",
    "location": "Germany"
-  },
-  "a008b4edb4775375797d480cd4b6194e": {
-   "id": "a008b4edb4775375797d480cd4b6194e",
-   "company": "Bosch Group",
-   "role": "Abschlussarbeit: Ki-agent Für Automatisierte Maschinendiagnose Und Ursachenanalyse (w/m/div.)",
-   "location": "Elchingen"
   },
   "a389181c18d6815dc4b584b78c84e508": {
    "id": "a389181c18d6815dc4b584b78c84e508",
@@ -3350,6 +3320,12 @@
    "role": "Business Analyst - Identity- Und Accessmanagement (m/w/d)",
    "location": "UnterföHring (Bei MüNchen)"
   },
+  "77f11bdf08a885819a35e6ad71d351e8": {
+   "id": "77f11bdf08a885819a35e6ad71d351e8",
+   "company": "ChristianaCare",
+   "role": "Registered Nurse (rn) - Medical Telemetry - Night Shift",
+   "location": "Newark"
+  },
   "668f2835c7db1ec9a8a7445c41adb582": {
    "id": "668f2835c7db1ec9a8a7445c41adb582",
    "company": "Christiana Care",
@@ -3625,6 +3601,12 @@
    "company": "Thermo Fisher Scientific",
    "role": "Assistant CRA - FSP (m/f/d)",
    "location": "Germany"
+  },
+  "80b1116567d34e109bd02dab97c54f62": {
+   "id": "80b1116567d34e109bd02dab97c54f62",
+   "company": "Westfalen AG",
+   "role": "Servicetechniker (m/w/d)",
+   "location": "SüDdeutschland"
   },
   "482736998a933b628c19fa23c8c33bd2": {
    "id": "482736998a933b628c19fa23c8c33bd2",
@@ -4099,12 +4081,6 @@
    "company": "Ayvens Group",
    "role": "Teamleitung (w/m/d) Rmt Repair (inkl. Body & Paint), Maintenance And Tire",
    "location": "Hamburg +1"
-  },
-  "ab942387dd613e00d6209b3e85777a9a": {
-   "id": "ab942387dd613e00d6209b3e85777a9a",
-   "company": "PAE/Amentum",
-   "role": "Trap Technician",
-   "location": "Oconus"
   },
   "dd01f225d310b8f51afe42a4c960090b": {
    "id": "dd01f225d310b8f51afe42a4c960090b",
@@ -4664,6 +4640,12 @@
    "role": "Mitarbeiter:in Logistik (m/w/d) 40-60%",
    "location": "Rheda"
   },
+  "07010378f5b210618435d33abbcb959e": {
+   "id": "07010378f5b210618435d33abbcb959e",
+   "company": "JPMorgan Chase",
+   "role": "Executive Administrative Assistant",
+   "location": "Newark"
+  },
   "73fd68a3918c8d267876a41627b37480": {
    "id": "73fd68a3918c8d267876a41627b37480",
    "company": "1KOMMA5°",
@@ -5059,12 +5041,6 @@
    "company": "Rewe Group",
    "role": "Assistenz (m/w/d) Der Lagerleitung Mit Schwerpunkt Personal In Frankfurt Am Main",
    "location": "Frankfurt +1"
-  },
-  "ec9edd7a9fb7a0fc05318f88ae1b93ee": {
-   "id": "ec9edd7a9fb7a0fc05318f88ae1b93ee",
-   "company": "Rockwool AS",
-   "role": "Disponent Transportlogistik (m/w/d)",
-   "location": "Neuburg A.D. Donau"
   }
  }
 }
