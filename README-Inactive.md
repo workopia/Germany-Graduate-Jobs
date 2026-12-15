@@ -12645,4 +12645,36 @@
 <tr><td>Bosch Group</td><td>Abschlussarbeit: Ki-agent Für Automatisierte Maschinendiagnose Und Ursachenanalyse (w/m/div.)</td><td>Elchingen</td><td>2026-12-14</td></tr>
 <tr><td>PAE/Amentum</td><td>Trap Technician</td><td>Oconus</td><td>2026-12-14</td></tr>
 <tr><td>Rockwool AS</td><td>Disponent Transportlogistik (m/w/d)</td><td>Neuburg A.D. Donau</td><td>2026-12-14</td></tr>
+<tr><td>VIE-INDIA</td><td>Internship - Ait Electrical Engineering And Function (d/f/m)</td><td>MüNchen Area</td><td>2026-12-15</td></tr>
+<tr><td>Invesco</td><td>Intern, Quantitive Portfolio Management (6 Month Ftc - Ideally Starting March 2027)</td><td>Frankfurt Am Main</td><td>2026-12-15</td></tr>
+<tr><td>Condé Nast</td><td>Intern Editorial Gq (all Genders Welcome!)</td><td>Munich</td><td>2026-12-15</td></tr>
+<tr><td>Oerlikon</td><td>Auszubildender Maschinen & Anlagenführer (gn)</td><td>Cologne</td><td>2026-12-15</td></tr>
+<tr><td>Knorr-Bremse AG</td><td>München Member Of Management Evolution Programmetrainee (mwd) 80809</td><td>MüNchen +1</td><td>2026-12-15</td></tr>
+<tr><td>Bosch Group</td><td>Junior Managers Program (trainee) - Starte Deine Leadership Journey Im Bereich R&d</td><td>Gerlingen +1</td><td>2026-12-15</td></tr>
+<tr><td>OBI</td><td>Abiturientenprogramm - Handelsfachwirt (alle Geschlechter)</td><td>Erlangen +1</td><td>2026-12-15</td></tr>
+<tr><td>Webasto SE</td><td>Training As Industrial Mechanic (f/m/x) Starting 01.09.2026 1</td><td>Bayern</td><td>2026-12-15</td></tr>
+<tr><td>Wilhelm Brandenburg</td><td>Initiativbewerbung - Langzeitpraktika Für Umschüler U.ä. - Wilhelm Brandenburg Gmbh & Co. Ohg</td><td>Frankfurt Am Main</td><td>2026-12-15</td></tr>
+<tr><td>Rosler Oberflachentechnik GmbH</td><td>Schülerpraktikum Technische Produktdesigner (m/w/d) 2027</td><td>Unknown</td><td>2026-12-15</td></tr>
+<tr><td>Constellium Switzerland AG</td><td>Werkstudent It Support (m/w/d)</td><td>Country/Region</td><td>2026-12-15</td></tr>
+<tr><td>HENSOLDT Sensors GmbH</td><td>Werkstudent Im Bereich Software Development / Games Engineering (w/m/d)</td><td>Munich</td><td>2026-12-15</td></tr>
+<tr><td>Jobgether</td><td>Full-stack Software Engineer (frontend & Mobile Focus)</td><td>Germany</td><td>2026-12-15</td></tr>
+<tr><td>adesso Group</td><td>Software Developer Mulesoft (all Genders)</td><td>Essen</td><td>2026-12-15</td></tr>
+<tr><td>Allianz Technology SE</td><td>Praktikum - Data Analyst Im Investment Risikomanagement (m/w/d)</td><td>Unknown</td><td>2026-12-15</td></tr>
+<tr><td>Jobgether</td><td>Ai Creator (contract)</td><td>Germany</td><td>2026-12-15</td></tr>
+<tr><td>Jobgether</td><td>Software Engineer, Ai Integrations</td><td>Germany</td><td>2026-12-15</td></tr>
+<tr><td>Deutsche WertpapierService Bank AG</td><td>Werkstudent Sales & Business Analytics – Wertpapiergeschäft (m/w/d)</td><td>Dusseldorf</td><td>2026-12-15</td></tr>
+<tr><td>Schwarz Produktion</td><td>Industriemechaniker / Mechatroniker / Anlagenmechaniker (w/m/d)</td><td>ÜBach</td><td>2026-12-15</td></tr>
+<tr><td>Liebherr Machines Bulle SA</td><td>Werkstattmonteur Schwerpunkt Hydraulik Standort Oberhausen (m/w/d)</td><td>Oberhausen +1</td><td>2026-12-15</td></tr>
+<tr><td>Liebherr Machines Bulle SA</td><td>Servicetechniker / Monteur (m/w/d/o)* Containerbrücke & Hafenmobilkran</td><td>Hamburg +1</td><td>2026-12-15</td></tr>
+<tr><td>E.ON</td><td>Servicetechniker Für Zählermontagen, Region Falkensee (m/w/d)</td><td>Berlin</td><td>2026-12-15</td></tr>
+<tr><td>Vertiv</td><td>Service Engineer Thermal</td><td>Frankfurt +1</td><td>2026-12-15</td></tr>
+<tr><td>ELIA SYSTEM OPERATOR NVSA</td><td>High Voltage Maintenance Specialist - Mobile Substations (f/m/d)</td><td>Berlin</td><td>2026-12-15</td></tr>
+<tr><td>Power Electronics</td><td>Field Service Technician / Germany</td><td>Dresden +1</td><td>2026-12-15</td></tr>
+<tr><td>GROB-WERKE GmbH & Co. KG</td><td>Servicetechniker - Fachrichtung Maschinenbau Zerspanung (m/w/d)</td><td>Mindelheim +1</td><td>2026-12-15</td></tr>
+<tr><td>RWE AG</td><td>Service Technician Offshore Windpark Arkona D/w/m</td><td>Sassnitz</td><td>2026-12-15</td></tr>
+<tr><td>Ayvens Group</td><td>Teamleitung (w/m/d) Rmt Repair (inkl. Body & Paint), Maintenance And Tire</td><td>Hamburg +1</td><td>2026-12-15</td></tr>
+<tr><td>JYSK</td><td>Verkäufer/in Teilzeit (m/w/d) – Hürth (28 Std)</td><td>Cologne</td><td>2026-12-15</td></tr>
+<tr><td>Capri Holdings Limited</td><td>Sales Associate</td><td>Reutlingen</td><td>2026-12-15</td></tr>
+<tr><td>Dr. Ansay</td><td>Executive Assistant To The Cmo (m/w/d) – Teilzeit / Berlin-mitte</td><td>Berlin +1</td><td>2026-12-15</td></tr>
+<tr><td>Rewe Group</td><td>Assistenz (m/w/d) Der Lagerleitung Mit Schwerpunkt Personal In Frankfurt Am Main</td><td>Frankfurt +1</td><td>2026-12-15</td></tr>
 </table>
