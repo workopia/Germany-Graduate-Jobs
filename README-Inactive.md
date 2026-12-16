@@ -12677,4 +12677,56 @@
 <tr><td>Capri Holdings Limited</td><td>Sales Associate</td><td>Reutlingen</td><td>2026-12-15</td></tr>
 <tr><td>Dr. Ansay</td><td>Executive Assistant To The Cmo (m/w/d) – Teilzeit / Berlin-mitte</td><td>Berlin +1</td><td>2026-12-15</td></tr>
 <tr><td>Rewe Group</td><td>Assistenz (m/w/d) Der Lagerleitung Mit Schwerpunkt Personal In Frankfurt Am Main</td><td>Frankfurt +1</td><td>2026-12-15</td></tr>
+<tr><td>Roche</td><td>Internship - Nucleic Acid Sciences For Gene Therapy Technical Development (m/f/d)</td><td>Penzberg +1</td><td>2026-12-16</td></tr>
+<tr><td>Volkswagen</td><td>Praktikum Beschaffung Interieur (w/m/d)</td><td>Wolfsburg +1</td><td>2026-12-16</td></tr>
+<tr><td>Emerson Electric Company</td><td>Internship: High-performance Data Movement For 6g Wireless Systems</td><td>Dresden</td><td>2026-12-16</td></tr>
+<tr><td>Emerson Electric Company</td><td>Internship: Ai-based Test & Measurement Workflows</td><td>Dresden</td><td>2026-12-16</td></tr>
+<tr><td>LKQ Europe</td><td>Ausbildung Zur Fachkraft Für Lagerlogistik</td><td>Kiel</td><td>2026-12-16</td></tr>
+<tr><td>Richemont Australia Pty Ltd</td><td>Trainee Marketing & Sales</td><td>Munich +1</td><td>2026-12-16</td></tr>
+<tr><td>ABB AG</td><td>Trainee (m/w/d) Technisches Produktmanagement - Grid Components Medium Voltage</td><td>Dusseldorf</td><td>2026-12-16</td></tr>
+<tr><td>Diebold Nixdorf</td><td>Ausbildung Zum/zur Industriemechaniker/in (m/w/d)</td><td>Paderborn +2</td><td>2026-12-16</td></tr>
+<tr><td>Diebold Nixdorf</td><td>Ausbildung Zum/zur Industriekaufmann/-frau (m/w/d)</td><td>Paderborn +2</td><td>2026-12-16</td></tr>
+<tr><td>Valmont Industries, Inc</td><td>Trainee Im Junior Expert Programme – Conversational Ai & Customer Interactions (w/m/d)</td><td>Frankfurt +1</td><td>2026-12-16</td></tr>
+<tr><td>Rewe Group</td><td>Trainee Zum/zur Selbstständigen Rewe-kaufmann/-frau (m/w/d)</td><td>Greifswald</td><td>2026-12-16</td></tr>
+<tr><td>Metabo</td><td>Fachlagerist Ausbildung 2027 (apprenticeship For All Genders)</td><td>Reutlingen</td><td>2026-12-16</td></tr>
+<tr><td>Brenntag</td><td>Ausbildung Zur Fachkraft Für Lagerlogistik</td><td>Kaiserslautern +1</td><td>2026-12-16</td></tr>
+<tr><td>Stryker</td><td>Sales Trainee (m/w/d) Sportmedizin</td><td>Dortmund +1</td><td>2026-12-16</td></tr>
+<tr><td>Marriott International</td><td>Ausbildung Im Hotelfach (m/w/d)</td><td>Munich</td><td>2026-12-16</td></tr>
+<tr><td>OBI</td><td>Abiturientenprogramm - Handelsfachwirt (alle Geschlechter)</td><td>FüRth</td><td>2026-12-16</td></tr>
+<tr><td>Lidl Ltd</td><td>Lehrling Im Einzelhandel (w/m/d)</td><td>Germany</td><td>2026-12-16</td></tr>
+<tr><td>Lidl Ltd</td><td>Abiturientenprogramm Vertrieb Inkl. Handelsfachwirt (m/w/d)</td><td>Germany</td><td>2026-12-16</td></tr>
+<tr><td>KraussMaffei Group</td><td>Schülerpraktikanten (m/w/d) Im Bereich Metallbearbeitung</td><td>Parsdorf</td><td>2026-12-16</td></tr>
+<tr><td>SAP SE</td><td>Copy Of Working Student (f/m/d) – Software Development In Sports Technology</td><td>St. Leon</td><td>2026-12-16</td></tr>
+<tr><td>State Street Corporation</td><td>Software Development Engineer, Officer</td><td>Frankfurt +1</td><td>2026-12-16</td></tr>
+<tr><td>REHAU Group</td><td>Bi Experte 100% (m/w/d)</td><td>Germany</td><td>2026-12-16</td></tr>
+<tr><td>Jobgether</td><td>Full-stack Software Engineer (infrastructure Focus)</td><td>Germany</td><td>2026-12-16</td></tr>
+<tr><td>FAURECIA SERVICES GroupE</td><td>Data, Digital & Ai- Frames Advanced Manufacturing Engineering Vie</td><td>Hannover +1</td><td>2026-12-16</td></tr>
+<tr><td>DZ Bank AG Deutsche Zentral-Genossenschaftsbank</td><td>Ki-entwickler - Ki-anwendungen Und Llm-agenten M/w/d</td><td>Frankfurt Am Main</td><td>2026-12-16</td></tr>
+<tr><td>Allianz SE</td><td>Business Analyst - Identity- Und Accessmanagement (m/w/d)</td><td>UnterföHring (Bei MüNchen)</td><td>2026-12-16</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Servicetechniker (m/w/d) Sicherheitstechnik</td><td>Munich</td><td>2026-12-16</td></tr>
+<tr><td>Ariston Holding N.V</td><td>Servicetechniker (m/w/d) Gebiet Rostock / Güstrow / Mecklenburg-vorpommern</td><td>Rostock +1</td><td>2026-12-16</td></tr>
+<tr><td>Ariston Holding N.V</td><td>Servicetechniker (m/w/d) Gebiet Hannover Und Umgebung</td><td>Hanover</td><td>2026-12-16</td></tr>
+<tr><td>Bosch Rexroth</td><td>Werkstudent In Digitalization Field Service (w/m/div.)</td><td>MüNchen +1</td><td>2026-12-16</td></tr>
+<tr><td>NEURA Robotics</td><td>Robotik Produkt Service Spezialist (mensch)</td><td>Metzingen +1</td><td>2026-12-16</td></tr>
+<tr><td>Diversey</td><td>Servicetechniker Taski (m/w/d) - Gebiet Nrw</td><td>NRW</td><td>2026-12-16</td></tr>
+<tr><td>Konecranes</td><td>Crane Service Technician</td><td>Ashby</td><td>2026-12-16</td></tr>
+<tr><td>Bosch Rexroth</td><td>Systemtechniker (w/m/div.) Sicherheitstechnik (betreibermodell Mechernich)</td><td>Cologne</td><td>2026-12-16</td></tr>
+<tr><td>Liebherr Machines Bulle SA</td><td>Mechatroniker Oder Land- & Baumaschinenmechatroniker Werkstatt (m/w/d/o)*</td><td>Bulle +1</td><td>2026-12-16</td></tr>
+<tr><td>Liebherr Machines Bulle SA</td><td>Servicetechniker / Monteur Baumaschinen (m/w/d/o)*</td><td>Bulle +1</td><td>2026-12-16</td></tr>
+<tr><td>Rewe Group</td><td>Aushilfe / Minijob Mit Kassiertätigkeit (m/w/d)</td><td>Cologne</td><td>2026-12-16</td></tr>
+<tr><td>Mango</td><td>Verkäufer (m/w/d) Als Aushilfe 9,5 Std./w.</td><td>Hamburg</td><td>2026-12-16</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer Mit Kassiertätigkeit (m/w/d)</td><td>Cologne</td><td>2026-12-16</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Nuremberg</td><td>2026-12-16</td></tr>
+<tr><td>PENNY</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Berlin</td><td>2026-12-16</td></tr>
+<tr><td>Coach (Tapestry, Inc.)</td><td>Sales Associate</td><td>Hamburg</td><td>2026-12-16</td></tr>
+<tr><td>Nike Digital</td><td>Verkäufer (athlete) (w/m/d) – 25/35h Flex Wustermark - Brandenburg</td><td>Berlin</td><td>2026-12-16</td></tr>
+<tr><td>Telefonica</td><td>Verkäufer / Kundenberater (m/w/d) O2 Shop Frankfurt Am Main</td><td>Frankfurt Am Main</td><td>2026-12-16</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer Backwaren & Warme Küche (m/w/d)</td><td>Cologne</td><td>2026-12-16</td></tr>
+<tr><td>Rewe Group</td><td>Werkstudent Mit Kassiertätigkeit (m/w/d)</td><td>Cologne</td><td>2026-12-16</td></tr>
+<tr><td>JYSK</td><td>Aushilfe Im Verkauf (minijobber/in) (m/w/d) - Brühl</td><td>Cologne</td><td>2026-12-16</td></tr>
+<tr><td>Dachser SE</td><td>Mitarbeiter Customer Service Food Logistics (m/w/d)</td><td>Saarland</td><td>2026-12-16</td></tr>
+<tr><td>Newmark</td><td>Team Assistant (m/f/d)</td><td>Germany</td><td>2026-12-16</td></tr>
+<tr><td>MAN Truck & Bus SE</td><td>Ausbildung Fachkraft Für Lagerlogistik (m/w/d) Nürnberg 2027</td><td>NüRnberg</td><td>2026-12-16</td></tr>
+<tr><td>Biocair International Ltd</td><td>Customer Logistics Coordinator - Hamburg (fluent German)</td><td>Hamburg +1</td><td>2026-12-16</td></tr>
+<tr><td>SICK</td><td>Mandatory Internship in Logistics - Focus on the Control Center</td><td>Waldkirch-Buchholz</td><td>2026-12-16</td></tr>
 </table>
