@@ -12729,4 +12729,45 @@
 <tr><td>MAN Truck & Bus SE</td><td>Ausbildung Fachkraft Für Lagerlogistik (m/w/d) Nürnberg 2027</td><td>NüRnberg</td><td>2026-12-16</td></tr>
 <tr><td>Biocair International Ltd</td><td>Customer Logistics Coordinator - Hamburg (fluent German)</td><td>Hamburg +1</td><td>2026-12-16</td></tr>
 <tr><td>SICK</td><td>Mandatory Internship in Logistics - Focus on the Control Center</td><td>Waldkirch-Buchholz</td><td>2026-12-16</td></tr>
+<tr><td>Deutsche Boerse AG</td><td>Praktikum - Ipo & Growth Financing Am Börsenplatz (w/m/d)</td><td>Frankfurt +1</td><td>2026-12-17</td></tr>
+<tr><td>Mercedes-Benz</td><td>Intern Internationalization Digital Extras (mandatory Internship)</td><td>Stuttgart</td><td>2026-12-17</td></tr>
+<tr><td>Infineon</td><td>Internship – Ai-assisted Collaborative Workflows (f/m/div)</td><td>Dresden</td><td>2026-12-17</td></tr>
+<tr><td>Webasto SE</td><td>Marketing Intern (m/f/d) Eu</td><td>Germany</td><td>2026-12-17</td></tr>
+<tr><td>Richemont Australia Pty Ltd</td><td>Retail Finance Intern (m/w/d)</td><td>Munich +1</td><td>2026-12-17</td></tr>
+<tr><td>Siemens AG</td><td>Werkstudent (w/m/d) Digital Transformation, Process Optimization & Competence Management</td><td>Erlangen +1</td><td>2026-12-17</td></tr>
+<tr><td>Coty Inc</td><td>Retail Media Intern (m/w/d)</td><td>Darmstadt +1</td><td>2026-12-17</td></tr>
+<tr><td>ProSiebenSat.1 Digital & Adjacent GmbH</td><td>Praktikum Conception (m/w/d)</td><td>Munich</td><td>2026-12-17</td></tr>
+<tr><td>Infineon</td><td>Internship – Business Operations Assistant & Chinese Market Specialist (f/m/div)</td><td>Munich +1</td><td>2026-12-17</td></tr>
+<tr><td>VIE-INDIA</td><td>Internship (d/f/m) Within Rapid Prototype Test Bench Development</td><td>Hamburg</td><td>2026-12-17</td></tr>
+<tr><td>849</td><td>Test Lab Intern</td><td>Frankfurt +1</td><td>2026-12-17</td></tr>
+<tr><td>849</td><td>Product Compliance Intern</td><td>Frankfurt +1</td><td>2026-12-17</td></tr>
+<tr><td>Westwing</td><td>Intern Office Management (all Genders)</td><td>Munich +1</td><td>2026-12-17</td></tr>
+<tr><td>De Nora</td><td>Working Student / Internship - Production Database (m/w/d)</td><td>Aschaffenburg</td><td>2026-12-17</td></tr>
+<tr><td>ALDI International Services GmbH & Co. oHG</td><td>Stores Trainee</td><td>PéCs</td><td>2026-12-17</td></tr>
+<tr><td>NKT</td><td>Apprenticeship As An Industrial Mechanic (m/f/d)</td><td>Cologne +1</td><td>2026-12-17</td></tr>
+<tr><td>Lidl Ltd</td><td>Abiturientenprogramm Vertrieb Inkl. Handelsfachwirt (m/w/d)</td><td>Germany</td><td>2026-12-17</td></tr>
+<tr><td>Evernex</td><td>Ausbildungsplatz Als It-systemelektroniker/in (m/w/d) - Start September 2027</td><td>Frankfurt Am Main</td><td>2026-12-17</td></tr>
+<tr><td>Lidl & Kaufland Asia</td><td>Abiturientenprogramm Vertrieb Inkl. Handelsfachwirt 2027 Für Die Neueröffnung Bad Grönenbach (m/w/d)</td><td>Bad GröNenbach</td><td>2026-12-17</td></tr>
+<tr><td>CGI</td><td>Software-engineer Bpm / Camunda (m/w/d)</td><td>Leinfelden +1</td><td>2026-12-17</td></tr>
+<tr><td>Lidl Ltd</td><td>Marketing &amp; Reporting Analyst - International E-commerce (m/w/d)</td><td>Neckarsulm +1</td><td>2026-12-17</td></tr>
+<tr><td>Bertrandt Group</td><td>Data Analyst (m/w/d) Logistik & Materialfluss Bei Roche</td><td>Penzberg +1</td><td>2026-12-17</td></tr>
+<tr><td>Sopra Steria</td><td>Ai Requirements Engineer Public Sector (m/w/d)</td><td>Bundesweit</td><td>2026-12-17</td></tr>
+<tr><td>Deloitte GmbH</td><td>Werkstudent Strategic Account Management & Private Equity (m/w/d)</td><td>Dusseldorf</td><td>2026-12-17</td></tr>
+<tr><td>Securitas Critical Infrastructure Services</td><td>Mitarbeiter (m/w/d) Auftrags- Und Rechnungsmanagement</td><td>Dusseldorf</td><td>2026-12-17</td></tr>
+<tr><td>neo Kanzlei</td><td>Bilanzbuchhalter (m/w/d)</td><td>Ansbach +1</td><td>2026-12-17</td></tr>
+<tr><td>AccentCare</td><td>Registered Nurse, Hospice</td><td>Newark</td><td>2026-12-17</td></tr>
+<tr><td>Christiana Care</td><td>Registered Nurse (rn) / Cardiology Short Stay Unit / $20k Night Shift Sign-on Bonus!</td><td>Newark</td><td>2026-12-17</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Servicetechniker Gebäudeautomation (w/m/d)</td><td>NüRnberg</td><td>2026-12-17</td></tr>
+<tr><td>Rolls-Royce Motor Cars</td><td>Service-monteur (m/w/d) Außendienst Duisburg</td><td>Dusseldorf</td><td>2026-12-17</td></tr>
+<tr><td>Vossloh</td><td>Industriemechaniker / Facharbeiter Schienenfahrzeuginstandhaltung Und Verladung (m/w/d)</td><td>NüRnberg +1</td><td>2026-12-17</td></tr>
+<tr><td>Rolls-Royce</td><td>Service-Monteur (m/w/d) Au&#223;endienst Duisburg</td><td>Dusseldorf</td><td>2026-12-17</td></tr>
+<tr><td>Ariston Holding N.V</td><td>Industrie Servicetechniker (m/w/) Region Reutlingen</td><td>Bonlanden</td><td>2026-12-17</td></tr>
+<tr><td>Ariston Holding N.V</td><td>Servicetechniker (m/w/d) Gebiet Thüringen</td><td>Genshagen</td><td>2026-12-17</td></tr>
+<tr><td>Ariston Holding N.V</td><td>Servicetechniker (m/w/d) Gebiet Landau Und Umgebung</td><td>Landau In Der Pfalz +1</td><td>2026-12-17</td></tr>
+<tr><td>Capri Holdings Limited</td><td>Michael Kors Verkaufsberater (m/w/d) In Teilzeit Für 30h/woche In Breuningerland – Ludwigsburg, Deutschland</td><td>Stuttgart</td><td>2026-12-17</td></tr>
+<tr><td>Breitling SA</td><td>Sales Associate (d/m/w) Berlin Vollzeit</td><td>Berlin</td><td>2026-12-17</td></tr>
+<tr><td>Breitling SA</td><td>Sales Associate (d/m/w) Düsseldorf Vollzeit</td><td>Dusseldorf</td><td>2026-12-17</td></tr>
+<tr><td>Tchibo GmbH</td><td>Ausbildung Zum Kaufmann Im Einzelhandel 2027 (m/w/d) Oberhausen</td><td>Dusseldorf</td><td>2026-12-17</td></tr>
+<tr><td>Kaufland Stiftung & Co. KG</td><td>Filialleiter (m/w/d) Pasewalk</td><td>Pasewalk</td><td>2026-12-17</td></tr>
+<tr><td>MSC Cruises</td><td>Praktikant (m/w/d) Customer Journey & Executive Assistant</td><td>Munich +1</td><td>2026-12-17</td></tr>
 </table>
