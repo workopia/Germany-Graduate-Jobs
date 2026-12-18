@@ -12770,4 +12770,63 @@
 <tr><td>Tchibo GmbH</td><td>Ausbildung Zum Kaufmann Im Einzelhandel 2027 (m/w/d) Oberhausen</td><td>Dusseldorf</td><td>2026-12-17</td></tr>
 <tr><td>Kaufland Stiftung & Co. KG</td><td>Filialleiter (m/w/d) Pasewalk</td><td>Pasewalk</td><td>2026-12-17</td></tr>
 <tr><td>MSC Cruises</td><td>Praktikant (m/w/d) Customer Journey & Executive Assistant</td><td>Munich +1</td><td>2026-12-17</td></tr>
+<tr><td>The Estée Lauder Companies Inc.</td><td>Marketing Intern (m/w/d) Estée Lauder</td><td>Munich</td><td>2026-12-18</td></tr>
+<tr><td>Delivery Hero</td><td>Intern, Data Labeler (arabic Speaker) - (global Discovery, Consumer)</td><td>Berlin</td><td>2026-12-18</td></tr>
+<tr><td>Bosch Rexroth</td><td>Praktikum Im Bereich Werkslogistik Informationsfluss - Remote Möglich</td><td>Aschaffenburg</td><td>2026-12-18</td></tr>
+<tr><td>Flix</td><td>Praktikant Brand Management (m/w/d)</td><td>Berlin</td><td>2026-12-18</td></tr>
+<tr><td>KID-Systeme</td><td>Internship Event & Protocol (d/f/m)</td><td>Hamburg</td><td>2026-12-18</td></tr>
+<tr><td>Allianz SE</td><td>Intern For Learning, Talent Development & People Insights (m/f/d)</td><td>MüNchen +1</td><td>2026-12-18</td></tr>
+<tr><td>The LEGO Group</td><td>Hr Intern (m/f/d) Hr Administration & Digitalisation</td><td>Munich +1</td><td>2026-12-18</td></tr>
+<tr><td>Allianz Technology SE</td><td>Intern For Learning, Talent Development &amp; People Insights (m/f/d)</td><td>Munich +1</td><td>2026-12-18</td></tr>
+<tr><td>KnowBe4</td><td>Demand Generation Intern (fluent In German)(located In Berlin)</td><td>Berlin</td><td>2026-12-18</td></tr>
+<tr><td>Continental AG</td><td>Internship - Global Demand & Supply Balancing Tires - Ref101003u</td><td>Hannover +1</td><td>2026-12-18</td></tr>
+<tr><td>Bosch Rexroth</td><td>Praktikum Im Projekteinkauf</td><td>Stuttgart +1</td><td>2026-12-18</td></tr>
+<tr><td>Bosch Sicherheitssysteme GmbH</td><td>Praktikum Im Projekteinkauf</td><td>Munich</td><td>2026-12-18</td></tr>
+<tr><td>Allianz SE</td><td>Intern Ai Use Case Delivery, Ai Factory (m/f/d)</td><td>Munich</td><td>2026-12-18</td></tr>
+<tr><td>Allianz SE</td><td>Intern - External Engagement In Global Sustainability (m/f/d)</td><td>MüNchen +1</td><td>2026-12-18</td></tr>
+<tr><td>Mercedes-Benz</td><td>Praktikant*in Im Team Produkt-training, Internationale Trainingsveranstaltungen (pflicht-praktikum)</td><td>Stuttgart +1</td><td>2026-12-18</td></tr>
+<tr><td>Allianz Technology SE</td><td>Intern - External Engagement In Global Sustainability (m/f/d)</td><td>Munich +1</td><td>2026-12-18</td></tr>
+<tr><td>Sanofi</td><td>Leadership Traineeprogramm Für Naturwissenschaftler (all Genders) - Befristet Für 24 Monate</td><td>Frankfurt Am Main +1</td><td>2026-12-18</td></tr>
+<tr><td>Sanofi</td><td>Leadership Traineeprogramm Für Ingenieure (all Genders) - Befristet Für 24 Monate</td><td>Frankfurt Am Main +1</td><td>2026-12-18</td></tr>
+<tr><td>Bunge</td><td>Industrial Operations Trainee</td><td>Magdeburg +2</td><td>2026-12-18</td></tr>
+<tr><td>Fortil Group</td><td>C#.net Engineer</td><td>Munich +1</td><td>2026-12-18</td></tr>
+<tr><td>Novanta Inc.</td><td>Working Student - Software Engineering (m/f/d)</td><td>Berlin</td><td>2026-12-18</td></tr>
+<tr><td>Jobgether</td><td>Middle Software Engineer - Backend (platform)</td><td>Germany</td><td>2026-12-18</td></tr>
+<tr><td>HENSOLDT Sensors GmbH</td><td>Software Engineer Integration / Infrastructure (w/m/d)</td><td>Munich</td><td>2026-12-18</td></tr>
+<tr><td>Hatch Ltd</td><td>Graduate Control And Automation Engineer</td><td>Katowice +1</td><td>2026-12-18</td></tr>
+<tr><td>DKB AG</td><td>Genai Specialist - Chatgpt Enterprise</td><td>Germany</td><td>2026-12-18</td></tr>
+<tr><td>SumUp</td><td>Data Analyst - Aml</td><td>Berlin +1</td><td>2026-12-18</td></tr>
+<tr><td>Capco (Greenhouse/capco)</td><td>Business Analyst* – Capital Markets (middle & Back Office Operations)</td><td>Munich</td><td>2026-12-18</td></tr>
+<tr><td>Allianz SE</td><td>Working Student In Business Transformation At Allianz Se (m/f/d)</td><td>MüNchen +1</td><td>2026-12-18</td></tr>
+<tr><td>Allianz Technology SE</td><td>Business Analyst Contact Center &amp; Conversational Ai (m/w/d)</td><td>Germany</td><td>2026-12-18</td></tr>
+<tr><td>Wipro</td><td>Partner - People & Change Consulting (m/f/d)</td><td>Frankfurt +1</td><td>2026-12-18</td></tr>
+<tr><td>Danaher Corporation</td><td>Associate Field Service Engineer (f/m/d)</td><td>Ulm +1</td><td>2026-12-18</td></tr>
+<tr><td>Liebherr Machines Bulle SA</td><td>Servicetechniker (m/w/d) - Verzahnungsmessmaschinen</td><td>Ettlingen +1</td><td>2026-12-18</td></tr>
+<tr><td>KONE France</td><td>Mechatroniker, Elektroniker Als Servicetechnikerin (m/w/d) Für Aufzüge Und Rolltreppen</td><td>Leipzig +1</td><td>2026-12-18</td></tr>
+<tr><td>Bosch Group</td><td>Werkstudent In Digitalization Field Service (w/m/div.)</td><td>MüNchen +1</td><td>2026-12-18</td></tr>
+<tr><td>Robert Bosch Semiconductor Manufacturing Dresden GmbH</td><td>Maintenance Engineer Epitaxy/rtp (w/m/div.)</td><td>Dresden +1</td><td>2026-12-18</td></tr>
+<tr><td>Robert Bosch Semiconductor Manufacturing Dresden GmbH</td><td>Maintenance Engineer Lithography (w/m/div.)</td><td>Dresden +1</td><td>2026-12-18</td></tr>
+<tr><td>Robert Bosch Semiconductor Manufacturing Dresden GmbH</td><td>Maintenance Engineer Wet Chemistry (w/m/div.)</td><td>Dresden +1</td><td>2026-12-18</td></tr>
+<tr><td>Robert Bosch Semiconductor Manufacturing Dresden GmbH</td><td>Maintenance Engineer Metrology / Defect Density Engineering (w/m/div.)</td><td>Dresden +1</td><td>2026-12-18</td></tr>
+<tr><td>Robert Bosch Semiconductor Manufacturing Dresden GmbH</td><td>Process & Maintenance Engineer Wafertest (w/m/div)</td><td>Dresden +1</td><td>2026-12-18</td></tr>
+<tr><td>Bosch Group</td><td>Instandhalter Backend (w/m/div.)</td><td>Dresden +1</td><td>2026-12-18</td></tr>
+<tr><td>Bosch Group</td><td>Support Process & Maintenance Engineer Automation / Transportsystem (w/m/div.)</td><td>Dresden +1</td><td>2026-12-18</td></tr>
+<tr><td>Lucid Motors</td><td>Service Techniker, Frankfurt (m/w/d)</td><td>Frankfurt Am Main</td><td>2026-12-18</td></tr>
+<tr><td>Chart Industries Inc</td><td>Field Service Technician</td><td>Monheim Am Rhein +1</td><td>2026-12-18</td></tr>
+<tr><td>Power Solutions</td><td>Service-monteur (m/w/d) Außendienst Duisburg</td><td>Dusseldorf</td><td>2026-12-18</td></tr>
+<tr><td>PENNY</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Berlin</td><td>2026-12-18</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Berlin</td><td>2026-12-18</td></tr>
+<tr><td>Rewe Group</td><td>Aushilfe / Minijob Mit Kassiertätigkeit (m/w/d)</td><td>Cologne</td><td>2026-12-18</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer Mit Kassiertätigkeit (m/w/d)</td><td>Cologne</td><td>2026-12-18</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer Schließfunktion (m/w/d)</td><td>Cologne</td><td>2026-12-18</td></tr>
+<tr><td>Tchibo GmbH</td><td>Ausbildung Zum Kaufmann Im Einzelhandel 2027 (m/w/d) Berlin (spandau)</td><td>Berlin</td><td>2026-12-18</td></tr>
+<tr><td>Hornbach Baumarkt AG</td><td>Mitarbeiter Logistik / Lager / Versand (gn) Vollzeit Oder Teilzeit</td><td>Hannover +2</td><td>2026-12-18</td></tr>
+<tr><td>Hornbach Baumarkt AG</td><td>Verkäufer Holz / Baustoffe / Baufertigteile (gn) Vollzeit Oder Teilzeit</td><td>Berlin</td><td>2026-12-18</td></tr>
+<tr><td>Hornbach Baumarkt AG</td><td>Verkäufer Garten (gn)</td><td>Dusseldorf</td><td>2026-12-18</td></tr>
+<tr><td>Hornbach Baumarkt AG</td><td>Verkäufer Eisenwaren / Werkzeuge / Elektro (gn) Vollzeit Oder Teilzeit</td><td>Berlin</td><td>2026-12-18</td></tr>
+<tr><td>Hornbach Baumarkt AG</td><td>Verkäufer Elektro (gn)</td><td>Dortmund</td><td>2026-12-18</td></tr>
+<tr><td>Nilfisk</td><td>Warehouse Assistent</td><td>Bellenberg</td><td>2026-12-18</td></tr>
+<tr><td>Levi Strauss & Co.</td><td>Sales Stylist In Vollzeit (m/w/d)</td><td>Dortmund</td><td>2026-12-18</td></tr>
+<tr><td>Levi Strauss & Co.</td><td>Verkauf, Minijib (m/w/d)</td><td>Dortmund</td><td>2026-12-18</td></tr>
+<tr><td>Schindler Elevator Ltd</td><td>Assistenz (m/w/d) Der Geschäftsleitung - Befristet Bis 31.05.2028</td><td>Berlin</td><td>2026-12-18</td></tr>
 </table>
