@@ -12829,4 +12829,64 @@
 <tr><td>Levi Strauss & Co.</td><td>Sales Stylist In Vollzeit (m/w/d)</td><td>Dortmund</td><td>2026-12-18</td></tr>
 <tr><td>Levi Strauss & Co.</td><td>Verkauf, Minijib (m/w/d)</td><td>Dortmund</td><td>2026-12-18</td></tr>
 <tr><td>Schindler Elevator Ltd</td><td>Assistenz (m/w/d) Der Geschäftsleitung - Befristet Bis 31.05.2028</td><td>Berlin</td><td>2026-12-18</td></tr>
+<tr><td>Zeiss Group</td><td>Internship - Internal Venturing (f/m/x)</td><td>MüNchen +1</td><td>2026-12-19</td></tr>
+<tr><td>Infineon</td><td>Internship - Digital Product Management & Agile Development (f/m/div)</td><td>Munich</td><td>2026-12-19</td></tr>
+<tr><td>Bosch Rexroth AG</td><td>Praktikum In Der Entwicklung - Aufbau Einer Wirkungsgraddatenbank</td><td>Horb Am Neckar +1</td><td>2026-12-19</td></tr>
+<tr><td>SAP SE</td><td>Working Student (f/m/d) - Sap Ixp Intern - Compliance Learning</td><td>Mannheim</td><td>2026-12-19</td></tr>
+<tr><td>Estée Lauder Companies</td><td>Marketing Intern (m/w/d) Estée Lauder</td><td>Munich</td><td>2026-12-19</td></tr>
+<tr><td>Tchibo GmbH</td><td>Internship E-commerce Onsite International (m/w/d)</td><td>Hamburg +1</td><td>2026-12-19</td></tr>
+<tr><td>Roche</td><td>Travel & Expense Compliance Intern - Polish Speaking</td><td>Budapest</td><td>2026-12-19</td></tr>
+<tr><td>Barilla Group</td><td>Praktikum Im Trade Marketing - Barilla Pesto</td><td>Cologne +1</td><td>2026-12-19</td></tr>
+<tr><td>Barilla Group</td><td>Praktikum Im Trade Marketing - Brand Barilla Food Services</td><td>KöLn +1</td><td>2026-12-19</td></tr>
+<tr><td>Barilla Group</td><td>Praktikum Im Marketing - Category Bakery</td><td>KöLn +1</td><td>2026-12-19</td></tr>
+<tr><td>The Estée Lauder Companies Inc.</td><td>Trade Marketing Intern (m/w/d) Tom Ford</td><td>Munich +2</td><td>2026-12-19</td></tr>
+<tr><td>A.P. Moller - Maersk</td><td>Process Management Associate</td><td>Hamburg +1</td><td>2026-12-19</td></tr>
+<tr><td>Sixt</td><td>Management Trainee Filiale (m/w/d) Region Ost</td><td>Leipzig +1</td><td>2026-12-19</td></tr>
+<tr><td>Sixt</td><td>Management Trainee Filiale (m/w/d) Region Südwest</td><td>Stuttgart +1</td><td>2026-12-19</td></tr>
+<tr><td>Alfred Kaercher SE Co KG</td><td>Ausbildung Mechatroniker/-in (m/w/d) Am Standort Ahorn 2027</td><td>Ahorn</td><td>2026-12-19</td></tr>
+<tr><td>Alfred Kaercher SE Co KG</td><td>Ausbildung Mechatroniker/in (m/w/d) Am Standort Winnenden 2027</td><td>Stuttgart</td><td>2026-12-19</td></tr>
+<tr><td>Chubb Corp</td><td>Ausbildung Zum Informationselektroniker (m/w/d)</td><td>Hanover</td><td>2026-12-19</td></tr>
+<tr><td>Hilton</td><td>F&b Trainee (m/w/d)</td><td>Frankfurt Am Main +1</td><td>2026-12-19</td></tr>
+<tr><td>Nordex SE</td><td>Ausbildung Kaufleute Für Büromanagement - Leipzig 2027</td><td>Leipzig +1</td><td>2026-12-19</td></tr>
+<tr><td>Publicis Sapient</td><td>Traineeship Account Management / (digital) Mediaberatung (all Genders)</td><td>Dusseldorf</td><td>2026-12-19</td></tr>
+<tr><td>Valspar</td><td>2027 Management & Sales Training Program-delmar</td><td>Wilmington</td><td>2026-12-19</td></tr>
+<tr><td>Forvia</td><td>Hse (health, Safety And Environment) Trainee</td><td>Sao Joao Da Madeira +1</td><td>2026-12-19</td></tr>
+<tr><td>IKEA</td><td>Abiturientenprogramm Handelsfachwirt (w/m/d) - Karlsruhe</td><td>Karlsruhe +1</td><td>2026-12-19</td></tr>
+<tr><td>Surteco SE</td><td>Gladbeck Schulpraktikum Standort Gladbeck Nw 45964</td><td>Dortmund</td><td>2026-12-19</td></tr>
+<tr><td>Provinzial Rheinland Versicherung AG Die Vers. der Sparkassen</td><td>Schulpraktikum Koch All Genders Am Standort Kiel</td><td>Kiel</td><td>2026-12-19</td></tr>
+<tr><td>DekaBank Deutsche Girozentrale</td><td>Werkstudent (w/m/d) Softwareentwicklung Datahub</td><td>Unknown</td><td>2026-12-19</td></tr>
+<tr><td>CGI</td><td>Software Engineer – Java (m/w/d)</td><td>Hamburg</td><td>2026-12-19</td></tr>
+<tr><td>Testia</td><td>Softwareingenieur (m/w/d)</td><td>Ulm Area</td><td>2026-12-19</td></tr>
+<tr><td>Publicis Sapient</td><td>Cdp Audience Data Analyst</td><td>Partenon</td><td>2026-12-19</td></tr>
+<tr><td>DKB AG</td><td>Data Analyst Mit Schwerpunkt Datenqualität</td><td>Germany</td><td>2026-12-19</td></tr>
+<tr><td>DKB AG</td><td>Data Analyst Finance</td><td>Germany</td><td>2026-12-19</td></tr>
+<tr><td>Terumo</td><td>Financial Accountant (germany)</td><td>Leverkusen +1</td><td>2026-12-19</td></tr>
+<tr><td>Dieter Maier GmbH</td><td>Financial Accountant (m/f/d) / Balticfinance</td><td>Harrislee +1</td><td>2026-12-19</td></tr>
+<tr><td>Accenture</td><td>Consulting Analyst - Consumer Goods & Retail (all Genders)</td><td>Kronberg +1</td><td>2026-12-19</td></tr>
+<tr><td>Raisin</td><td>Working Student - Business Analyst, Growth & Operations (m/f/d) – Dutch Market</td><td>Berlin +1</td><td>2026-12-19</td></tr>
+<tr><td>KINESSO Privacy</td><td>Group Head Client Consulting (all Gender)</td><td>Dusseldorf</td><td>2026-12-19</td></tr>
+<tr><td>Allianz SE</td><td>Business Analyst Contact Center & Conversational Ai (m/w/d)</td><td>UnterföHring (Bei MüNchen)</td><td>2026-12-19</td></tr>
+<tr><td>NEURA Robotics</td><td>Finanzbuchhalter / Accountant (mensch)</td><td>Metzingen +1</td><td>2026-12-19</td></tr>
+<tr><td>AXA UK</td><td>Data & Business Analyst Operations (m/w/d) In Köln</td><td>KöLn</td><td>2026-12-19</td></tr>
+<tr><td>Thermo Fisher Scientific</td><td>Assistant CRA - FSP (m/f/d)</td><td>Germany</td><td>2026-12-19</td></tr>
+<tr><td>Mercedes-Benz</td><td>Meister*in Elektrotechnik Bereich Instandhaltung</td><td>Ludwigsfelde +1</td><td>2026-12-19</td></tr>
+<tr><td>AbbVie</td><td>Set-up Mechaniker / Maschineneinrichter I-ii (all Genders) – Vollzeit, 2 Jahre Befristet</td><td>Ludwigshafen +1</td><td>2026-12-19</td></tr>
+<tr><td>Getinge AB</td><td>Servicetechniker Sw (m/w/d) Großraum Erfurt Erfurt - Jena - Gera</td><td>Erfurt +2</td><td>2026-12-19</td></tr>
+<tr><td>KLA Corporation</td><td>Servicetechniker/in Im Außendienst (m/w/d)</td><td>Dresden +1</td><td>2026-12-19</td></tr>
+<tr><td>Konecranes</td><td>Konstruktionsmechaniker*in / Industriemechaniker*in Als Servicetechniker*in</td><td>DüSseldorf +1</td><td>2026-12-19</td></tr>
+<tr><td>Cepheid</td><td>Field Service Engineer (f/m/d) Ls Particle Counting (rhein-main/ruhr Gebiet)</td><td>Heilbronn +6</td><td>2026-12-19</td></tr>
+<tr><td>Autoliv</td><td>Maintenance Technician</td><td>Livbag</td><td>2026-12-19</td></tr>
+<tr><td>GEZE Deutschland GmbH</td><td>Service- Und Montagetechniker (m/w/d) Dachau</td><td>Dachau +1</td><td>2026-12-19</td></tr>
+<tr><td>Otis</td><td>Mechatroniker/elektroniker Als Servicetechniker Für Aufzüge (m/w/d) Bremen</td><td>Bremen</td><td>2026-12-19</td></tr>
+<tr><td>Dematic Inc</td><td>Elektriker / Mechatroniker Als Gruppenleiter In Der Instandhaltung</td><td>Aschaffenburg +1</td><td>2026-12-19</td></tr>
+<tr><td>Lidl</td><td>Elektroniker Im Logistikzentrum (m/w/d)</td><td>Germany</td><td>2026-12-19</td></tr>
+<tr><td>Securitas Critical Infrastructure Services</td><td>Servicetechniker – Sicherheitstechnik (m/w/d)</td><td>Berlin</td><td>2026-12-19</td></tr>
+<tr><td>Bosch Group</td><td>Maintenance Engineer Lithography (w/m/div.)</td><td>Dresden +1</td><td>2026-12-19</td></tr>
+<tr><td>KION North America Corporation</td><td>Elektriker / Mechatroniker Als Gruppenleiter In Der Instandhaltung</td><td>Aschaffenburg +1</td><td>2026-12-19</td></tr>
+<tr><td>Rewe Group</td><td>Ausbildung Verkäufer (m/w/d)</td><td>Cologne</td><td>2026-12-19</td></tr>
+<tr><td>JYSK</td><td>Verkäufer/in Teilzeit (m/w/d) – Lindau Am Bodensee (30 Std)</td><td>Constance</td><td>2026-12-19</td></tr>
+<tr><td>SCHOTT</td><td>Mitarbeiterin Logistik & Verpackung (m/w/d)*</td><td>GrüNenplan</td><td>2026-12-19</td></tr>
+<tr><td>SCHOTT</td><td>Customer Service Specialist (m/w/d)*</td><td>Eschershausen</td><td>2026-12-19</td></tr>
+<tr><td>Gebrueder Weiss GmbH</td><td>Seafreight Coordinator*</td><td>Germany</td><td>2026-12-19</td></tr>
+<tr><td>adidas AG</td><td>Sales Assistant (m/f/d)</td><td>Wustermark +1</td><td>2026-12-19</td></tr>
 </table>
