@@ -12889,4 +12889,42 @@
 <tr><td>SCHOTT</td><td>Customer Service Specialist (m/w/d)*</td><td>Eschershausen</td><td>2026-12-19</td></tr>
 <tr><td>Gebrueder Weiss GmbH</td><td>Seafreight Coordinator*</td><td>Germany</td><td>2026-12-19</td></tr>
 <tr><td>adidas AG</td><td>Sales Assistant (m/f/d)</td><td>Wustermark +1</td><td>2026-12-19</td></tr>
+<tr><td>Infineon</td><td>Internship - Digital Transformation & Change Management (f/m/div)</td><td>Munich +1</td><td>2026-12-20</td></tr>
+<tr><td>Estée Lauder Companies</td><td>Trade Marketing Intern (m/w/d) Tom Ford</td><td>Munich</td><td>2026-12-20</td></tr>
+<tr><td>Bosch Group</td><td>Praktikum Im Venture Capital Investment Management</td><td>Stuttgart +1</td><td>2026-12-20</td></tr>
+<tr><td>Bosch Group</td><td>Pflichtpraktikum In Der Fertigungslogistik</td><td>Salzgitter +1</td><td>2026-12-20</td></tr>
+<tr><td>Baker Hughes</td><td>Intern – Mechanical Engineering & Mechatronics – 2027 (m/f/d)</td><td>Strasse 1</td><td>2026-12-20</td></tr>
+<tr><td>Neumann Kaffee Gruppe</td><td>Legal Intern (f/m/d) For Two Months In March And April 2027</td><td>Hamburg</td><td>2026-12-20</td></tr>
+<tr><td>Boston Consulting Group</td><td>Intern — Recruiting And Event Management (all Genders)</td><td>MüNchen +1</td><td>2026-12-20</td></tr>
+<tr><td>Kaufland Stiftung & Co. KG</td><td>Trainee Zur Führungskraft - Filiale (m/w/d) 2027, Großraum Saarbrücken</td><td>SaarbrüCken +1</td><td>2026-12-20</td></tr>
+<tr><td>Kaufland Stiftung & Co. KG</td><td>Trainee Zur Führungskraft - Filiale (m/w/d) 2027, Großraum Wiesbaden</td><td>Frankfurt Am Main</td><td>2026-12-20</td></tr>
+<tr><td>Kaufland Stiftung & Co. KG</td><td>Trainee Zur Führungskraft - Filiale (m/w/d) 2027, Großraum Frankfurt Am Main</td><td>Frankfurt Am Main</td><td>2026-12-20</td></tr>
+<tr><td>Caterpillar Inc.</td><td>Auszubildender Fachkraft Für Lagerlogistik</td><td>Henstedt-Ulzburg</td><td>2026-12-20</td></tr>
+<tr><td>1KOMMA5°</td><td>Working Student Software Engineer - App Growth (m/f/d)</td><td>Hamburg</td><td>2026-12-20</td></tr>
+<tr><td>EWOR GmbH</td><td>Consumer Ai Co-founder / Cso (100 % Remote) (m/f/d)</td><td>Ostrava</td><td>2026-12-20</td></tr>
+<tr><td>EY</td><td>Praktikant Non-financial Risk Management (financial Services) (w/m/d)</td><td>Frankfurt Am Main</td><td>2026-12-20</td></tr>
+<tr><td>Allianz SE</td><td>Mint-absolvent Als Business Analyst (m/w/d)</td><td>Stuttgart +1</td><td>2026-12-20</td></tr>
+<tr><td>Just Eat Takeaway</td><td>Product Analyst</td><td>Berlin</td><td>2026-12-20</td></tr>
+<tr><td>Kirchliche Hochschule Bethel</td><td>Business Analyst Eingliederungshilfe (m/w/d) Id 36357</td><td>Bernau OT Lobetal</td><td>2026-12-20</td></tr>
+<tr><td>GFT Technologies Canada Inc</td><td>Business Analyst Insurance (w/m/d)</td><td>Stuttgart</td><td>2026-12-20</td></tr>
+<tr><td>Lucid Motors</td><td>Service Technician, Munchen (m/f/d)</td><td>Munich</td><td>2026-12-20</td></tr>
+<tr><td>GE Vernova</td><td>Method Engineer / Servicetechnologe (m/f)</td><td>Berlin</td><td>2026-12-20</td></tr>
+<tr><td>KION North America Corporation</td><td>Servicetechniker (m/w/d) In Vollzeit</td><td>Northeim +1</td><td>2026-12-20</td></tr>
+<tr><td>Liebherr Machines Bulle SA</td><td>Servicetechniker Außendienst (m/w/d/o) - Raum Münster/borken</td><td>MüNster +2</td><td>2026-12-20</td></tr>
+<tr><td>Franke Group</td><td>Servicetechniker / Elektroniker Großraum Berlin (m/w/d)</td><td>Berlin</td><td>2026-12-20</td></tr>
+<tr><td>Franke Group</td><td>Servicetechniker / Elektroniker Großraum Karlsruhe (m/w/d)</td><td>Karlsruhe</td><td>2026-12-20</td></tr>
+<tr><td>AbbVie</td><td>Set-up Mechaniker I-iii (all Genders) - Vollzeit, 2 Jahre Befristet</td><td>Ludwigshafen +1</td><td>2026-12-20</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Kundendiensttechniker Mobiler Brandschutz (m/w/d)</td><td>Berlin +1</td><td>2026-12-20</td></tr>
+<tr><td>Nordex SE</td><td>Servicetechniker (m/w/d) Windenergieanlagen - Eggebek</td><td>Eggebek</td><td>2026-12-20</td></tr>
+<tr><td>Schneider Electric</td><td>Servicetechniker Für Gasisolierte Schaltanlagen (gis) In Der Mittelspannung (w/m/d)</td><td>Hamburg +1</td><td>2026-12-20</td></tr>
+<tr><td>Eaton</td><td>Servicetechniker Notlichtsysteme (m/w/d) - Region Ost (raum Dresden, Leipzig Und Cottbus)</td><td>Berlin</td><td>2026-12-20</td></tr>
+<tr><td>Otis</td><td>Mechatroniker/elektroniker Als Servicetechniker Für Aufzüge (m/w/d) Aachen</td><td>KöLn/Bonn +1</td><td>2026-12-20</td></tr>
+<tr><td>Heidelberg Materials</td><td>Schlosser/mechaniker/elektriker (m/w/d) In Der Steinfertigung</td><td>Neukloster</td><td>2026-12-20</td></tr>
+<tr><td>International Paper</td><td>Maintenance Mechanic - C</td><td>Dover</td><td>2026-12-20</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Frankfurt Am Main</td><td>2026-12-20</td></tr>
+<tr><td>PENNY</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Stuttgart</td><td>2026-12-20</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer Als Fachkraft / Quereinsteiger Frischetheke (m/w/d)</td><td>Saarbruecken</td><td>2026-12-20</td></tr>
+<tr><td>Dachser SE</td><td>Verlader (m/w/d) Umschlaglager In Teilzeit</td><td>Dortmund</td><td>2026-12-20</td></tr>
+<tr><td>Westwing</td><td>Junior Last Mile Coordinator (m/f/d)</td><td>Munich +1</td><td>2026-12-20</td></tr>
+<tr><td>Westwing</td><td>Junior Last Mile Coordinator (all Genders)</td><td>Munich +1</td><td>2026-12-20</td></tr>
 </table>
