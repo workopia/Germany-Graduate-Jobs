@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-20",
- "count": 851,
+ "asOf": "2026-12-21",
+ "count": 848,
  "jobs": {
   "b0f5ae76ef99890bf85676be56f9b73f": {
    "id": "b0f5ae76ef99890bf85676be56f9b73f",
@@ -1256,12 +1256,6 @@
    "role": "Werkstudent Im Bereich Softwareentwicklung / Linux (m/w/d)",
    "location": "Stuttgart"
   },
-  "7944faede26a5b11b568bbc63a0250be": {
-   "id": "7944faede26a5b11b568bbc63a0250be",
-   "company": "Bosch Rexroth",
-   "role": "Werkstudent Im Bereich System Entwicklung (w/m/div.)",
-   "location": "Abstatt"
-  },
   "a296b107851e89fef3dfbdc7b63383d1": {
    "id": "a296b107851e89fef3dfbdc7b63383d1",
    "company": "koerber",
@@ -2204,12 +2198,6 @@
    "role": "Early Careers - Aerospace And Aeronautical Engineering",
    "location": "London +1"
   },
-  "83cd36498b606d3ccc0774042eeeff50": {
-   "id": "83cd36498b606d3ccc0774042eeeff50",
-   "company": "Amazon",
-   "role": "Duales Studium - Automation Engineer",
-   "location": "Winsen (Luhe)"
-  },
   "7f64ec95001f35b276bffab5b0488a02": {
    "id": "7f64ec95001f35b276bffab5b0488a02",
    "company": "Bosch Rexroth",
@@ -2822,12 +2810,6 @@
    "role": "Werkstudent Im It Bereich Als Business Analyst (m/w/d)",
    "location": "Deutschland"
   },
-  "72d581c046af9f73819cf6f125e7b574": {
-   "id": "72d581c046af9f73819cf6f125e7b574",
-   "company": "Celonis",
-   "role": "Ai & Management Consulting Intern (value Engineering - Dach Market)",
-   "location": "Munich"
-  },
   "8dc6e07c4f3ff8e3f4b8e230cb84a7c3": {
    "id": "8dc6e07c4f3ff8e3f4b8e230cb84a7c3",
    "company": "Amazon Commercial Services Pty Ltd - F47",
@@ -2845,6 +2827,12 @@
    "company": "Accenture",
    "role": "Junior Strategy Consultant Banking (graduate, All Genders)",
    "location": "Frankfurt Am Main"
+  },
+  "fd1514c48eed0db3f934e88a53715d3b": {
+   "id": "fd1514c48eed0db3f934e88a53715d3b",
+   "company": "European Patent Office",
+   "role": "Business Analyst, Economics And Patent Intelligence",
+   "location": "Berlin"
   },
   "b45519ef974da1b7e95624672607dbfc": {
    "id": "b45519ef974da1b7e95624672607dbfc",
@@ -3320,12 +3308,6 @@
    "role": "Bilanzbuchhalter (m/w/d)",
    "location": "Oldenburg +1"
   },
-  "bb63ba85dac6d59ddc0301cadfcff7f0": {
-   "id": "bb63ba85dac6d59ddc0301cadfcff7f0",
-   "company": "Thales Group",
-   "role": "Configuration Management Administrator (m/w/d)",
-   "location": "Ditzingen Sra Ome +1"
-  },
   "811131293831e66d56156529b9b680d5": {
    "id": "811131293831e66d56156529b9b680d5",
    "company": "Christiana Care Home Health And Community Services Inc",
@@ -3667,6 +3649,12 @@
    "company": "Airbus SE",
    "role": "Facharzt (d/m/w) Für Arbeitsmedizin / Weiterbildung Zum Facharzt (d/m/w) Für Arbeitsmedizin",
    "location": "Hamburg"
+  },
+  "47c505d89523c11f10dfff6ff289580c": {
+   "id": "47c505d89523c11f10dfff6ff289580c",
+   "company": "STADA",
+   "role": "Elektroniker / Mechatroniker (m/w/d)",
+   "location": "Bad Vilbel +1"
   },
   "fe6b7bd0706496887f3f2be743ef1861": {
    "id": "fe6b7bd0706496887f3f2be743ef1861",
@@ -4142,11 +4130,11 @@
    "role": "Servicetechniker / Technischen Außendienstmitarbeiter (m/w/d)",
    "location": "Stuttgart"
   },
-  "7e2217dea6f50fd5b486f32d0566f0f2": {
-   "id": "7e2217dea6f50fd5b486f32d0566f0f2",
-   "company": "Trumpf",
-   "role": "Schulungsreferent (w/m/d) Euv-lasertechnologie",
-   "location": "Freiburg Im Breisgau"
+  "c76e6a3f196889914cfacee532db51dc": {
+   "id": "c76e6a3f196889914cfacee532db51dc",
+   "company": "Kaufland Stiftung & Co. KG",
+   "role": "Ausbildung Zum Verkäufer Frische (m/w/d) 2027",
+   "location": "Cologne"
   },
   "9a9d50c7f1a36386ebc81f2c436170f8": {
    "id": "9a9d50c7f1a36386ebc81f2c436170f8",
@@ -4621,12 +4609,6 @@
    "company": "PENNY",
    "role": "Ausbildung Verkäufer (m/w/d)",
    "location": "Wurzburg"
-  },
-  "201bf65c35da3eeb92cc539ae97eb0cf": {
-   "id": "201bf65c35da3eeb92cc539ae97eb0cf",
-   "company": "Rewe Group",
-   "role": "Verkäufer Backshop (m/w/d)",
-   "location": "Munich"
   },
   "c84082375c91f164e122a2d9e8a9c671": {
    "id": "c84082375c91f164e122a2d9e8a9c671",

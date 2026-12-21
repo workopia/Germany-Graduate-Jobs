@@ -12927,4 +12927,10 @@
 <tr><td>Dachser SE</td><td>Verlader (m/w/d) Umschlaglager In Teilzeit</td><td>Dortmund</td><td>2026-12-20</td></tr>
 <tr><td>Westwing</td><td>Junior Last Mile Coordinator (m/f/d)</td><td>Munich +1</td><td>2026-12-20</td></tr>
 <tr><td>Westwing</td><td>Junior Last Mile Coordinator (all Genders)</td><td>Munich +1</td><td>2026-12-20</td></tr>
+<tr><td>Bosch Rexroth</td><td>Werkstudent Im Bereich System Entwicklung (w/m/div.)</td><td>Abstatt</td><td>2026-12-21</td></tr>
+<tr><td>Amazon</td><td>Duales Studium - Automation Engineer</td><td>Winsen (Luhe)</td><td>2026-12-21</td></tr>
+<tr><td>Celonis</td><td>Ai & Management Consulting Intern (value Engineering - Dach Market)</td><td>Munich</td><td>2026-12-21</td></tr>
+<tr><td>Thales Group</td><td>Configuration Management Administrator (m/w/d)</td><td>Ditzingen Sra Ome +1</td><td>2026-12-21</td></tr>
+<tr><td>Trumpf</td><td>Schulungsreferent (w/m/d) Euv-lasertechnologie</td><td>Freiburg Im Breisgau</td><td>2026-12-21</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer Backshop (m/w/d)</td><td>Munich</td><td>2026-12-21</td></tr>
 </table>
