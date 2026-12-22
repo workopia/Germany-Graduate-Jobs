@@ -12933,4 +12933,19 @@
 <tr><td>Thales Group</td><td>Configuration Management Administrator (m/w/d)</td><td>Ditzingen Sra Ome +1</td><td>2026-12-21</td></tr>
 <tr><td>Trumpf</td><td>Schulungsreferent (w/m/d) Euv-lasertechnologie</td><td>Freiburg Im Breisgau</td><td>2026-12-21</td></tr>
 <tr><td>Rewe Group</td><td>Verkäufer Backshop (m/w/d)</td><td>Munich</td><td>2026-12-21</td></tr>
+<tr><td>Freudenberg Home and Cleaning Solutions</td><td>Intern (f/m/d) Corporate Treasury And Finance</td><td>Weinheim +1</td><td>2026-12-22</td></tr>
+<tr><td>Sonova</td><td>Intern - Product Sustainability Analyst (m/f/d)</td><td>Germany</td><td>2026-12-22</td></tr>
+<tr><td>Kaufland Stiftung & Co. KG</td><td>Trainee Zur Führungskraft - Filiale (m/w/d) 2027, Großraum Mülheim-kärlich</td><td>Dusseldorf</td><td>2026-12-22</td></tr>
+<tr><td>Doctolib GmbH</td><td>It Support Spezialist - Telematikinfrastruktur & Healthcare It/apis(x/f/m)</td><td>Berlin +1</td><td>2026-12-22</td></tr>
+<tr><td>Deutsches Zentrum fuer Luft- und Raumfahrt e.V</td><td>Ingenieur/in (w/m/d) - Softwareentwicklung</td><td>Germany</td><td>2026-12-22</td></tr>
+<tr><td>SALESFORCE</td><td>Software Engineer, Database Systems — Database.com / Hyper</td><td>Munich +1</td><td>2026-12-22</td></tr>
+<tr><td>MBD Steuerberater</td><td>Bilanzbuchhalter (m/w/d)</td><td>Oldenburg +1</td><td>2026-12-22</td></tr>
+<tr><td>Allegion</td><td>Servicetechniker / It-systemelektroniker Im Außendienst (m/w/d) – Rhein-main-gebiet</td><td>Rhein-Main-Gebiet</td><td>2026-12-22</td></tr>
+<tr><td>Allegion</td><td>Servicetechniker / It-systemelektroniker Im Außendienst (m/w/d) – Region Baden-württemberg</td><td>Baden-WüRttemberg +1</td><td>2026-12-22</td></tr>
+<tr><td>Thales Group</td><td>Service Techniker Innendienst (m/w/d)</td><td>Koblenz +1</td><td>2026-12-22</td></tr>
+<tr><td>Ecolab</td><td>Servicetechniker / Technischen Außendienstmitarbeiter (m/w/d)</td><td>Stuttgart</td><td>2026-12-22</td></tr>
+<tr><td>PENNY</td><td>Ausbildung Verkäufer (m/w/d)</td><td>Wurzburg</td><td>2026-12-22</td></tr>
+<tr><td>Hitachi Rail</td><td>Assistenz (w/m/d)</td><td>Halle (Saale)</td><td>2026-12-22</td></tr>
+<tr><td>Bosch Rexroth</td><td>Pflichtpraktikum Im Bereich Logistik Und Supply Chain</td><td>Bietigheim +1</td><td>2026-12-22</td></tr>
+<tr><td>Chemion Logistik GmbH</td><td>Auftragskoordinator (m/w/d) – Regale, Leitern, Brandschutztüren & Sekuranten</td><td>Krefeld +1</td><td>2026-12-22</td></tr>
 </table>

@@ -1,7 +1,19 @@
 {
- "asOf": "2026-12-21",
- "count": 848,
+ "asOf": "2026-12-22",
+ "count": 851,
  "jobs": {
+  "d5f6e33eeed2ab2a10fcfc934c060497": {
+   "id": "d5f6e33eeed2ab2a10fcfc934c060497",
+   "company": "Kenvue (Rogaine brand)",
+   "role": "Internship – New Product Introduction (npi) & Project Coordination (m/f/d)",
+   "location": "Wuppertal"
+  },
+  "101b72a92ae28929b3e61df8b6e2edab": {
+   "id": "101b72a92ae28929b3e61df8b6e2edab",
+   "company": "John Deere",
+   "role": "Intern Sales & Marketing (m/f/d)",
+   "location": "Walldorf +1"
+  },
   "b0f5ae76ef99890bf85676be56f9b73f": {
    "id": "b0f5ae76ef99890bf85676be56f9b73f",
    "company": "Coty Inc",
@@ -470,17 +482,11 @@
    "role": "Praktikum Industry Consulting – Energy & Utilities (all Genders)",
    "location": "Kronberg +1"
   },
-  "a2d9e9edf12f2afe9fbbcc530509775f": {
-   "id": "a2d9e9edf12f2afe9fbbcc530509775f",
-   "company": "Freudenberg Home and Cleaning Solutions",
-   "role": "Intern (f/m/d) Corporate Treasury And Finance",
-   "location": "Weinheim +1"
-  },
-  "a7a5d903f3b884d44f4f97161618c3a4": {
-   "id": "a7a5d903f3b884d44f4f97161618c3a4",
-   "company": "Sonova",
-   "role": "Intern - Product Sustainability Analyst (m/f/d)",
-   "location": "Germany"
+  "8b4ea30a385f2c795444ac240a65ae58": {
+   "id": "8b4ea30a385f2c795444ac240a65ae58",
+   "company": "Henry Schein",
+   "role": "De Apprentice",
+   "location": "Heppenheim +1"
   },
   "da112686e86887bd1382e61b3cc45910": {
    "id": "da112686e86887bd1382e61b3cc45910",
@@ -956,12 +962,6 @@
    "role": "Trainee Zur Führungskraft - Filiale (m/w/d) 2027, Großraum Kamp-lintfort",
    "location": "Kamp"
   },
-  "34bfaf9879fe3403533086404a3f6292": {
-   "id": "34bfaf9879fe3403533086404a3f6292",
-   "company": "Kaufland Stiftung & Co. KG",
-   "role": "Trainee Zur Führungskraft - Filiale (m/w/d) 2027, Großraum Mülheim-kärlich",
-   "location": "Dusseldorf"
-  },
   "ffb885348d79776e34ce00c9c978eedb": {
    "id": "ffb885348d79776e34ce00c9c978eedb",
    "company": "IKEA",
@@ -1045,6 +1045,12 @@
    "company": "KNAPP AG",
    "role": "Lehre Duale Akademie Applikationsentwickler - Coding (m/w/d)",
    "location": "Unknown"
+  },
+  "9b015330b640b720f198b5d021ca0dc0": {
+   "id": "9b015330b640b720f198b5d021ca0dc0",
+   "company": "ATR (Airbus/Leonardo)",
+   "role": "Praktikum (d/m/w) Als Software Engineer",
+   "location": "Constance"
   },
   "9882d4f5a09ca2e818dcff5008d972b9": {
    "id": "9882d4f5a09ca2e818dcff5008d972b9",
@@ -1297,6 +1303,24 @@
    "company": "Databricks Lakehouse",
    "role": "Software Engineer - New Grad (2027 Start) - Berlin",
    "location": "Berlin"
+  },
+  "96ec114157b5d9ead98f7997292b8ae2": {
+   "id": "96ec114157b5d9ead98f7997292b8ae2",
+   "company": "TRUMPF SE + Co. KG",
+   "role": "Software Engineer (w/m/d) Embedded C",
+   "location": "Freiburg +1"
+  },
+  "d5e1807342898064d82f61c4a4744b28": {
+   "id": "d5e1807342898064d82f61c4a4744b28",
+   "company": "Awin",
+   "role": "Junior It Support Technician (f/m/d)",
+   "location": "Berlin"
+  },
+  "4b00fedfdd5da802a2e0429d14ed95ef": {
+   "id": "4b00fedfdd5da802a2e0429d14ed95ef",
+   "company": "Deutsches Zentrum fuer Luft- und Raumfahrt e.V",
+   "role": "(geo-)informatiker/in (w/m/d) - Softwareentwicklung Eo-datenmanagement",
+   "location": "Oberpfaffenhofen +1"
   },
   "f5423f1bbb0038c6d9fe1b7b750bfec4": {
    "id": "f5423f1bbb0038c6d9fe1b7b750bfec4",
@@ -1760,23 +1784,11 @@
    "role": "Software-engineer (m/w/d)",
    "location": "Kornwestheim +1"
   },
-  "1ee56d78d4d4af204849303c97cdd229": {
-   "id": "1ee56d78d4d4af204849303c97cdd229",
-   "company": "Doctolib GmbH",
-   "role": "It Support Spezialist - Telematikinfrastruktur & Healthcare It/apis(x/f/m)",
-   "location": "Berlin +1"
-  },
-  "d16285bde4df610ac4a986f9fa1d910c": {
-   "id": "d16285bde4df610ac4a986f9fa1d910c",
-   "company": "Deutsches Zentrum fuer Luft- und Raumfahrt e.V",
-   "role": "Ingenieur/in (w/m/d) - Softwareentwicklung",
-   "location": "Germany"
-  },
-  "0ab3e19476e966282b00dbbda0298035": {
-   "id": "0ab3e19476e966282b00dbbda0298035",
-   "company": "SALESFORCE",
-   "role": "Software Engineer, Database Systems — Database.com / Hyper",
-   "location": "Munich +1"
+  "9181c1436df040cabecac8c450af84dc": {
+   "id": "9181c1436df040cabecac8c450af84dc",
+   "company": "Carl Zeiss Pty Ltd",
+   "role": "Internship Strategic Programs & Negotiations / Ai Productivity & Automation (f/m/x)",
+   "location": "Jena +1"
   },
   "1fa1788a3efcde69c9025fa32c9f2f65": {
    "id": "1fa1788a3efcde69c9025fa32c9f2f65",
@@ -2678,6 +2690,12 @@
    "role": "Data Analyst (m/w/d)",
    "location": "Mainz +1"
   },
+  "6bf98bf4e6dbdceeaa991921b96e276f": {
+   "id": "6bf98bf4e6dbdceeaa991921b96e276f",
+   "company": "Mercedes-Benz",
+   "role": "Praktikant*in Inhouse Consulting Und Lean Management Mercedes-benz Produktionssystem",
+   "location": "Rastatt +1"
+  },
   "463795f8ff89e127f0e70bb414951513": {
    "id": "463795f8ff89e127f0e70bb414951513",
    "company": "Nestle Ltd",
@@ -2827,6 +2845,12 @@
    "company": "Accenture",
    "role": "Junior Strategy Consultant Banking (graduate, All Genders)",
    "location": "Frankfurt Am Main"
+  },
+  "3c78847cc645a8c9a90ed16c2d4d9a0a": {
+   "id": "3c78847cc645a8c9a90ed16c2d4d9a0a",
+   "company": "FRESENIUS MEDICAL CARE",
+   "role": "Junior (m/w/d) Experte Im Team Erlös- Und Versorgungsmanagement",
+   "location": "Bad Homburg +1"
   },
   "fd1514c48eed0db3f934e88a53715d3b": {
    "id": "fd1514c48eed0db3f934e88a53715d3b",
@@ -3302,12 +3326,6 @@
    "role": "Accountant (gl)",
    "location": "Vilnius"
   },
-  "20cd46fafc21148e65604f8f65a847eb": {
-   "id": "20cd46fafc21148e65604f8f65a847eb",
-   "company": "MBD Steuerberater",
-   "role": "Bilanzbuchhalter (m/w/d)",
-   "location": "Oldenburg +1"
-  },
   "811131293831e66d56156529b9b680d5": {
    "id": "811131293831e66d56156529b9b680d5",
    "company": "Christiana Care Home Health And Community Services Inc",
@@ -3649,6 +3667,30 @@
    "company": "Airbus SE",
    "role": "Facharzt (d/m/w) Für Arbeitsmedizin / Weiterbildung Zum Facharzt (d/m/w) Für Arbeitsmedizin",
    "location": "Hamburg"
+  },
+  "2deb0b6903e23d2ddfd024d4d1deb093": {
+   "id": "2deb0b6903e23d2ddfd024d4d1deb093",
+   "company": "TRUMPF SE + Co. KG",
+   "role": "Servicetechniker (w/m/d) Im Innendienst – Co2- Und 3d-lasersysteme",
+   "location": "Stuttgart"
+  },
+  "b41eabab33a34dec394014789c6ee17a": {
+   "id": "b41eabab33a34dec394014789c6ee17a",
+   "company": "Johnson Controls",
+   "role": "Monteur Service Feuerschutz (m/w/d)",
+   "location": "KöLn +1"
+  },
+  "2d0ed905d76f2a415f0e61aa0fa55ba0": {
+   "id": "2d0ed905d76f2a415f0e61aa0fa55ba0",
+   "company": "Endress+Hauser Group",
+   "role": "Servicetechniker (w/m/d) Schwerpunkt Kalibrierung Und Wartung",
+   "location": "Mainz +4"
+  },
+  "45a1389ddbcad1225c7e81bb854168c0": {
+   "id": "45a1389ddbcad1225c7e81bb854168c0",
+   "company": "Endress+Hauser Group",
+   "role": "Techniker / Produkt- Und Anwendungsspezialist (m/w/d)",
+   "location": "Deutschland"
   },
   "47c505d89523c11f10dfff6ff289580c": {
    "id": "47c505d89523c11f10dfff6ff289580c",
@@ -4106,29 +4148,11 @@
    "role": "Service Techniker Onshore Operations Germany M/w/d",
    "location": "Hanover"
   },
-  "c94b115b7f47b7c910770d127ab32b0b": {
-   "id": "c94b115b7f47b7c910770d127ab32b0b",
-   "company": "Allegion",
-   "role": "Servicetechniker / It-systemelektroniker Im Außendienst (m/w/d) – Rhein-main-gebiet",
-   "location": "Rhein-Main-Gebiet"
-  },
-  "3a94e4a530a91c4ad42014cae4115d01": {
-   "id": "3a94e4a530a91c4ad42014cae4115d01",
-   "company": "Allegion",
-   "role": "Servicetechniker / It-systemelektroniker Im Außendienst (m/w/d) – Region Baden-württemberg",
-   "location": "Baden-WüRttemberg +1"
-  },
-  "6d570a55ee9be0704115bc1bfe513181": {
-   "id": "6d570a55ee9be0704115bc1bfe513181",
-   "company": "Thales Group",
-   "role": "Service Techniker Innendienst (m/w/d)",
-   "location": "Koblenz +1"
-  },
-  "77e7bb48e5a4198e7a56cdc63fe16c42": {
-   "id": "77e7bb48e5a4198e7a56cdc63fe16c42",
-   "company": "Ecolab",
-   "role": "Servicetechniker / Technischen Außendienstmitarbeiter (m/w/d)",
-   "location": "Stuttgart"
+  "d0a7adf3c90ecdc35b4d5a39c58f1aa9": {
+   "id": "d0a7adf3c90ecdc35b4d5a39c58f1aa9",
+   "company": "Oberalp S.p.a",
+   "role": "Fachverkäufer (m/w/d) Vollzeit/teilzeit/minijob Salewa Outlet Zweibrücken",
+   "location": "Saarbruecken"
   },
   "c76e6a3f196889914cfacee532db51dc": {
    "id": "c76e6a3f196889914cfacee532db51dc",
@@ -4604,11 +4628,23 @@
    "role": "Verkäufer/in Vollzeit (m/w/d) – Rheine",
    "location": "Munster"
   },
-  "f4aebf4882a54efe6e96530d4e0460ac": {
-   "id": "f4aebf4882a54efe6e96530d4e0460ac",
-   "company": "PENNY",
-   "role": "Ausbildung Verkäufer (m/w/d)",
-   "location": "Wurzburg"
+  "318ab52d92fdd2264da7fc2c8e052991": {
+   "id": "318ab52d92fdd2264da7fc2c8e052991",
+   "company": "Lidl Ltd",
+   "role": "Studentenjob Im Logistikzentrum Teilzeit Mopro (m/w/d)",
+   "location": "Unknown +1"
+  },
+  "6cb640fb0cc537a522af35fee429ac3c": {
+   "id": "6cb640fb0cc537a522af35fee429ac3c",
+   "company": "Kone Corporation",
+   "role": "Kaufmännische/r Angestellte/r Als Koordinatorin M/w/d Für Die Auftragsabwicklung In Lübeck",
+   "location": "LüBeck +1"
+  },
+  "f2b8022b55c572f859e67872ec734726": {
+   "id": "f2b8022b55c572f859e67872ec734726",
+   "company": "Deutsches Zentrum fuer Luft- und Raumfahrt e.V",
+   "role": "Assistenz (w/m/d) Pad-ltg",
+   "location": "Germany"
   },
   "c84082375c91f164e122a2d9e8a9c671": {
    "id": "c84082375c91f164e122a2d9e8a9c671",
@@ -5071,24 +5107,6 @@
    "company": "Mercedes-Benz",
    "role": "Werkstudent*in Weltweite Transportlogistik Qualität & Produktschutz",
    "location": "BöBlingen +1"
-  },
-  "177a9f2594a748f58127f7467a036950": {
-   "id": "177a9f2594a748f58127f7467a036950",
-   "company": "Hitachi Rail",
-   "role": "Assistenz (w/m/d)",
-   "location": "Halle (Saale)"
-  },
-  "67711615fffed24440139e29a31e9ec2": {
-   "id": "67711615fffed24440139e29a31e9ec2",
-   "company": "Bosch Rexroth",
-   "role": "Pflichtpraktikum Im Bereich Logistik Und Supply Chain",
-   "location": "Bietigheim +1"
-  },
-  "7412b8927de32d4ed24e7b028ea7eba8": {
-   "id": "7412b8927de32d4ed24e7b028ea7eba8",
-   "company": "Chemion Logistik GmbH",
-   "role": "Auftragskoordinator (m/w/d) – Regale, Leitern, Brandschutztüren & Sekuranten",
-   "location": "Krefeld +1"
   }
  }
 }
