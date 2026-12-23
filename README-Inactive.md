@@ -12948,4 +12948,65 @@
 <tr><td>Hitachi Rail</td><td>Assistenz (w/m/d)</td><td>Halle (Saale)</td><td>2026-12-22</td></tr>
 <tr><td>Bosch Rexroth</td><td>Pflichtpraktikum Im Bereich Logistik Und Supply Chain</td><td>Bietigheim +1</td><td>2026-12-22</td></tr>
 <tr><td>Chemion Logistik GmbH</td><td>Auftragskoordinator (m/w/d) – Regale, Leitern, Brandschutztüren & Sekuranten</td><td>Krefeld +1</td><td>2026-12-22</td></tr>
+<tr><td>AGCO</td><td>Praktikant/ Werkstudent (m/w/d) Im Bereich Recht / Wirtschaftsrecht (sose 2027)</td><td>Kempten Allgau</td><td>2026-12-23</td></tr>
+<tr><td>AGCO</td><td>Praktikant / Werkstudent (m/w/d) Im Bereich Fendt Go-to-market - Team Logistics (sose 2027)</td><td>Kempten Allgau</td><td>2026-12-23</td></tr>
+<tr><td>AGCO</td><td>Praktikant (m/w/d) Im Produktmanagement Traktor & Precision Farming (sose 2027)</td><td>Kempten Allgau</td><td>2026-12-23</td></tr>
+<tr><td>Fendt</td><td>Praktikant / Werkstudent (m/w/d) Im Bereich Fendt Commercial Pricing (sose 2027)</td><td>Kempten Allgau</td><td>2026-12-23</td></tr>
+<tr><td>HUGO BOSS AG</td><td>Internship It Finance & Controlling (fi/co) (m/f/d)</td><td>Metzingen +1</td><td>2026-12-23</td></tr>
+<tr><td>SGL Carbon</td><td>Praktikant (m/w/d) Im Bereich Site Environment, Health & Safety</td><td>Augsburg</td><td>2026-12-23</td></tr>
+<tr><td>Allianz SE</td><td>Strategy And Leadership Support Intern - Cpo Office (m/f/d)</td><td>UnterföHring (Bei MüNchen)</td><td>2026-12-23</td></tr>
+<tr><td>Sonova Group</td><td>Intern - Product Sustainability Analyst (m/f/d)</td><td>Hannover +1</td><td>2026-12-23</td></tr>
+<tr><td>HUGO BOSS AG</td><td>Internship Global Product Management Boss Mw Black (m/f/d)</td><td>Metzingen +1</td><td>2026-12-23</td></tr>
+<tr><td>Zalando</td><td>Intern Merchandising And Planning - Private Labels (all Genders)</td><td>Berlin +1</td><td>2026-12-23</td></tr>
+<tr><td>Baker Hughes</td><td>Intern – System Engineering – 2027 (m/f/d)</td><td>Strasse 1</td><td>2026-12-23</td></tr>
+<tr><td>Halfspace ApS</td><td>Praktikum Industry Consulting – Energy & Utilities (all Genders)</td><td>Kronberg +1</td><td>2026-12-23</td></tr>
+<tr><td>Kaufland Stiftung & Co. KG</td><td>Trainee Zur Führungskraft - Filiale (m/w/d) 2027, Großraum Kamp-lintfort</td><td>Kamp</td><td>2026-12-23</td></tr>
+<tr><td>Lidl</td><td>Abiturientenprogramm Vertrieb Inkl. Handelsfachwirt (m/w/d)</td><td>Germany</td><td>2026-12-23</td></tr>
+<tr><td>Hitachi Digital Services</td><td>Werkstudent Im Bereich Softwareentwicklung / Linux (m/w/d)</td><td>Stuttgart</td><td>2026-12-23</td></tr>
+<tr><td>Bosch Rexroth</td><td>Pflichtpraktikum In Der Ebike Batterie Hardware Und Software-entwicklung</td><td>Reutlingen +1</td><td>2026-12-23</td></tr>
+<tr><td>Vattenfall</td><td>Software Engineer (m/w/d)</td><td>Hamburg +1</td><td>2026-12-23</td></tr>
+<tr><td>Deutsches Zentrum fuer Luft- und Raumfahrt e.V</td><td>Engineer (f/m/x) - Software Development Of Secure Ip-based Protocols For Satellite Communications</td><td>Oberpfaffenhofen +1</td><td>2026-12-23</td></tr>
+<tr><td>KNAPP AG</td><td>Java Entwickler (m/w/d)</td><td>Germany</td><td>2026-12-23</td></tr>
+<tr><td>Testia</td><td>#et23a_software Engineer (d/f/m) With Focus On Requirement</td><td>DonauwöRth +1</td><td>2026-12-23</td></tr>
+<tr><td>DSV Panalpina AS</td><td>Software-engineer (m/w/d)</td><td>Kornwestheim +1</td><td>2026-12-23</td></tr>
+<tr><td>AXA UK</td><td>Praktikum Datenanalyse - Vertriebsentwicklung (m/w/d)</td><td>Standort KöLn</td><td>2026-12-23</td></tr>
+<tr><td>DKB AG</td><td>Business & Data Analyst</td><td>Germany</td><td>2026-12-23</td></tr>
+<tr><td>Jobgether</td><td>Nlp Engineer</td><td>Germany</td><td>2026-12-23</td></tr>
+<tr><td>zdf</td><td>Data Analyst (m/w/d)</td><td>Mainz +1</td><td>2026-12-23</td></tr>
+<tr><td>Ball Corp</td><td>Accountant, Debtors Emea (maternity Cover)</td><td>Belgrade</td><td>2026-12-23</td></tr>
+<tr><td>Stadtwerke Dusseldorf</td><td>Düsseldorf Fachkraft Baumanagement (mwd) 40233</td><td>Dusseldorf</td><td>2026-12-23</td></tr>
+<tr><td>Nordex SE</td><td>Performance Analyst (claviate) (m/w/d)</td><td>Hamburg</td><td>2026-12-23</td></tr>
+<tr><td>Volkswagen</td><td>Młodszy Księgowy Ar Z J. Niemieckim (k/m)</td><td>Germany</td><td>2026-12-23</td></tr>
+<tr><td>educcare Impressum Datenschutz Cookie Einstellungen</td><td>Bilanzbuchhalter (w/m/d)</td><td>KöLn +1</td><td>2026-12-23</td></tr>
+<tr><td>Everllence</td><td>Abschlussarbeit: Analyse Und Bewertung Von Sap-le-tra-nachfolgelösungen (m/w/d)</td><td>Augsburg +1</td><td>2026-12-23</td></tr>
+<tr><td>Puma</td><td>Business Analyst Global E-commerce Technology</td><td>Germany</td><td>2026-12-23</td></tr>
+<tr><td>AFRY</td><td>Analyst - Energy, Afry Management Consulting</td><td>Hamburg +1</td><td>2026-12-23</td></tr>
+<tr><td>Creative Chutzpah</td><td>Finanzbuchhalter (m/w/d)</td><td>Munich +1</td><td>2026-12-23</td></tr>
+<tr><td>Etex</td><td>Accountant (gl)</td><td>Vilnius</td><td>2026-12-23</td></tr>
+<tr><td>Christiana Care</td><td>Registered Nurse (rn) - Stroke Treatment & Recovery - Full Time - 36 Hours Per Week - Rotating Shifts</td><td>Newark</td><td>2026-12-23</td></tr>
+<tr><td>Max Weishaupt GmbH</td><td>Kundendiensttechniker (m/w/d)</td><td>Karlsruhe</td><td>2026-12-23</td></tr>
+<tr><td>Schindler Elevator Ltd</td><td>Servicetechniker (m/w/d) Für Aufzugsanlagen Im Großraum Düsseldorf</td><td>Dusseldorf</td><td>2026-12-23</td></tr>
+<tr><td>Schindler Elevator Ltd</td><td>Servicetechniker (m/w/d) Für Aufzugsanlagen Im Großraum Neuss</td><td>Dusseldorf</td><td>2026-12-23</td></tr>
+<tr><td>Schindler Elevator Ltd</td><td>Fahrtreppentechniker*in (m/w/d) Im Raum Südbayern</td><td>Munich</td><td>2026-12-23</td></tr>
+<tr><td>Schindler Elevator Ltd</td><td>Servicetechniker*in (m/w/d) Für Aufzugsanlagen Im Großraum Trier/saarburg/wittlich/morbach/bitburg</td><td>Trier</td><td>2026-12-23</td></tr>
+<tr><td>Haushahn</td><td>Servicetechniker*in (m/w/d) Für Aufzugsanlagen Im Raum Halle / Leipzig / Magdeburg</td><td>Halle (Saale) +2</td><td>2026-12-23</td></tr>
+<tr><td>Schindler Elevator Ltd</td><td>Servicetechniker*in (w/m/d) Für Aufzugsanlagen Im Raum Sindelfingen / Böblingen</td><td>Stuttgart</td><td>2026-12-23</td></tr>
+<tr><td>Lucid Motors</td><td>Service Techniker, Munchen (m/w/d)</td><td>Munich</td><td>2026-12-23</td></tr>
+<tr><td>Westfalen AG</td><td>Servicetechniker (m/w/d)</td><td>SüDdeutschland</td><td>2026-12-23</td></tr>
+<tr><td>Trumpf</td><td>Servicetechniker (w/m/d) Nationaler Außendienst (raum Ditzingen/schramberg)</td><td>Stuttgart</td><td>2026-12-23</td></tr>
+<tr><td>Alfred Kaercher SE Co KG</td><td>Servicetechniker (m/w/d) (ostdeutschland)</td><td>Schwaikeheim</td><td>2026-12-23</td></tr>
+<tr><td>Ingersoll Rand PLC</td><td>Servicetechniker Turbokompressoren (m/w/d)</td><td>Hanover</td><td>2026-12-23</td></tr>
+<tr><td>Bilfinger</td><td>Industriemechaniker / Pumpenschlosser (m/w/d) Instandhaltung In Karlsruhe</td><td>Karlsruhe +1</td><td>2026-12-23</td></tr>
+<tr><td>Bilfinger</td><td>Servicetechniker / Industriemechaniker (m/w/d) Karlsruhe</td><td>Karlsruhe</td><td>2026-12-23</td></tr>
+<tr><td>RWE AG</td><td>Service Techniker Onshore Operations Germany M/w/d</td><td>Hanover</td><td>2026-12-23</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer Als Fachkraft / Quereinsteiger Frischetheke (m/w/d)</td><td>Cologne</td><td>2026-12-23</td></tr>
+<tr><td>PENNY</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Stuttgart</td><td>2026-12-23</td></tr>
+<tr><td>MediaMarktSaturn</td><td>(studentische) Aushilfe Im Verkauf (m/w/d)</td><td>Dusseldorf</td><td>2026-12-23</td></tr>
+<tr><td>Kaufland Stiftung & Co. KG</td><td>Verkäufer / Kassierer In Teilzeit (m/w/d), Bochum, 7570</td><td>Dortmund</td><td>2026-12-23</td></tr>
+<tr><td>JYSK</td><td>Verkäufer/in Vollzeit (m/w/d) – Rheine</td><td>Munster</td><td>2026-12-23</td></tr>
+<tr><td>CLAAS Group</td><td>Aushilfe Auf Minijob-basis - Logistikplanung (m/w/d)</td><td>Bad Saulgau</td><td>2026-12-23</td></tr>
+<tr><td>LGC</td><td>Quality Assurance Specialist (m/f/d)</td><td>Berlin</td><td>2026-12-23</td></tr>
+<tr><td>ChristianaCare</td><td>Executive Assistant - Helen F. Graham Cancer Center</td><td>Newark</td><td>2026-12-23</td></tr>
+<tr><td>Nike Inc</td><td>Administrative Assistant (m/f/d)</td><td>Berlin</td><td>2026-12-23</td></tr>
+<tr><td>Mercedes-Benz</td><td>Werkstudent*in Weltweite Transportlogistik Qualität & Produktschutz</td><td>BöBlingen +1</td><td>2026-12-23</td></tr>
 </table>
