@@ -13009,4 +13009,44 @@
 <tr><td>ChristianaCare</td><td>Executive Assistant - Helen F. Graham Cancer Center</td><td>Newark</td><td>2026-12-23</td></tr>
 <tr><td>Nike Inc</td><td>Administrative Assistant (m/f/d)</td><td>Berlin</td><td>2026-12-23</td></tr>
 <tr><td>Mercedes-Benz</td><td>Werkstudent*in Weltweite Transportlogistik Qualität & Produktschutz</td><td>BöBlingen +1</td><td>2026-12-23</td></tr>
+<tr><td>AGCO</td><td>Praktikant / Werkstudent (m/w/d) Im Bereich Fendt Go-to-market Training (sose 2027)</td><td>Kempten Allgau</td><td>2026-12-24</td></tr>
+<tr><td>AGCO</td><td>Praktikant / Werkstudent (m/w/d) Im Bereich Fendt Market Management Traktoren (sose 2027)</td><td>Kempten Allgau</td><td>2026-12-24</td></tr>
+<tr><td>AGCO</td><td>Praktikant / Werkstudent (m/w/d) Im Bereich Für Den Bereicht Fendt Sales Operations (sose 2027)</td><td>Kempten Allgau</td><td>2026-12-24</td></tr>
+<tr><td>AGCO</td><td>Praktikant (m/w/d) Im Bereich Product Content (sose 2027)</td><td>Kempten Allgau</td><td>2026-12-24</td></tr>
+<tr><td>AGCO</td><td>Praktikant (m/w/d) Im Bereich Versuch - Getriebe, Bremse, Vorderachse, Pneumatik (sose 2027)</td><td>Kempten Allgau</td><td>2026-12-24</td></tr>
+<tr><td>AGCO</td><td>Praktikant (m/w/d) Im Bereich Ai / Data Mining / Big Data / Datenanalyse (sose 2027)</td><td>Kempten Allgau</td><td>2026-12-24</td></tr>
+<tr><td>AGCO</td><td>Praktikant/werkstudent (m/w/d) Im Bereich Globales Qualitätsmanagement/product Integrity (sose 2027)</td><td>Kempten Allgau</td><td>2026-12-24</td></tr>
+<tr><td>Hornbach Baumarkt AG</td><td>Trainee Zum Bereichsleiter Markt (gn)</td><td>Vogelsdorf</td><td>2026-12-24</td></tr>
+<tr><td>Lidl</td><td>Abiturientenprogramm Vertrieb Inkl. Handelsfachwirt (m/w/d)</td><td>Germany</td><td>2026-12-24</td></tr>
+<tr><td>Komax Holding AG</td><td>Working Student Softwaredevelopment</td><td>Stuttgart</td><td>2026-12-24</td></tr>
+<tr><td>Nordex SE</td><td>Engineer Software Tool Development (m/f/d)</td><td>Hamburg</td><td>2026-12-24</td></tr>
+<tr><td>Zalando</td><td>Software Engineer - Order Management (kotlin/java) All Genders</td><td>Berlin +1</td><td>2026-12-24</td></tr>
+<tr><td>Mercedes-Benz</td><td>Student*in Für Masterarbeit Ai Video Generation From Digital Twins</td><td>Stuttgart +1</td><td>2026-12-24</td></tr>
+<tr><td>Covestro AG</td><td>Embedded Venture Builder – Ai & Digital Tools (m/f/d) – With Salary Information</td><td>Leverkusen +1</td><td>2026-12-24</td></tr>
+<tr><td>Valmont Industries, Inc</td><td>Data Analyst</td><td>Bratislava</td><td>2026-12-24</td></tr>
+<tr><td>Fairfamily</td><td>Unternehmensberater (m/w/d) Personal Und Führung</td><td>Hamburg +1</td><td>2026-12-24</td></tr>
+<tr><td>AFRY</td><td>Werkstudierende (m/w/d) Energy Networks - Afry Management Consulting</td><td>Dusseldorf</td><td>2026-12-24</td></tr>
+<tr><td>Trinity Health</td><td>Registered Nurse (rn) - Nights</td><td>Wilmington</td><td>2026-12-24</td></tr>
+<tr><td>Christiana Care</td><td>Registered Nurse (rn) - Night Shift - Full Time - Sign On Bonus - $20k -5c Medical</td><td>Newark</td><td>2026-12-24</td></tr>
+<tr><td>BwFuhrparkService GmbH</td><td>Servicetechniker/ Kfz-mechatroniker (m/w/d) In Kosovo</td><td>Kosovo</td><td>2026-12-24</td></tr>
+<tr><td>prinzhorn-holding</td><td>Elektroniker Instandhaltung (m/w/d)</td><td>Spremberg</td><td>2026-12-24</td></tr>
+<tr><td>Danaher UK</td><td>Associate Field Service Engineer (f/m/d)</td><td>Hamburg +1</td><td>2026-12-24</td></tr>
+<tr><td>Melitta Business Service Center</td><td>Kundendiensttechniker (m/w/d) Im Außendient - Raum Ingelheim/mainz</td><td>Ingelheim/Mainz +1</td><td>2026-12-24</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Servicetechniker (m/w/d) Sicherheitstechnik</td><td>NüRnberg +1</td><td>2026-12-24</td></tr>
+<tr><td>Liebherr Machines Bulle SA</td><td>Klima/kältetechniker Bereich Instandhaltung (m/w/d/o)</td><td>Biberach +1</td><td>2026-12-24</td></tr>
+<tr><td>Techem</td><td>Kundendiensttechniker/anlagenmechaniker/monteur Voll-/teilzeit (m/w/d), Region Trier</td><td>BöBlingen +1</td><td>2026-12-24</td></tr>
+<tr><td>BwFuhrparkService GmbH</td><td>Servicetechniker/ Kfz-mechatroniker (m/w/d) In Litauen</td><td>Litauen</td><td>2026-12-24</td></tr>
+<tr><td>Schwarz Produktion</td><td>Elektroniker / Elektriker / Mitarbeiter Instandhaltung - Papiermaschine (w/m/d)</td><td>Unknown +1</td><td>2026-12-24</td></tr>
+<tr><td>Schwarz Produktion</td><td>Industriemechaniker / Mechatroniker / Anlagenmechaniker (w/m/d)</td><td>Germany</td><td>2026-12-24</td></tr>
+<tr><td>Zeiss Group</td><td>Messtechniker (m/w/x) - Befristet</td><td>Jena +1</td><td>2026-12-24</td></tr>
+<tr><td>Schneider Electric</td><td>Servicetechniker Für Den Bereich Solartechnik (w/m/d) – Region Norddeutschland</td><td>Hamburg +2</td><td>2026-12-24</td></tr>
+<tr><td>Schindler Elevator Ltd</td><td>Servicetechniker*in (m/w/d) Für Aufzugsanlagen In Berlin</td><td>Berlin</td><td>2026-12-24</td></tr>
+<tr><td>Hornbach Baumarkt AG</td><td>Verkäufer Holz / Baustoffe / Baufertigteile (gn)</td><td>Nuremberg</td><td>2026-12-24</td></tr>
+<tr><td>OBI</td><td>Verkäufer Bauen (alle Geschlechter)</td><td>Nuremberg</td><td>2026-12-24</td></tr>
+<tr><td>JYSK</td><td>Verkäufer/in Teilzeit (m/w/d) – Lünen (16 Std)</td><td>Dortmund</td><td>2026-12-24</td></tr>
+<tr><td>Fraport AG Frankfurt Airport Services Worldwide</td><td>Verkaufsberater Mit Schwerpunkt Make-up & Skincare (m/w/d) In Vollzeit</td><td>Frankfurt Am Main</td><td>2026-12-24</td></tr>
+<tr><td>MediaMarktSaturn</td><td>Kundenberater Verkauf - Schwerpunkt Haushalt & Gesundheit & Wellness (m/w/d)</td><td>Dusseldorf</td><td>2026-12-24</td></tr>
+<tr><td>Evonik</td><td>Sachbearbeiter (m/w/d) Logistik Leitstand</td><td>Darmstadt +1</td><td>2026-12-24</td></tr>
+<tr><td>Lidl Ltd</td><td>Kommissionierer Im Logistikzentrum Troso (m/w/d)</td><td>Troso +1</td><td>2026-12-24</td></tr>
+<tr><td>John Deere</td><td>Über Arbeitnehmerüberlassung: Receiving Coordinator (m/w/d)</td><td>Bruchsal +1</td><td>2026-12-24</td></tr>
 </table>
