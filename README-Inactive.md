@@ -13049,4 +13049,25 @@
 <tr><td>Evonik</td><td>Sachbearbeiter (m/w/d) Logistik Leitstand</td><td>Darmstadt +1</td><td>2026-12-24</td></tr>
 <tr><td>Lidl Ltd</td><td>Kommissionierer Im Logistikzentrum Troso (m/w/d)</td><td>Troso +1</td><td>2026-12-24</td></tr>
 <tr><td>John Deere</td><td>Über Arbeitnehmerüberlassung: Receiving Coordinator (m/w/d)</td><td>Bruchsal +1</td><td>2026-12-24</td></tr>
+<tr><td>Bosch Rexroth</td><td>Internship Product Management Chassis</td><td>Karlsruhe +1</td><td>2026-12-25</td></tr>
+<tr><td>Deutsche Boerse AG</td><td>Working Student - Fixed Income Analysis (f/m/d)</td><td>Frankfurt Am Main</td><td>2026-12-25</td></tr>
+<tr><td>Qualcomm Germany GmbH</td><td>Fy27 Working Student - Automotive Marketing Communications - 6 Months, Munich, Germany</td><td>Munich</td><td>2026-12-25</td></tr>
+<tr><td>EMBL (European Molecular Biology Laboratory)</td><td>Internship: Virtual Reality Visualization For Microscopy Images</td><td>Mannheim</td><td>2026-12-25</td></tr>
+<tr><td>W. L. Gore & Associates Inc</td><td>Internship Digital Marketing & Marketing Communications (f/m/d)</td><td>Munich</td><td>2026-12-25</td></tr>
+<tr><td>Salomon</td><td>Intern - Digital Marketing Zone Central Emea M/f/x</td><td>Garching +1</td><td>2026-12-25</td></tr>
+<tr><td>DZ Bank AG Deutsche Zentral-Genossenschaftsbank</td><td>Trainee (w/d/m) Kapitalmärkte Handel</td><td>Frankfurt Am Main</td><td>2026-12-25</td></tr>
+<tr><td>KNAPP AG</td><td>Lehre Duale Akademie Applikationsentwickler - Coding (m/w/d)</td><td>Unknown</td><td>2026-12-25</td></tr>
+<tr><td>Zurich Insurance Company Ltd</td><td>Data Analyst Procurement &amp; Business Intelligence (m/w/d)</td><td>KöLn +1</td><td>2026-12-25</td></tr>
+<tr><td>Allianz Technology SE</td><td>Junior Investment Data Analyst</td><td>Germany</td><td>2026-12-25</td></tr>
+<tr><td>Liebherr Machines Bulle SA</td><td>Global Mdm Business Process Analyst (m/w/d)</td><td>Bulle +1</td><td>2026-12-25</td></tr>
+<tr><td>ENERCON IT Service GmbH</td><td>Electrical & Mechanical Wind Turbine Technicians (international Assignments)</td><td>Variable/Mobile Work Location</td><td>2026-12-25</td></tr>
+<tr><td>GE Vernova</td><td>Field Service Techniker (w/m/d)</td><td>Berlin +1</td><td>2026-12-25</td></tr>
+<tr><td>MBDA Deutschland GmbH</td><td>Specialist Maintenance (w/m/d) Ersatzteile-management</td><td>Aschau Am Inn +1</td><td>2026-12-25</td></tr>
+<tr><td>Schneider Electric</td><td>Servicetechniker Nieder- Und Mittelspannung (w/m/d)</td><td>Frankfurt +4</td><td>2026-12-25</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer Mit Kassiertätigkeit (m/w/d)</td><td>Saarbruecken</td><td>2026-12-25</td></tr>
+<tr><td>Rewe Group</td><td>Mitarbeiter Wareneingangskontrolle (m/w/d)</td><td>Munich</td><td>2026-12-25</td></tr>
+<tr><td>The TJX Companies, Inc</td><td>Verkäufer / Mitarbeiter Im Verkauf (m/w/d)</td><td>Cologne</td><td>2026-12-25</td></tr>
+<tr><td>Danfoss AS</td><td>Auszubildender - Fachkraft Für Lagerlogistik 2027 (m/w/d)</td><td>Baden-Baden +1</td><td>2026-12-25</td></tr>
+<tr><td>kapoleicleaning.com</td><td>Fos Praktikum / Jahrespraktikant:in Logistik Kassel (m/w/d)</td><td>Kassel +1</td><td>2026-12-25</td></tr>
+<tr><td>ZEISS Group</td><td>Executive Assistant Cco (m/w/x)</td><td>Oberkochen +1</td><td>2026-12-25</td></tr>
 </table>
