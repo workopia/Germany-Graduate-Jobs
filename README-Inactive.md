@@ -13070,4 +13070,16 @@
 <tr><td>Danfoss AS</td><td>Auszubildender - Fachkraft Für Lagerlogistik 2027 (m/w/d)</td><td>Baden-Baden +1</td><td>2026-12-25</td></tr>
 <tr><td>kapoleicleaning.com</td><td>Fos Praktikum / Jahrespraktikant:in Logistik Kassel (m/w/d)</td><td>Kassel +1</td><td>2026-12-25</td></tr>
 <tr><td>ZEISS Group</td><td>Executive Assistant Cco (m/w/x)</td><td>Oberkochen +1</td><td>2026-12-25</td></tr>
+<tr><td>DZ Bank AG Deutsche Zentral-Genossenschaftsbank</td><td>Trainee (m/d/w) Accounting & Financial Reporting</td><td>Frankfurt Am Main</td><td>2026-12-26</td></tr>
+<tr><td>DZ Bank AG Deutsche Zentral-Genossenschaftsbank</td><td>Trainee (m/d/w) Corporate Banking Bayern</td><td>MüNchen +1</td><td>2026-12-26</td></tr>
+<tr><td>DZ Bank AG Deutsche Zentral-Genossenschaftsbank</td><td>Trainee 4.0 (w/d/m) It</td><td>Frankfurt Am Main</td><td>2026-12-26</td></tr>
+<tr><td>DZ Bank AG Deutsche Zentral-Genossenschaftsbank</td><td>Trainee (w/d/m) Corporate Banking Nord- Und Ostdeutschland</td><td>Hamburg +1</td><td>2026-12-26</td></tr>
+<tr><td>DZ Bank AG Deutsche Zentral-Genossenschaftsbank</td><td>Trainee (d/w/m) Transaction Management - Vertrieb</td><td>Frankfurt Am Main</td><td>2026-12-26</td></tr>
+<tr><td>DZ Bank AG Deutsche Zentral-Genossenschaftsbank</td><td>Trainee (d/w/m) Operations - Kapitalmarkt Services</td><td>Dusseldorf</td><td>2026-12-26</td></tr>
+<tr><td>Lidl Ltd</td><td>Abiturientenprogramm Vertrieb Inkl. Handelsfachwirt (m/w/d)</td><td>Germany</td><td>2026-12-26</td></tr>
+<tr><td>Heineken International BV</td><td>Praktikant:in (m/w/d) Digital &amp; Technology - Fokus It-support</td><td>Berlin</td><td>2026-12-26</td></tr>
+<tr><td>Avenga</td><td>C++ / Rust Software Engineer (aviation)</td><td>Bratislava</td><td>2026-12-26</td></tr>
+<tr><td>Siemens AG</td><td>Masterarbeit: Ai In Manufacturing</td><td>Karlsruhe +2</td><td>2026-12-26</td></tr>
+<tr><td>Kaufland Stiftung & Co. KG</td><td>Ausbildung Zum Verkäufer Frische (m/w/d) 2027</td><td>Cologne</td><td>2026-12-26</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer Obst Und Gemüse Vollzeit/teilzeit (m/w/d)</td><td>Dusseldorf</td><td>2026-12-26</td></tr>
 </table>

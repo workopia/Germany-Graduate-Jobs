@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-25",
- "count": 858,
+ "asOf": "2026-12-26",
+ "count": 857,
  "jobs": {
   "98ca65780eadee717868184c48024311": {
    "id": "98ca65780eadee717868184c48024311",
@@ -482,6 +482,42 @@
    "role": "Praktikum Im Bereich Controlling",
    "location": "Immenstadt Im AllgäU +1"
   },
+  "1fc454dcff20717ffaacc5f1f25429df": {
+   "id": "1fc454dcff20717ffaacc5f1f25429df",
+   "company": "DKB AG",
+   "role": "Trainee Collateral Management, Transformation & Data",
+   "location": "Germany"
+  },
+  "25e9ea9cd0905867367767f75473cb2d": {
+   "id": "25e9ea9cd0905867367767f75473cb2d",
+   "company": "DKB AG",
+   "role": "Trainee Ki Governance",
+   "location": "Germany"
+  },
+  "faf82e472622369956ecf8add4c79e68": {
+   "id": "faf82e472622369956ecf8add4c79e68",
+   "company": "DKB AG",
+   "role": "Trainee Immobilienbewertung - Fachliche Steuerung, Prozessgestaltung & Ki",
+   "location": "Germany"
+  },
+  "f159624efae7307a753af9eafb010f06": {
+   "id": "f159624efae7307a753af9eafb010f06",
+   "company": "DKB AG",
+   "role": "Trainee Risikocontrolling - Portfolio Analytics",
+   "location": "Germany"
+  },
+  "5b45bfb192dba245d3b8d73141482a2f": {
+   "id": "5b45bfb192dba245d3b8d73141482a2f",
+   "company": "DKB AG",
+   "role": "Trainee Business & Technology Consulting",
+   "location": "Germany"
+  },
+  "da43d20e4d1436ecef619b3728d05ac8": {
+   "id": "da43d20e4d1436ecef619b3728d05ac8",
+   "company": "DKB AG",
+   "role": "Trainee Digital Finance",
+   "location": "Germany"
+  },
   "70899e4a082486926dd9d722dadabea8": {
    "id": "70899e4a082486926dd9d722dadabea8",
    "company": "Accenture",
@@ -926,41 +962,11 @@
    "role": "Trainee (m/w/d) Konzern-revision",
    "location": "Frankfurt Am Main"
   },
-  "ae1aa2ce6e01dfc272ab5ebf609c7f30": {
-   "id": "ae1aa2ce6e01dfc272ab5ebf609c7f30",
-   "company": "DZ Bank AG Deutsche Zentral-Genossenschaftsbank",
-   "role": "Trainee (m/d/w) Accounting & Financial Reporting",
-   "location": "Frankfurt Am Main"
-  },
-  "97dcdbfb2f2423cdc873b55b74cc6df2": {
-   "id": "97dcdbfb2f2423cdc873b55b74cc6df2",
-   "company": "DZ Bank AG Deutsche Zentral-Genossenschaftsbank",
-   "role": "Trainee (m/d/w) Corporate Banking Bayern",
-   "location": "MüNchen +1"
-  },
-  "567c73e82765fe153b0001c2591c94fe": {
-   "id": "567c73e82765fe153b0001c2591c94fe",
-   "company": "DZ Bank AG Deutsche Zentral-Genossenschaftsbank",
-   "role": "Trainee 4.0 (w/d/m) It",
-   "location": "Frankfurt Am Main"
-  },
-  "d88fa5019f35c271ffd56fd3d0db4cba": {
-   "id": "d88fa5019f35c271ffd56fd3d0db4cba",
-   "company": "DZ Bank AG Deutsche Zentral-Genossenschaftsbank",
-   "role": "Trainee (w/d/m) Corporate Banking Nord- Und Ostdeutschland",
-   "location": "Hamburg +1"
-  },
-  "cc849ac921e9478326124f30de51e6ec": {
-   "id": "cc849ac921e9478326124f30de51e6ec",
-   "company": "DZ Bank AG Deutsche Zentral-Genossenschaftsbank",
-   "role": "Trainee (d/w/m) Transaction Management - Vertrieb",
-   "location": "Frankfurt Am Main"
-  },
-  "eabf5503f731625e06989fce50858720": {
-   "id": "eabf5503f731625e06989fce50858720",
-   "company": "DZ Bank AG Deutsche Zentral-Genossenschaftsbank",
-   "role": "Trainee (d/w/m) Operations - Kapitalmarkt Services",
-   "location": "Dusseldorf"
+  "edb6f4d50fde4d5f3438465d7833e67b": {
+   "id": "edb6f4d50fde4d5f3438465d7833e67b",
+   "company": "Lidl Ltd",
+   "role": "Abiturientenprogramm Vertrieb Inkl. Handelsfachwirt (m/w/d)",
+   "location": "Germany"
   },
   "b9f6fe4135fb5d5911e4e598ece8ac80": {
    "id": "b9f6fe4135fb5d5911e4e598ece8ac80",
@@ -973,12 +979,6 @@
    "company": "IKEA",
    "role": "Abiturientenprogramm Handelsfachwirt (w/m/d) - Karlsruhe",
    "location": "Karlsruhe +1"
-  },
-  "bd1a25c1f7f638d75faa05c1dc595d00": {
-   "id": "bd1a25c1f7f638d75faa05c1dc595d00",
-   "company": "Lidl Ltd",
-   "role": "Abiturientenprogramm Vertrieb Inkl. Handelsfachwirt (m/w/d)",
-   "location": "Germany"
   },
   "4e3bdc37e8fc0fa56ef15a273fc325f2": {
    "id": "4e3bdc37e8fc0fa56ef15a273fc325f2",
@@ -1250,12 +1250,6 @@
    "role": "Werkstudent*in Virtuelle Sw-entwicklung Für Antriebssysteme",
    "location": "Stuttgart"
   },
-  "d126335d5d045a9f11786ebc92a2a371": {
-   "id": "d126335d5d045a9f11786ebc92a2a371",
-   "company": "Heineken International BV",
-   "role": "Praktikant:in (m/w/d) Digital &amp; Technology - Fokus It-support",
-   "location": "Berlin"
-  },
   "a296b107851e89fef3dfbdc7b63383d1": {
    "id": "a296b107851e89fef3dfbdc7b63383d1",
    "company": "koerber",
@@ -1297,6 +1291,12 @@
    "company": "Databricks Lakehouse",
    "role": "Software Engineer - New Grad (2027 Start) - Berlin",
    "location": "Berlin"
+  },
+  "14ca2c7593f8ad34c770225ee5c442c5": {
+   "id": "14ca2c7593f8ad34c770225ee5c442c5",
+   "company": "flatexDEGIRO AG",
+   "role": "Backend Developer (m/f/d)",
+   "location": "Germany"
   },
   "642367de10401b4ee90ede9d5a621b42": {
    "id": "642367de10401b4ee90ede9d5a621b42",
@@ -1772,12 +1772,6 @@
    "role": "Backend Engineer – Ki-agentenplattform (m/w/d)",
    "location": "Bremen +1"
   },
-  "1a8333effece346a8d8d5d76d2eecb77": {
-   "id": "1a8333effece346a8d8d5d76d2eecb77",
-   "company": "Avenga",
-   "role": "C++ / Rust Software Engineer (aviation)",
-   "location": "Bratislava"
-  },
   "26c8dfafafb2ec707c6019003c4ef740": {
    "id": "26c8dfafafb2ec707c6019003c4ef740",
    "company": "Allianz SE",
@@ -2221,6 +2215,12 @@
    "company": "Helsing",
    "role": "Early Careers - Aerospace And Aeronautical Engineering",
    "location": "London +1"
+  },
+  "a19f7b53b0a1e9dc2a6c7e934165c06e": {
+   "id": "a19f7b53b0a1e9dc2a6c7e934165c06e",
+   "company": "flatexDEGIRO AG",
+   "role": "Working Student - Ai & Bot Optimization (m/f/d)",
+   "location": "Germany"
   },
   "fe75a71014c9ee18b88514aac3cd2759": {
    "id": "fe75a71014c9ee18b88514aac3cd2759",
@@ -2695,12 +2695,6 @@
    "company": "Bosch Rexroth",
    "role": "Premaster Im Bereich Ai Enabler (w/m/div.)",
    "location": "Reutlingen +1"
-  },
-  "226b19458249f320fad40da78fe9b8a4": {
-   "id": "226b19458249f320fad40da78fe9b8a4",
-   "company": "Siemens AG",
-   "role": "Masterarbeit: Ai In Manufacturing",
-   "location": "Karlsruhe +2"
   },
   "bb4b755707c92fbd2aa906c3e909d92b": {
    "id": "bb4b755707c92fbd2aa906c3e909d92b",
@@ -4190,6 +4184,18 @@
    "role": "Servicetechniker Gebäudeautomation (w/m/d)",
    "location": "NüRnberg +1"
   },
+  "56a34fc6d8747f24996bd41f8a37efea": {
+   "id": "56a34fc6d8747f24996bd41f8a37efea",
+   "company": "Kaufland Stiftung & Co. KG",
+   "role": "Ausbildung Zum Verkäufer Frische (m/w/d) 2027",
+   "location": "Cologne"
+  },
+  "df6737d222a28833f6d694638e7732ca": {
+   "id": "df6737d222a28833f6d694638e7732ca",
+   "company": "IKEA",
+   "role": "Verkäufer (w/m/d) - Teilzeit (30 Std./woche)",
+   "location": "Cologne"
+  },
   "2ff672f4a081b84920e7776154a8f19d": {
    "id": "2ff672f4a081b84920e7776154a8f19d",
    "company": "Kering",
@@ -4273,12 +4279,6 @@
    "company": "Oberalp S.p.a",
    "role": "Fachverkäufer (m/w/d) Vollzeit/teilzeit/minijob Salewa Outlet Zweibrücken",
    "location": "Saarbruecken"
-  },
-  "c76e6a3f196889914cfacee532db51dc": {
-   "id": "c76e6a3f196889914cfacee532db51dc",
-   "company": "Kaufland Stiftung & Co. KG",
-   "role": "Ausbildung Zum Verkäufer Frische (m/w/d) 2027",
-   "location": "Cologne"
   },
   "9a9d50c7f1a36386ebc81f2c436170f8": {
    "id": "9a9d50c7f1a36386ebc81f2c436170f8",
@@ -4663,12 +4663,6 @@
    "company": "Rewe Group",
    "role": "Verkäufer (m/w/d)",
    "location": "Cologne"
-  },
-  "41f41aa75f1c2284c20c9db9705ee72c": {
-   "id": "41f41aa75f1c2284c20c9db9705ee72c",
-   "company": "Rewe Group",
-   "role": "Verkäufer Obst Und Gemüse Vollzeit/teilzeit (m/w/d)",
-   "location": "Dusseldorf"
   },
   "e44970aaa31dfdda80d3657dde7ad2ad": {
    "id": "e44970aaa31dfdda80d3657dde7ad2ad",
