@@ -13082,4 +13082,9 @@
 <tr><td>Siemens AG</td><td>Masterarbeit: Ai In Manufacturing</td><td>Karlsruhe +2</td><td>2026-12-26</td></tr>
 <tr><td>Kaufland Stiftung & Co. KG</td><td>Ausbildung Zum Verkäufer Frische (m/w/d) 2027</td><td>Cologne</td><td>2026-12-26</td></tr>
 <tr><td>Rewe Group</td><td>Verkäufer Obst Und Gemüse Vollzeit/teilzeit (m/w/d)</td><td>Dusseldorf</td><td>2026-12-26</td></tr>
+<tr><td>Mercedes-Benz</td><td>Werkstudent*in Virtuelle Sw-entwicklung Für Antriebssysteme</td><td>Stuttgart</td><td>2026-12-27</td></tr>
+<tr><td>EWOR GmbH</td><td>Consumer Ai Co-founder / Cso (100 % Remote) (m/f/d)</td><td>Vaduz</td><td>2026-12-27</td></tr>
+<tr><td>PENNY</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Mannheim</td><td>2026-12-27</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Frankfurt Am Main</td><td>2026-12-27</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer (m/w/d)</td><td>Cologne</td><td>2026-12-27</td></tr>
 </table>

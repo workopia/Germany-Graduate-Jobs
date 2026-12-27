@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-26",
- "count": 857,
+ "asOf": "2026-12-27",
+ "count": 856,
  "jobs": {
   "98ca65780eadee717868184c48024311": {
    "id": "98ca65780eadee717868184c48024311",
@@ -1244,12 +1244,6 @@
    "role": "Werkstudent*in Software Engineering: Analyse- & Ki-tools",
    "location": "Stuttgart"
   },
-  "5a46f81f28d87cb61a7667fce6f65289": {
-   "id": "5a46f81f28d87cb61a7667fce6f65289",
-   "company": "Mercedes-Benz",
-   "role": "Werkstudent*in Virtuelle Sw-entwicklung Für Antriebssysteme",
-   "location": "Stuttgart"
-  },
   "a296b107851e89fef3dfbdc7b63383d1": {
    "id": "a296b107851e89fef3dfbdc7b63383d1",
    "company": "koerber",
@@ -2216,6 +2210,12 @@
    "role": "Early Careers - Aerospace And Aeronautical Engineering",
    "location": "London +1"
   },
+  "6e9a139676c690aa98add995f69f7d7f": {
+   "id": "6e9a139676c690aa98add995f69f7d7f",
+   "company": "EWOR GmbH",
+   "role": "Consumer Ai Co-founder / Cso (100 % Remote) (m/f/d)",
+   "location": "Dammam"
+  },
   "a19f7b53b0a1e9dc2a6c7e934165c06e": {
    "id": "a19f7b53b0a1e9dc2a6c7e934165c06e",
    "company": "flatexDEGIRO AG",
@@ -2281,12 +2281,6 @@
    "company": "SAP SE",
    "role": "Working Student (f/m/d) – Ai Insights (px Engineering)",
    "location": "Walldorf +1"
-  },
-  "8b6ae1ec80799e19cf2e03a0e97bac33": {
-   "id": "8b6ae1ec80799e19cf2e03a0e97bac33",
-   "company": "EWOR GmbH",
-   "role": "Consumer Ai Co-founder / Cso (100 % Remote) (m/f/d)",
-   "location": "Vaduz"
   },
   "a7c16d9ae052b14111338e02f3a223b3": {
    "id": "a7c16d9ae052b14111338e02f3a223b3",
@@ -4184,6 +4178,24 @@
    "role": "Servicetechniker Gebäudeautomation (w/m/d)",
    "location": "NüRnberg +1"
   },
+  "dbeab9a6848403983b9d89145d2e3a88": {
+   "id": "dbeab9a6848403983b9d89145d2e3a88",
+   "company": "Rewe Group",
+   "role": "Ausbildung Verkäufer (m/w/d)",
+   "location": "Munich"
+  },
+  "a13ca69c1522cc1ffb1befab14a4ac8a": {
+   "id": "a13ca69c1522cc1ffb1befab14a4ac8a",
+   "company": "PENNY",
+   "role": "Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)",
+   "location": "Hamburg"
+  },
+  "9b8facc828c7af1eb950614535a372ac": {
+   "id": "9b8facc828c7af1eb950614535a372ac",
+   "company": "Rewe Group",
+   "role": "Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)",
+   "location": "Stuttgart"
+  },
   "56a34fc6d8747f24996bd41f8a37efea": {
    "id": "56a34fc6d8747f24996bd41f8a37efea",
    "company": "Kaufland Stiftung & Co. KG",
@@ -4250,12 +4262,6 @@
    "role": "Mitarbeiter Verkauf (m/w/d) Neueröffnung Hamburg Hauptbahnhof / Wandelhalle",
    "location": "Hamburg"
   },
-  "de2a505633a3c95f0b6f1d883e188787": {
-   "id": "de2a505633a3c95f0b6f1d883e188787",
-   "company": "PENNY",
-   "role": "Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)",
-   "location": "Mannheim"
-  },
   "97f054d6154240aac8ecea07dd92ac31": {
    "id": "97f054d6154240aac8ecea07dd92ac31",
    "company": "Rewe Group",
@@ -4279,12 +4285,6 @@
    "company": "Oberalp S.p.a",
    "role": "Fachverkäufer (m/w/d) Vollzeit/teilzeit/minijob Salewa Outlet Zweibrücken",
    "location": "Saarbruecken"
-  },
-  "9a9d50c7f1a36386ebc81f2c436170f8": {
-   "id": "9a9d50c7f1a36386ebc81f2c436170f8",
-   "company": "Rewe Group",
-   "role": "Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)",
-   "location": "Frankfurt Am Main"
   },
   "c0b9a5720ca149614de274b7579fa113": {
    "id": "c0b9a5720ca149614de274b7579fa113",
@@ -4657,12 +4657,6 @@
    "company": "POP MART Global",
    "role": "Sales Associate - Tauentzien, Berlin",
    "location": "Berlin"
-  },
-  "db2043603d08a942506367510e7248f4": {
-   "id": "db2043603d08a942506367510e7248f4",
-   "company": "Rewe Group",
-   "role": "Verkäufer (m/w/d)",
-   "location": "Cologne"
   },
   "e44970aaa31dfdda80d3657dde7ad2ad": {
    "id": "e44970aaa31dfdda80d3657dde7ad2ad",
