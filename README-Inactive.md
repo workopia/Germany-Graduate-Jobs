@@ -13087,4 +13087,7 @@
 <tr><td>PENNY</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Mannheim</td><td>2026-12-27</td></tr>
 <tr><td>Rewe Group</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Frankfurt Am Main</td><td>2026-12-27</td></tr>
 <tr><td>Rewe Group</td><td>Verkäufer (m/w/d)</td><td>Cologne</td><td>2026-12-27</td></tr>
+<tr><td>Bosch Rexroth</td><td>Praktikum Einkaufsqualität</td><td>Plochingen +1</td><td>2026-12-28</td></tr>
+<tr><td>Bosch Rexroth</td><td>Praktikum Im Bereich Controlling</td><td>Immenstadt Im AllgäU +1</td><td>2026-12-28</td></tr>
+<tr><td>Kaufland Stiftung & Co. KG</td><td>Ausbildung Zum Verkäufer Frische (m/w/d) 2027</td><td>Cologne</td><td>2026-12-28</td></tr>
 </table>

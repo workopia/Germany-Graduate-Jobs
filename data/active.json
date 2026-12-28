@@ -1,7 +1,19 @@
 {
- "asOf": "2026-12-27",
- "count": 856,
+ "asOf": "2026-12-28",
+ "count": 857,
  "jobs": {
+  "de9e292ce65584ceccce7da919f01bae": {
+   "id": "de9e292ce65584ceccce7da919f01bae",
+   "company": "Boehringer Ingelheim",
+   "role": "Internship - Employee Central (hr Administration) Team With German (german Market)",
+   "location": "Wroclaw +1"
+  },
+  "2d5b611dd130baab1a2fd497936183b6": {
+   "id": "2d5b611dd130baab1a2fd497936183b6",
+   "company": "Nestlé",
+   "role": "Praktikum Marketing & Sales (m/w/d)",
+   "location": "Frankfurt Am Main"
+  },
   "98ca65780eadee717868184c48024311": {
    "id": "98ca65780eadee717868184c48024311",
    "company": "Freudenberg Home and Cleaning Solutions",
@@ -469,18 +481,6 @@
    "company": "Allianz SE",
    "role": "Intern - Strategic Communications & Branding (m/f/d)",
    "location": "UnterföHring (Bei MüNchen)"
-  },
-  "a0e857bcfda4c7e4c28a4337db5cf6c7": {
-   "id": "a0e857bcfda4c7e4c28a4337db5cf6c7",
-   "company": "Bosch Rexroth",
-   "role": "Praktikum Einkaufsqualität",
-   "location": "Plochingen +1"
-  },
-  "542a780714862a1aaea288159b4c2a01": {
-   "id": "542a780714862a1aaea288159b4c2a01",
-   "company": "Bosch Rexroth",
-   "role": "Praktikum Im Bereich Controlling",
-   "location": "Immenstadt Im AllgäU +1"
   },
   "1fc454dcff20717ffaacc5f1f25429df": {
    "id": "1fc454dcff20717ffaacc5f1f25429df",
@@ -2690,6 +2690,12 @@
    "role": "Premaster Im Bereich Ai Enabler (w/m/div.)",
    "location": "Reutlingen +1"
   },
+  "f4992c2e2e64ffbedcbb457a00d1e8ac": {
+   "id": "f4992c2e2e64ffbedcbb457a00d1e8ac",
+   "company": "Nestle SA",
+   "role": "Praktikum Consulting Consumer Experience & Digital (m/w/d)",
+   "location": "Frankfurt Am Main +1"
+  },
   "bb4b755707c92fbd2aa906c3e909d92b": {
    "id": "bb4b755707c92fbd2aa906c3e909d92b",
    "company": "Tchibo GmbH",
@@ -4178,6 +4184,12 @@
    "role": "Servicetechniker Gebäudeautomation (w/m/d)",
    "location": "NüRnberg +1"
   },
+  "b5f01efa18ff9bf54224f968ad3064bf": {
+   "id": "b5f01efa18ff9bf54224f968ad3064bf",
+   "company": "Kaufland Stiftung & Co. KG",
+   "role": "Ausbildung Zum Verkäufer Frische (m/w/d) 2027",
+   "location": "Saarbruecken"
+  },
   "dbeab9a6848403983b9d89145d2e3a88": {
    "id": "dbeab9a6848403983b9d89145d2e3a88",
    "company": "Rewe Group",
@@ -4195,12 +4207,6 @@
    "company": "Rewe Group",
    "role": "Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)",
    "location": "Stuttgart"
-  },
-  "56a34fc6d8747f24996bd41f8a37efea": {
-   "id": "56a34fc6d8747f24996bd41f8a37efea",
-   "company": "Kaufland Stiftung & Co. KG",
-   "role": "Ausbildung Zum Verkäufer Frische (m/w/d) 2027",
-   "location": "Cologne"
   },
   "df6737d222a28833f6d694638e7732ca": {
    "id": "df6737d222a28833f6d694638e7732ca",
