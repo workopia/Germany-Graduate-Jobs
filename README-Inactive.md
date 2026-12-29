@@ -13090,4 +13090,17 @@
 <tr><td>Bosch Rexroth</td><td>Praktikum Einkaufsqualität</td><td>Plochingen +1</td><td>2026-12-28</td></tr>
 <tr><td>Bosch Rexroth</td><td>Praktikum Im Bereich Controlling</td><td>Immenstadt Im AllgäU +1</td><td>2026-12-28</td></tr>
 <tr><td>Kaufland Stiftung & Co. KG</td><td>Ausbildung Zum Verkäufer Frische (m/w/d) 2027</td><td>Cologne</td><td>2026-12-28</td></tr>
+<tr><td>Allianz Technology SE</td><td>Intern - Allianz Consulting - Performance Steering (m/f/d)</td><td>Munich</td><td>2026-12-29</td></tr>
+<tr><td>Allianz SE</td><td>Intern - Strategic Communications & Branding (m/f/d)</td><td>UnterföHring (Bei MüNchen)</td><td>2026-12-29</td></tr>
+<tr><td>DZ Bank AG Deutsche Zentral-Genossenschaftsbank</td><td>Trainee (m/w/d) Konzern-revision</td><td>Frankfurt Am Main</td><td>2026-12-29</td></tr>
+<tr><td>Infios</td><td>Software Engineer – Ki-agenten & Integration (m/w/d)</td><td>Bremen +1</td><td>2026-12-29</td></tr>
+<tr><td>Infios</td><td>Backend Engineer – Ki-agentenplattform (m/w/d)</td><td>Bremen +1</td><td>2026-12-29</td></tr>
+<tr><td>Accenture</td><td>Junior Strategy Consultant Banking (graduate, All Genders)</td><td>Frankfurt Am Main</td><td>2026-12-29</td></tr>
+<tr><td>Airbus SE</td><td>Facharzt (d/m/w) Für Arbeitsmedizin / Weiterbildung Zum Facharzt (d/m/w) Für Arbeitsmedizin</td><td>Hamburg</td><td>2026-12-29</td></tr>
+<tr><td>Landeshauptstadt Muenchen</td><td>Anlagenmechaniker*in Für Sanitär-, Heizungs- Und Klimatechnik (w/m/d)</td><td>Eching-Dietersheim</td><td>2026-12-29</td></tr>
+<tr><td>DHL Group</td><td>Mechatroniker Für Betriebstechnik Im Pz Ludwigsfelde (m/w/d)</td><td>Ludwigsfelde +1</td><td>2026-12-29</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Servicetechniker Gebäudeautomation (w/m/d)</td><td>NüRnberg +1</td><td>2026-12-29</td></tr>
+<tr><td>Hornbach Baumarkt AG</td><td>Mitarbeiter / Sachbearbeiter Service / Büro / Verkauf 30 Std. / Woche (gn)</td><td>Dusseldorf</td><td>2026-12-29</td></tr>
+<tr><td>POP MART Global</td><td>Sales Associate - Tauentzien, Berlin</td><td>Berlin</td><td>2026-12-29</td></tr>
+<tr><td>Genua GmbH</td><td>Teamassistenz / Empfangskraft (d/m/w)</td><td>Berlin +1</td><td>2026-12-29</td></tr>
 </table>
