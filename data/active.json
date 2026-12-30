@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-29",
+ "asOf": "2026-12-30",
  "count": 855,
  "jobs": {
   "b5981246e72ec76dc923b7ff8bfc436d": {
@@ -482,6 +482,12 @@
    "role": "Intern - Software And Data Engineering (m/f/d)",
    "location": "Munich"
   },
+  "8642e6824b9bfda371fe0c0b74bb2140": {
+   "id": "8642e6824b9bfda371fe0c0b74bb2140",
+   "company": "ZG Raiffeisen",
+   "role": "Ausbildung Als Kaufmann Für Groß- Und Außenhandelsmanagement (m/w/d) 2027",
+   "location": "Heitersheim +2"
+  },
   "312b2c4e9150ee5d074f88e65651acb9": {
    "id": "312b2c4e9150ee5d074f88e65651acb9",
    "company": "Lidl",
@@ -956,12 +962,6 @@
    "role": "Trainee (d/m/w) Investitionsförderung - Betreuung Fördermittel",
    "location": "Hamburg"
   },
-  "527a8858d5e884ce32fc67adf8eb3103": {
-   "id": "527a8858d5e884ce32fc67adf8eb3103",
-   "company": "DZ Bank AG Deutsche Zentral-Genossenschaftsbank",
-   "role": "Trainee 4.0 (m/d/w) Operations - Plattformbetreuung & Change Management",
-   "location": "Frankfurt +1"
-  },
   "edb6f4d50fde4d5f3438465d7833e67b": {
    "id": "edb6f4d50fde4d5f3438465d7833e67b",
    "company": "Lidl Ltd",
@@ -1286,6 +1286,18 @@
    "role": "Software Engineer - New Grad (2027 Start) - Berlin",
    "location": "Berlin"
   },
+  "bfede4f9fd8434204bfa7a40e1088b42": {
+   "id": "bfede4f9fd8434204bfa7a40e1088b42",
+   "company": "ELIA SYSTEM OPERATOR NVSA",
+   "role": "Working Student - Software Engineering In System Operations (f/m/d)",
+   "location": "Berlin"
+  },
+  "493ab835ae54cb8a650bc989f2680f3d": {
+   "id": "493ab835ae54cb8a650bc989f2680f3d",
+   "company": "ELIA SYSTEM OPERATOR NVSA",
+   "role": "Working Student - Software Engineering In Operational System Operations (m/f/d)",
+   "location": "Berlin"
+  },
   "b076760e735c48cf5e4ca8d5305cc05f": {
    "id": "b076760e735c48cf5e4ca8d5305cc05f",
    "company": "Doctolib GmbH",
@@ -1327,18 +1339,6 @@
    "company": "Google",
    "role": "Software Engineer Iii, Full Stack, Transparency And Controls",
    "location": "Munich"
-  },
-  "23f0f800a3d19428c1d34e8dbf86bfa3": {
-   "id": "23f0f800a3d19428c1d34e8dbf86bfa3",
-   "company": "ELIA SYSTEM OPERATOR NVSA",
-   "role": "Working Student - Software Engineering In Operational System Operations (m/f/d)",
-   "location": "Berlin"
-  },
-  "a3ce7e802245539ee7ea89194d287386": {
-   "id": "a3ce7e802245539ee7ea89194d287386",
-   "company": "ELIA SYSTEM OPERATOR NVSA",
-   "role": "Working Student - Software Engineering In System Operations (f/m/d)",
-   "location": "Berlin +1"
   },
   "17ed459af5a161398457b66dd2612466": {
    "id": "17ed459af5a161398457b66dd2612466",
@@ -2690,6 +2690,12 @@
    "role": "Premaster Im Bereich Ai Enabler (w/m/div.)",
    "location": "Reutlingen +1"
   },
+  "b1886feb9af485f9fa40325e4ce03b95": {
+   "id": "b1886feb9af485f9fa40325e4ce03b95",
+   "company": "Provinzial Rheinland Versicherung AG Die Vers. der Sparkassen",
+   "role": "Werkstudent Business Analyst - Voice- & Chatbot Sowie Ki-anwendungen (all Genders) - Düsseldorf",
+   "location": "Dusseldorf"
+  },
   "f4992c2e2e64ffbedcbb457a00d1e8ac": {
    "id": "f4992c2e2e64ffbedcbb457a00d1e8ac",
    "company": "Nestle SA",
@@ -2833,12 +2839,6 @@
    "company": "Accenture",
    "role": "Praktikum Strategy Consulting, Chemicals & Natural Resources (all Genders)",
    "location": "Munich"
-  },
-  "2c72323a2ffe3bf505dbb09a920a1107": {
-   "id": "2c72323a2ffe3bf505dbb09a920a1107",
-   "company": "Zurich Insurance Company Ltd",
-   "role": "Werkstudent Im It Bereich Als Business Analyst (m/w/d)",
-   "location": "Deutschland"
   },
   "8dc6e07c4f3ff8e3f4b8e230cb84a7c3": {
    "id": "8dc6e07c4f3ff8e3f4b8e230cb84a7c3",
@@ -4172,6 +4172,12 @@
    "role": "Servicetechniker (gn) Instandhaltung",
    "location": "Ulm"
   },
+  "d8cb8d1446fc691c647952e53995a6ef": {
+   "id": "d8cb8d1446fc691c647952e53995a6ef",
+   "company": "JYSK",
+   "role": "Verkäufer/in Teilzeit (m/w/d) – Duisburg Rheinhausen (18,5 Std)",
+   "location": "Dusseldorf"
+  },
   "aa9b9b1b64b25c66b06f9324b98e46fa": {
    "id": "aa9b9b1b64b25c66b06f9324b98e46fa",
    "company": "MediaMarktSaturn",
@@ -4646,10 +4652,10 @@
    "role": "Vertriebsmitarbeiter / Fx Sales Associate (m/w/d)",
    "location": "Hamburg"
   },
-  "81b714be35c7a3dcc19d7822cfdbaf82": {
-   "id": "81b714be35c7a3dcc19d7822cfdbaf82",
-   "company": "Sixt",
-   "role": "Verkaufsberater / Kundenberater Autovermietung (m/w/d) Teilzeit",
+  "29c2103003616eb85737e13aee38bcd9": {
+   "id": "29c2103003616eb85737e13aee38bcd9",
+   "company": "beeline GmbH",
+   "role": "Team Coordinator Instandhaltung (w/m/d)",
    "location": "Cologne"
   },
   "7ee009d30bab8b5c0fcb1ff68d539153": {
@@ -4657,6 +4663,12 @@
    "company": "Goodyear",
    "role": "Supply Chain Coordinator Original Equipment Emea (befristeter Vertrag Für Ein Jahr)",
    "location": "De Gdt Hanau +1"
+  },
+  "08c6fa9584a82ec00d798a91021a4a74": {
+   "id": "08c6fa9584a82ec00d798a91021a4a74",
+   "company": "pflegekraft.de",
+   "role": "Assistenz Der Geschäftsführung (m/w/d)",
+   "location": "Bielefeld"
   },
   "e44970aaa31dfdda80d3657dde7ad2ad": {
    "id": "e44970aaa31dfdda80d3657dde7ad2ad",
@@ -5119,18 +5131,6 @@
    "company": "SAP SE",
    "role": "Working Student (f/m/d): Executive Business Assistant To Global Head Btm Services",
    "location": "Walldorf +1"
-  },
-  "11e9aa594881cea083d30fd1834edae0": {
-   "id": "11e9aa594881cea083d30fd1834edae0",
-   "company": "Lindt & Sprungli",
-   "role": "Executive Assistant To Ceo (m/w/d)",
-   "location": "Aachen +1"
-  },
-  "7705b50b831d0ff4abc5378c39d28196": {
-   "id": "7705b50b831d0ff4abc5378c39d28196",
-   "company": "Deutsche Bank",
-   "role": "Executive Assistant & Strategic Projects (d/m/w) – Human Resources Germany",
-   "location": "Frankfurt +1"
   }
  }
 }

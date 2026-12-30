@@ -13103,4 +13103,11 @@
 <tr><td>Hornbach Baumarkt AG</td><td>Mitarbeiter / Sachbearbeiter Service / Büro / Verkauf 30 Std. / Woche (gn)</td><td>Dusseldorf</td><td>2026-12-29</td></tr>
 <tr><td>POP MART Global</td><td>Sales Associate - Tauentzien, Berlin</td><td>Berlin</td><td>2026-12-29</td></tr>
 <tr><td>Genua GmbH</td><td>Teamassistenz / Empfangskraft (d/m/w)</td><td>Berlin +1</td><td>2026-12-29</td></tr>
+<tr><td>DZ Bank AG Deutsche Zentral-Genossenschaftsbank</td><td>Trainee 4.0 (m/d/w) Operations - Plattformbetreuung & Change Management</td><td>Frankfurt +1</td><td>2026-12-30</td></tr>
+<tr><td>ELIA SYSTEM OPERATOR NVSA</td><td>Working Student - Software Engineering In Operational System Operations (m/f/d)</td><td>Berlin</td><td>2026-12-30</td></tr>
+<tr><td>ELIA SYSTEM OPERATOR NVSA</td><td>Working Student - Software Engineering In System Operations (f/m/d)</td><td>Berlin +1</td><td>2026-12-30</td></tr>
+<tr><td>Zurich Insurance Company Ltd</td><td>Werkstudent Im It Bereich Als Business Analyst (m/w/d)</td><td>Deutschland</td><td>2026-12-30</td></tr>
+<tr><td>Sixt</td><td>Verkaufsberater / Kundenberater Autovermietung (m/w/d) Teilzeit</td><td>Cologne</td><td>2026-12-30</td></tr>
+<tr><td>Lindt & Sprungli</td><td>Executive Assistant To Ceo (m/w/d)</td><td>Aachen +1</td><td>2026-12-30</td></tr>
+<tr><td>Deutsche Bank</td><td>Executive Assistant & Strategic Projects (d/m/w) – Human Resources Germany</td><td>Frankfurt +1</td><td>2026-12-30</td></tr>
 </table>
