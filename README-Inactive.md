@@ -13110,4 +13110,17 @@
 <tr><td>Sixt</td><td>Verkaufsberater / Kundenberater Autovermietung (m/w/d) Teilzeit</td><td>Cologne</td><td>2026-12-30</td></tr>
 <tr><td>Lindt & Sprungli</td><td>Executive Assistant To Ceo (m/w/d)</td><td>Aachen +1</td><td>2026-12-30</td></tr>
 <tr><td>Deutsche Bank</td><td>Executive Assistant & Strategic Projects (d/m/w) – Human Resources Germany</td><td>Frankfurt +1</td><td>2026-12-30</td></tr>
+<tr><td>SAS</td><td>Applied Engineering Intern/ Careerstart Internship Program 2027</td><td>Madrid +1</td><td>2026-12-31</td></tr>
+<tr><td>SAS</td><td>Prospect Development Intern/ Careerstart Internship Program 2027</td><td>Frankfurt Am Main</td><td>2026-12-31</td></tr>
+<tr><td>Allianz Technology SE</td><td>Intern - Data &amp; Ai (m/f/d)</td><td>Munich +1</td><td>2026-12-31</td></tr>
+<tr><td>Allianz Technology SE</td><td>Intern - Software And Data Engineering (m/f/d)</td><td>Munich</td><td>2026-12-31</td></tr>
+<tr><td>DZ Bank AG Deutsche Zentral-Genossenschaftsbank</td><td>Trainee (d/m/w) Investitionsförderung - Betreuung Fördermittel</td><td>Hamburg</td><td>2026-12-31</td></tr>
+<tr><td>Medac</td><td>Haustechniker Schwerpunkt Steuerung Externe Dienstleister (m/w/d)</td><td>Headquarter</td><td>2026-12-31</td></tr>
+<tr><td>Rolls-Royce</td><td>Monteur (m/w/d) Reparatur Klassik&amp; Gro&#223;motor</td><td>Friedrichshafen +1</td><td>2026-12-31</td></tr>
+<tr><td>Oerlikon</td><td>Servicetechniker (gn) Instandhaltung</td><td>Ulm</td><td>2026-12-31</td></tr>
+<tr><td>LOVISA</td><td>Aushilfe Gesucht (m/w/d)</td><td>Berlin</td><td>2026-12-31</td></tr>
+<tr><td>Salomon</td><td>Sales Associate - 40h/ Week</td><td>Hamburg</td><td>2026-12-31</td></tr>
+<tr><td>Salomon</td><td>Sales Associate - 20h/ Week</td><td>Hamburg</td><td>2026-12-31</td></tr>
+<tr><td>Ebury</td><td>Vertriebsmitarbeiter / Fx Sales Associate (m/w/d)</td><td>Hamburg</td><td>2026-12-31</td></tr>
+<tr><td>SAP SE</td><td>Working Student (f/m/d): Executive Business Assistant To Global Head Btm Services</td><td>Walldorf +1</td><td>2026-12-31</td></tr>
 </table>

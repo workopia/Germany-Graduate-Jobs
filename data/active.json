@@ -1,7 +1,31 @@
 {
- "asOf": "2026-12-30",
- "count": 855,
+ "asOf": "2026-12-31",
+ "count": 856,
  "jobs": {
+  "49d1f14af4b7e684a29943c77df3bdf2": {
+   "id": "49d1f14af4b7e684a29943c77df3bdf2",
+   "company": "Ernst & Young Global Ltd",
+   "role": "Ey-parthenon Praktikant Corporate Real Estate, Esg (w/m/d)",
+   "location": "Munich"
+  },
+  "437bc179a2b65c74db2948fe9a82dbe0": {
+   "id": "437bc179a2b65c74db2948fe9a82dbe0",
+   "company": "849",
+   "role": "Security Operations Intern",
+   "location": "Frankfurt Am Main"
+  },
+  "3134d545d51af74015110dfaf8170509": {
+   "id": "3134d545d51af74015110dfaf8170509",
+   "company": "Bosch Rexroth",
+   "role": "Praktikum In Der Logistikplanung",
+   "location": "Ludwigsburg +1"
+  },
+  "e71961dc5ab775f51e2fafe1488825ae": {
+   "id": "e71961dc5ab775f51e2fafe1488825ae",
+   "company": "Deutsche Boerse AG",
+   "role": "Intern - Corporate It - Infrastructure & Application Security Control (f/m/d)",
+   "location": "Frankfurt Am Main"
+  },
   "b5981246e72ec76dc923b7ff8bfc436d": {
    "id": "b5981246e72ec76dc923b7ff8bfc436d",
    "company": "Zalando",
@@ -458,29 +482,11 @@
    "role": "Marketing Intern - (german Speaker)",
    "location": "Frankfurt Am Main"
   },
-  "afa7a047cb2debba77c47e34a62d5b32": {
-   "id": "afa7a047cb2debba77c47e34a62d5b32",
-   "company": "SAS",
-   "role": "Applied Engineering Intern/ Careerstart Internship Program 2027",
-   "location": "Madrid +1"
-  },
-  "20e3d0e4414ea23486301b2034a45ec4": {
-   "id": "20e3d0e4414ea23486301b2034a45ec4",
-   "company": "SAS",
-   "role": "Prospect Development Intern/ Careerstart Internship Program 2027",
-   "location": "Frankfurt Am Main"
-  },
-  "83e01c09b4a794ced0f0b5d62c75a154": {
-   "id": "83e01c09b4a794ced0f0b5d62c75a154",
-   "company": "Allianz Technology SE",
-   "role": "Intern - Data &amp; Ai (m/f/d)",
-   "location": "Munich +1"
-  },
-  "1af4a4e8e2d3bf95fed53c317052d000": {
-   "id": "1af4a4e8e2d3bf95fed53c317052d000",
-   "company": "Allianz Technology SE",
-   "role": "Intern - Software And Data Engineering (m/f/d)",
-   "location": "Munich"
+  "00635dc0dc101913a239566a37d41d00": {
+   "id": "00635dc0dc101913a239566a37d41d00",
+   "company": "WPP Media",
+   "role": "Trainee Media Consulting (mensch) Finance",
+   "location": "Frankfurt +1"
   },
   "8642e6824b9bfda371fe0c0b74bb2140": {
    "id": "8642e6824b9bfda371fe0c0b74bb2140",
@@ -955,12 +961,6 @@
    "company": "DZ Bank AG Deutsche Zentral-Genossenschaftsbank",
    "role": "360° Trainee (d/m/w)",
    "location": "Frankfurt Am Main +1"
-  },
-  "eea4554bd5b919324b43f263809e6e84": {
-   "id": "eea4554bd5b919324b43f263809e6e84",
-   "company": "DZ Bank AG Deutsche Zentral-Genossenschaftsbank",
-   "role": "Trainee (d/m/w) Investitionsförderung - Betreuung Fördermittel",
-   "location": "Hamburg"
   },
   "edb6f4d50fde4d5f3438465d7833e67b": {
    "id": "edb6f4d50fde4d5f3438465d7833e67b",
@@ -3344,6 +3344,12 @@
    "role": "Business Analyst – Financial Services & Ai (m/w/d)",
    "location": "Eschborn +1"
   },
+  "d97eea39b3de2e27c9271bd95cef3817": {
+   "id": "d97eea39b3de2e27c9271bd95cef3817",
+   "company": "Christiana Care",
+   "role": "Registered Nurse (rn) - Surgical Step-down - Midnights - $20,000 Sign-on Bonus",
+   "location": "Newark"
+  },
   "bb5c6fc5856e6cc1f4c5056b44c48ee9": {
    "id": "bb5c6fc5856e6cc1f4c5056b44c48ee9",
    "company": "Christiana Care",
@@ -3691,6 +3697,24 @@
    "company": "Ivivamedical",
    "role": "Internship In Clinical Research (m/w/d), Home-based In Germany",
    "location": "Frankfurt Am Main"
+  },
+  "f031e66d1f31bcf32ef03f10a467d375": {
+   "id": "f031e66d1f31bcf32ef03f10a467d375",
+   "company": "KONE GmbH",
+   "role": "Mechatroniker, Elektroniker Als Servicetechnikerin M/w/d Für Aufzüge Im Raum Ulm - Nord",
+   "location": "Ulm +1"
+  },
+  "27bf51f1f66afbd0390f1210c2579180": {
+   "id": "27bf51f1f66afbd0390f1210c2579180",
+   "company": "MAN Truck & Bus SE",
+   "role": "Stellenbezeichnung: Werkstattmeister (m/w/d) Am Standort Weil Am Rhein",
+   "location": "Weil Am Rhein +1"
+  },
+  "281c25706639f5f5abe1729101ed3fe4": {
+   "id": "281c25706639f5f5abe1729101ed3fe4",
+   "company": "Clean Harbors",
+   "role": "Is Technician",
+   "location": "Delaware City"
   },
   "63d989a99fd93c637e8ee91a6136b9e4": {
    "id": "63d989a99fd93c637e8ee91a6136b9e4",
@@ -4154,29 +4178,35 @@
    "role": "Field Service Engineer (m/f/d) - Freiberg",
    "location": "Freiberg +1"
   },
-  "749a2d680ed9322051a99a8bc6957630": {
-   "id": "749a2d680ed9322051a99a8bc6957630",
-   "company": "Medac",
-   "role": "Haustechniker Schwerpunkt Steuerung Externe Dienstleister (m/w/d)",
-   "location": "Headquarter"
+  "cf1c696bd2706f5afc97910bade74625": {
+   "id": "cf1c696bd2706f5afc97910bade74625",
+   "company": "Fast Retailing",
+   "role": "Verkäufer:in In Voll- Und Teilzeit (m/w/d) Uniqlo Hackescher Markt, Berlin",
+   "location": "Berlin"
   },
-  "2df4966a4df728ac9d1ee19f9c7a7057": {
-   "id": "2df4966a4df728ac9d1ee19f9c7a7057",
-   "company": "Rolls-Royce",
-   "role": "Monteur (m/w/d) Reparatur Klassik&amp; Gro&#223;motor",
-   "location": "Friedrichshafen +1"
-  },
-  "6ac616c611bfb649e0614f69eb9f9df2": {
-   "id": "6ac616c611bfb649e0614f69eb9f9df2",
-   "company": "Oerlikon",
-   "role": "Servicetechniker (gn) Instandhaltung",
-   "location": "Ulm"
+  "6a9c4fec3e99b3c1b7dd4605cc99b788": {
+   "id": "6a9c4fec3e99b3c1b7dd4605cc99b788",
+   "company": "Aloyoga Inc",
+   "role": "Sales Associate (40 Hours) - Domkloster, Köln",
+   "location": "Cologne"
   },
   "d8cb8d1446fc691c647952e53995a6ef": {
    "id": "d8cb8d1446fc691c647952e53995a6ef",
    "company": "JYSK",
    "role": "Verkäufer/in Teilzeit (m/w/d) – Duisburg Rheinhausen (18,5 Std)",
    "location": "Dusseldorf"
+  },
+  "adf7e44b0d2115e89d87793fc0f19aa3": {
+   "id": "adf7e44b0d2115e89d87793fc0f19aa3",
+   "company": "APM.MC Australia",
+   "role": "Apm Monaco - Sales Advisor (m/w) - Permanent Contract- Full-time - Düsseldorf",
+   "location": "Dusseldorf"
+  },
+  "173ccf207767144570f7ef5c2745c1ee": {
+   "id": "173ccf207767144570f7ef5c2745c1ee",
+   "company": "LOVISA",
+   "role": "Aushilfe Gesucht (m/w/d)",
+   "location": "Hamburg"
   },
   "aa9b9b1b64b25c66b06f9324b98e46fa": {
    "id": "aa9b9b1b64b25c66b06f9324b98e46fa",
@@ -4598,12 +4628,6 @@
    "role": "Verkäufer (m/w/d) In Teilzeit - Ochtrup",
    "location": "Munster"
   },
-  "8da6e9bd0857da258859dd213f328699": {
-   "id": "8da6e9bd0857da258859dd213f328699",
-   "company": "LOVISA",
-   "role": "Aushilfe Gesucht (m/w/d)",
-   "location": "Berlin"
-  },
   "7666c91cd738dac70aa547be0a3d81c8": {
    "id": "7666c91cd738dac70aa547be0a3d81c8",
    "company": "Kaufland",
@@ -4634,29 +4658,17 @@
    "role": "Sales Associate - 30h/ Week",
    "location": "Hamburg"
   },
-  "16a51db87aadbed15a336b213394046c": {
-   "id": "16a51db87aadbed15a336b213394046c",
-   "company": "Salomon",
-   "role": "Sales Associate - 40h/ Week",
-   "location": "Hamburg"
-  },
-  "c3df94694f977f16bd00a3a3df67bff0": {
-   "id": "c3df94694f977f16bd00a3a3df67bff0",
-   "company": "Salomon",
-   "role": "Sales Associate - 20h/ Week",
-   "location": "Hamburg"
-  },
-  "193a1f710a0009ac086863d25c6c646c": {
-   "id": "193a1f710a0009ac086863d25c6c646c",
-   "company": "Ebury",
-   "role": "Vertriebsmitarbeiter / Fx Sales Associate (m/w/d)",
-   "location": "Hamburg"
-  },
   "29c2103003616eb85737e13aee38bcd9": {
    "id": "29c2103003616eb85737e13aee38bcd9",
    "company": "beeline GmbH",
    "role": "Team Coordinator Instandhaltung (w/m/d)",
    "location": "Cologne"
+  },
+  "834363ef25cce524db1d7b89668a2853": {
+   "id": "834363ef25cce524db1d7b89668a2853",
+   "company": "Cherokee Federal",
+   "role": "Part- Time Administrative Assistant",
+   "location": "Germany"
   },
   "7ee009d30bab8b5c0fcb1ff68d539153": {
    "id": "7ee009d30bab8b5c0fcb1ff68d539153",
@@ -5125,12 +5137,6 @@
    "company": "Rewe Group",
    "role": "Assistent:in Bereichsleitung (m/w/d)",
    "location": "Cologne"
-  },
-  "e58bb64a2ba69d6056d2c0d5e3e068fb": {
-   "id": "e58bb64a2ba69d6056d2c0d5e3e068fb",
-   "company": "SAP SE",
-   "role": "Working Student (f/m/d): Executive Business Assistant To Global Head Btm Services",
-   "location": "Walldorf +1"
   }
  }
 }
