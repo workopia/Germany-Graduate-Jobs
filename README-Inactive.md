@@ -13123,4 +13123,19 @@
 <tr><td>Salomon</td><td>Sales Associate - 20h/ Week</td><td>Hamburg</td><td>2026-12-31</td></tr>
 <tr><td>Ebury</td><td>Vertriebsmitarbeiter / Fx Sales Associate (m/w/d)</td><td>Hamburg</td><td>2026-12-31</td></tr>
 <tr><td>SAP SE</td><td>Working Student (f/m/d): Executive Business Assistant To Global Head Btm Services</td><td>Walldorf +1</td><td>2026-12-31</td></tr>
+<tr><td>Allianz SE</td><td>Intern - Allianz Consulting - Performance Steering (m/f/d)</td><td>Munich</td><td>2027-01-01</td></tr>
+<tr><td>Emma – The Sleep Company</td><td>Marketing Intern - (german Speaker)</td><td>Frankfurt Am Main</td><td>2027-01-01</td></tr>
+<tr><td>Lidl Ltd</td><td>Abiturientenprogramm Vertrieb Inkl. Handelsfachwirt (m/w/d)</td><td>Germany</td><td>2027-01-01</td></tr>
+<tr><td>Mercedes-Benz</td><td>Werkstudent*in Software Engineering: Analyse- & Ki-tools</td><td>Stuttgart</td><td>2027-01-01</td></tr>
+<tr><td>Bosch Rexroth</td><td>Premaster Im Bereich Ai Enabler (w/m/div.)</td><td>Reutlingen +1</td><td>2027-01-01</td></tr>
+<tr><td>CGI</td><td>Business Analyst – Financial Services & Ai (m/w/d)</td><td>Eschborn +1</td><td>2027-01-01</td></tr>
+<tr><td>Keysight Technologies</td><td>Service Tech Coordinator</td><td>Bw</td><td>2027-01-01</td></tr>
+<tr><td>Techem</td><td>Kundendiensttechniker/anlagenmechaniker/monteur Voll-/teilzeit (m/w/d), Region Ravensburg</td><td>MüNchen +1</td><td>2027-01-01</td></tr>
+<tr><td>KLA Corporation</td><td>Customer Service Engineer (m/f/d)</td><td>Stuttgart +4</td><td>2027-01-01</td></tr>
+<tr><td>KLA Corporation</td><td>Field Service Engineer (m/f/d) - Freiberg</td><td>Freiberg +1</td><td>2027-01-01</td></tr>
+<tr><td>MediaMarktSaturn</td><td>Kundenberater Verkauf - Schwerpunkt Haushalt & Gesundheit & Wellness (m/w/d)</td><td>Dusseldorf</td><td>2027-01-01</td></tr>
+<tr><td>Rewe Group</td><td>Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)</td><td>Stuttgart</td><td>2027-01-01</td></tr>
+<tr><td>MANGO</td><td>Verkäufer (m/w/d) In Teilzeit 30 Std./w. / Neuhauser</td><td>Munich</td><td>2027-01-01</td></tr>
+<tr><td>Salomon</td><td>Sales Associate - 10h/ Week</td><td>Hamburg</td><td>2027-01-01</td></tr>
+<tr><td>Salomon</td><td>Sales Associate - 30h/ Week</td><td>Hamburg</td><td>2027-01-01</td></tr>
 </table>

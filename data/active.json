@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-31",
+ "asOf": "2027-01-01",
  "count": 856,
  "jobs": {
+  "86ad8d34d3066367bb0237314de7e3b0": {
+   "id": "86ad8d34d3066367bb0237314de7e3b0",
+   "company": "Ferrero LADM",
+   "role": "Praktikant Human Resources Bereich Recruiting & Employer Branding (w/m/d)",
+   "location": "Frankfurt Am Main"
+  },
   "49d1f14af4b7e684a29943c77df3bdf2": {
    "id": "49d1f14af4b7e684a29943c77df3bdf2",
    "company": "Ernst & Young Global Ltd",
@@ -19,6 +25,12 @@
    "company": "Bosch Rexroth",
    "role": "Praktikum In Der Logistikplanung",
    "location": "Ludwigsburg +1"
+  },
+  "2f26db1e1061ffdbdba419f8894d7cce": {
+   "id": "2f26db1e1061ffdbdba419f8894d7cce",
+   "company": "NinjaOne",
+   "role": "Sdr Intern",
+   "location": "Berlin +1"
   },
   "e71961dc5ab775f51e2fafe1488825ae": {
    "id": "e71961dc5ab775f51e2fafe1488825ae",
@@ -469,18 +481,6 @@
    "company": "Allianz SE",
    "role": "Intern - Data & Ai (m/f/d)",
    "location": "MüNchen +1"
-  },
-  "018465691f39aba51cc89f0034cfb373": {
-   "id": "018465691f39aba51cc89f0034cfb373",
-   "company": "Allianz SE",
-   "role": "Intern - Allianz Consulting - Performance Steering (m/f/d)",
-   "location": "Munich"
-  },
-  "58496c51fa76fd12b5b77f0a54e7c267": {
-   "id": "58496c51fa76fd12b5b77f0a54e7c267",
-   "company": "Emma – The Sleep Company",
-   "role": "Marketing Intern - (german Speaker)",
-   "location": "Frankfurt Am Main"
   },
   "00635dc0dc101913a239566a37d41d00": {
    "id": "00635dc0dc101913a239566a37d41d00",
@@ -962,8 +962,8 @@
    "role": "360° Trainee (d/m/w)",
    "location": "Frankfurt Am Main +1"
   },
-  "edb6f4d50fde4d5f3438465d7833e67b": {
-   "id": "edb6f4d50fde4d5f3438465d7833e67b",
+  "1ebdaaae40bb67262c2c4cf5d989055d": {
+   "id": "1ebdaaae40bb67262c2c4cf5d989055d",
    "company": "Lidl Ltd",
    "role": "Abiturientenprogramm Vertrieb Inkl. Handelsfachwirt (m/w/d)",
    "location": "Germany"
@@ -1237,12 +1237,6 @@
    "company": "ams-osram",
    "role": "Werkstudent *in (d/m/w) Im Bereich Softwareentwicklung - Activemq Monitoring",
    "location": "Unknown"
-  },
-  "474180642c5f73e06ed8b27c60d014a1": {
-   "id": "474180642c5f73e06ed8b27c60d014a1",
-   "company": "Mercedes-Benz",
-   "role": "Werkstudent*in Software Engineering: Analyse- & Ki-tools",
-   "location": "Stuttgart"
   },
   "a296b107851e89fef3dfbdc7b63383d1": {
    "id": "a296b107851e89fef3dfbdc7b63383d1",
@@ -2210,6 +2204,12 @@
    "role": "Early Careers - Aerospace And Aeronautical Engineering",
    "location": "London +1"
   },
+  "ddfb3e1c47573b170367dc15e5497aa5": {
+   "id": "ddfb3e1c47573b170367dc15e5497aa5",
+   "company": "Carl Zeiss Pty Ltd",
+   "role": "Working Student Data Analytics & Digitalization (f/m/x)",
+   "location": "Oberkochen +1"
+  },
   "6e9a139676c690aa98add995f69f7d7f": {
    "id": "6e9a139676c690aa98add995f69f7d7f",
    "company": "EWOR GmbH",
@@ -2684,12 +2684,6 @@
    "role": "Data Analyst (w/m/d)",
    "location": "Neckarsulm +1"
   },
-  "2e7e2311392ff99acfd6160c34a428a6": {
-   "id": "2e7e2311392ff99acfd6160c34a428a6",
-   "company": "Bosch Rexroth",
-   "role": "Premaster Im Bereich Ai Enabler (w/m/div.)",
-   "location": "Reutlingen +1"
-  },
   "b1886feb9af485f9fa40325e4ce03b95": {
    "id": "b1886feb9af485f9fa40325e4ce03b95",
    "company": "Provinzial Rheinland Versicherung AG Die Vers. der Sparkassen",
@@ -2863,6 +2857,12 @@
    "company": "Bechtle AG",
    "role": "Duales Studium - Bwl - Accounting & Controlling (w/m/d) (start 2027)",
    "location": "84083"
+  },
+  "ce373c7e0988e47f2aebc2172528f882": {
+   "id": "ce373c7e0988e47f2aebc2172528f882",
+   "company": "Hannover Rueck SE",
+   "role": "(junior) Software Developer And Business Analyst",
+   "location": "Hannover +1"
   },
   "96fc12d49800b9a1e4920aef662ee470": {
    "id": "96fc12d49800b9a1e4920aef662ee470",
@@ -3338,11 +3338,11 @@
    "role": "(re-)insurance Accountant (m/f/x) 1",
    "location": "MüNchen +1"
   },
-  "dd829213b3f1102b249a28110f3bf341": {
-   "id": "dd829213b3f1102b249a28110f3bf341",
-   "company": "CGI",
-   "role": "Business Analyst – Financial Services & Ai (m/w/d)",
-   "location": "Eschborn +1"
+  "ac601b20d692687c35ab5b638612d7d6": {
+   "id": "ac601b20d692687c35ab5b638612d7d6",
+   "company": "ChristianaCare",
+   "role": "Registered Nurse (rn) / Vascular/neuro Interventional Radiology Lab",
+   "location": "Newark +1"
   },
   "d97eea39b3de2e27c9271bd95cef3817": {
    "id": "d97eea39b3de2e27c9271bd95cef3817",
@@ -3697,6 +3697,30 @@
    "company": "Ivivamedical",
    "role": "Internship In Clinical Research (m/w/d), Home-based In Germany",
    "location": "Frankfurt Am Main"
+  },
+  "4c2ab5328d629f23a5952b972f747ded": {
+   "id": "4c2ab5328d629f23a5952b972f747ded",
+   "company": "Brown & Root Industrial Services",
+   "role": "Operations & Maintenance Technician",
+   "location": "Wilmington"
+  },
+  "0fe449de6623bcd431f8ed645a18e32b": {
+   "id": "0fe449de6623bcd431f8ed645a18e32b",
+   "company": "Power Solutions",
+   "role": "Mechaniker In Der Maschineninstandhaltung (m/w/d)",
+   "location": "Friedrichshafen +1"
+  },
+  "dd89e442519645633c90ceaec476424c": {
+   "id": "dd89e442519645633c90ceaec476424c",
+   "company": "Rolls-Royce",
+   "role": "Mechaniker in der Maschineninstandhaltung (m/w/d)",
+   "location": "Friedrichshafen +1"
+  },
+  "c3ebc8df81fc919c0b2f06c3630ea715": {
+   "id": "c3ebc8df81fc919c0b2f06c3630ea715",
+   "company": "Rolls-Royce Group",
+   "role": "Mechaniker In Der Maschineninstandhaltung (m/w/d)",
+   "location": "Friedrichshafen +1"
   },
   "f031e66d1f31bcf32ef03f10a467d375": {
    "id": "f031e66d1f31bcf32ef03f10a467d375",
@@ -4154,29 +4178,23 @@
    "role": "Mechatroniker, Elektriker Als Servicetechniker Für Aufzüge",
    "location": "Hamburg"
   },
-  "0b7adea4399c87920c0bb71631807a03": {
-   "id": "0b7adea4399c87920c0bb71631807a03",
-   "company": "Keysight Technologies",
-   "role": "Service Tech Coordinator",
-   "location": "Bw"
+  "3bdf2257f30ac051759ae8ec38671d0f": {
+   "id": "3bdf2257f30ac051759ae8ec38671d0f",
+   "company": "Rewe Group",
+   "role": "Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)",
+   "location": "Mannheim"
   },
-  "24aff76ab25035e4f3b523ad2d744766": {
-   "id": "24aff76ab25035e4f3b523ad2d744766",
-   "company": "Techem",
-   "role": "Kundendiensttechniker/anlagenmechaniker/monteur Voll-/teilzeit (m/w/d), Region Ravensburg",
-   "location": "MüNchen +1"
+  "fffd04fae3fbae7772ede0a2f1da9975": {
+   "id": "fffd04fae3fbae7772ede0a2f1da9975",
+   "company": "Rewe Group",
+   "role": "Verkäufer (m/w/d)",
+   "location": "Cologne"
   },
-  "d83d64d98e6edf40f85356b2e0bbad84": {
-   "id": "d83d64d98e6edf40f85356b2e0bbad84",
-   "company": "KLA Corporation",
-   "role": "Customer Service Engineer (m/f/d)",
-   "location": "Stuttgart +4"
-  },
-  "e236c9b2aa37e2b97c00735a1f84d9c5": {
-   "id": "e236c9b2aa37e2b97c00735a1f84d9c5",
-   "company": "KLA Corporation",
-   "role": "Field Service Engineer (m/f/d) - Freiberg",
-   "location": "Freiberg +1"
+  "58699f871b4f93ba80af3714b0e1ad9a": {
+   "id": "58699f871b4f93ba80af3714b0e1ad9a",
+   "company": "IKEA",
+   "role": "Ausbildung - Kaufmann (w/m/d) Im Einzelhandel- Berlin Lichtenberg",
+   "location": "Berlin"
   },
   "cf1c696bd2706f5afc97910bade74625": {
    "id": "cf1c696bd2706f5afc97910bade74625",
@@ -4189,6 +4207,18 @@
    "company": "Aloyoga Inc",
    "role": "Sales Associate (40 Hours) - Domkloster, Köln",
    "location": "Cologne"
+  },
+  "854fdb8859270d48db68345a0f777ac6": {
+   "id": "854fdb8859270d48db68345a0f777ac6",
+   "company": "MediaMarktSaturn Deutschland",
+   "role": "Kundenberater Verkauf - Schwerpunkt Tv & Sounds (m/w/d)",
+   "location": "Munich"
+  },
+  "3252d9f4969c8f4b6f946642dde52e74": {
+   "id": "3252d9f4969c8f4b6f946642dde52e74",
+   "company": "MediaMarktSaturn",
+   "role": "Kundenberater Verkauf - Schwerpunkt Haushalt & Gesundheit & Wellness (m/w/d)",
+   "location": "Munich"
   },
   "d8cb8d1446fc691c647952e53995a6ef": {
    "id": "d8cb8d1446fc691c647952e53995a6ef",
@@ -4214,12 +4244,6 @@
    "role": "Kundenberater Verkauf - Schwerpunkt Computer & Gaming (m/w/d)",
    "location": "Dusseldorf"
   },
-  "98d6a59b7648e830028d7c6df286616b": {
-   "id": "98d6a59b7648e830028d7c6df286616b",
-   "company": "MediaMarktSaturn",
-   "role": "Kundenberater Verkauf - Schwerpunkt Haushalt & Gesundheit & Wellness (m/w/d)",
-   "location": "Dusseldorf"
-  },
   "b5f01efa18ff9bf54224f968ad3064bf": {
    "id": "b5f01efa18ff9bf54224f968ad3064bf",
    "company": "Kaufland Stiftung & Co. KG",
@@ -4237,12 +4261,6 @@
    "company": "PENNY",
    "role": "Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)",
    "location": "Hamburg"
-  },
-  "9b8facc828c7af1eb950614535a372ac": {
-   "id": "9b8facc828c7af1eb950614535a372ac",
-   "company": "Rewe Group",
-   "role": "Verkäufer / Kassierer Mit Vertretungsfunktion (m/w/d)",
-   "location": "Stuttgart"
   },
   "df6737d222a28833f6d694638e7732ca": {
    "id": "df6737d222a28833f6d694638e7732ca",
@@ -4639,24 +4657,6 @@
    "company": "Rewe Group",
    "role": "Koordinator Warenverräumung (m/w/d)",
    "location": "Neustadt (Wied) +1"
-  },
-  "27e26ccba10ad4c06719228009e1ad3b": {
-   "id": "27e26ccba10ad4c06719228009e1ad3b",
-   "company": "MANGO",
-   "role": "Verkäufer (m/w/d) In Teilzeit 30 Std./w. / Neuhauser",
-   "location": "Munich"
-  },
-  "77f354af470014aae0b0c2c3f9cd344a": {
-   "id": "77f354af470014aae0b0c2c3f9cd344a",
-   "company": "Salomon",
-   "role": "Sales Associate - 10h/ Week",
-   "location": "Hamburg"
-  },
-  "58abcba579951a05064e23c6c33b7fe3": {
-   "id": "58abcba579951a05064e23c6c33b7fe3",
-   "company": "Salomon",
-   "role": "Sales Associate - 30h/ Week",
-   "location": "Hamburg"
   },
   "29c2103003616eb85737e13aee38bcd9": {
    "id": "29c2103003616eb85737e13aee38bcd9",
