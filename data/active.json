@@ -1,6 +1,6 @@
 {
- "asOf": "2027-01-01",
- "count": 856,
+ "asOf": "2027-01-02",
+ "count": 852,
  "jobs": {
   "86ad8d34d3066367bb0237314de7e3b0": {
    "id": "86ad8d34d3066367bb0237314de7e3b0",
@@ -1226,18 +1226,6 @@
    "role": "Werkstudent (d/m/w), (generative) Softwareentwicklung & Mbse – Fokus Java",
    "location": "Ulm"
   },
-  "70f42f737e5a901fd02f59a1c9a5823e": {
-   "id": "70f42f737e5a901fd02f59a1c9a5823e",
-   "company": "Volkswagen",
-   "role": "Werkstudentin / Werkstudent Softwareentwicklung (w/m/d)",
-   "location": "Unknown"
-  },
-  "3d79490932129c90b5c98affc5f59317": {
-   "id": "3d79490932129c90b5c98affc5f59317",
-   "company": "ams-osram",
-   "role": "Werkstudent *in (d/m/w) Im Bereich Softwareentwicklung - Activemq Monitoring",
-   "location": "Unknown"
-  },
   "a296b107851e89fef3dfbdc7b63383d1": {
    "id": "a296b107851e89fef3dfbdc7b63383d1",
    "company": "koerber",
@@ -1274,10 +1262,10 @@
    "role": "Duales Studium Software Engineering – In Kooperation Mit Der Dhbw Stuttgart",
    "location": "Stuttgart"
   },
-  "18f4677cd3ea581a4e2e9e4a7a76d0f8": {
-   "id": "18f4677cd3ea581a4e2e9e4a7a76d0f8",
-   "company": "Databricks Lakehouse",
-   "role": "Software Engineer - New Grad (2027 Start) - Berlin",
+  "8de6ad8620c1a48545a0224756f7fec6": {
+   "id": "8de6ad8620c1a48545a0224756f7fec6",
+   "company": "ALSTOM TRANSPORT SA",
+   "role": "Vie - Ai & Digital Transformation Support 1 1",
    "location": "Berlin"
   },
   "bfede4f9fd8434204bfa7a40e1088b42": {
@@ -1754,12 +1742,6 @@
    "role": "It Support First Level (m/w/d)",
    "location": "Hamburg +1"
   },
-  "a9fa18beb31247f24da38b14ee3c84d8": {
-   "id": "a9fa18beb31247f24da38b14ee3c84d8",
-   "company": "VIE-INDIA",
-   "role": "Software-entwickler C2-netzwerk (d/w/m) – Advanced Level",
-   "location": "Ulm Area"
-  },
   "26c8dfafafb2ec707c6019003c4ef740": {
    "id": "26c8dfafafb2ec707c6019003c4ef740",
    "company": "Allianz SE",
@@ -2203,6 +2185,12 @@
    "company": "Helsing",
    "role": "Early Careers - Aerospace And Aeronautical Engineering",
    "location": "London +1"
+  },
+  "173f1517ffd1fca82962b2a7aa4705b0": {
+   "id": "173f1517ffd1fca82962b2a7aa4705b0",
+   "company": "DKB AG",
+   "role": "Data Analyst Privatkunden - Schwerpunkt Datenvisualisierung",
+   "location": "Germany"
   },
   "ddfb3e1c47573b170367dc15e5497aa5": {
    "id": "ddfb3e1c47573b170367dc15e5497aa5",
@@ -2677,12 +2665,6 @@
    "company": "RED Global",
    "role": "AI Governance - 6+ Monate - Vollzeit - Hybrid - ASAP",
    "location": "Germany"
-  },
-  "28a45125e9a14d38909d1a8637b593f6": {
-   "id": "28a45125e9a14d38909d1a8637b593f6",
-   "company": "Bechtle AG",
-   "role": "Data Analyst (w/m/d)",
-   "location": "Neckarsulm +1"
   },
   "b1886feb9af485f9fa40325e4ce03b95": {
    "id": "b1886feb9af485f9fa40325e4ce03b95",
@@ -3692,11 +3674,17 @@
    "role": "Assistant CRA",
    "location": "Germany"
   },
-  "cd83bfb43eb7e730814499c9b3017f5c": {
-   "id": "cd83bfb43eb7e730814499c9b3017f5c",
-   "company": "Ivivamedical",
-   "role": "Internship In Clinical Research (m/w/d), Home-based In Germany",
-   "location": "Frankfurt Am Main"
+  "2e5342ffb83e49d5646edee78905d64c": {
+   "id": "2e5342ffb83e49d5646edee78905d64c",
+   "company": "GDIT",
+   "role": "Electronics Technician Maintenance (etm) Field Technician - Kaiserslautern (tesa Secret )",
+   "location": "Kaiserslautern +1"
+  },
+  "53b8c6f06a5eed7c6e90ddd6b3cf5b2c": {
+   "id": "53b8c6f06a5eed7c6e90ddd6b3cf5b2c",
+   "company": "Ariston Holding N.V",
+   "role": "Servicetechniker (m/w/d) Gebiet Berlin Und Umgebung",
+   "location": "Genshagen"
   },
   "4c2ab5328d629f23a5952b972f747ded": {
    "id": "4c2ab5328d629f23a5952b972f747ded",
@@ -4165,18 +4153,6 @@
    "company": "Xylem Inc.",
    "role": "Servicetechniker Für Uv-anlagen Im Ruhrgebiet (m/w/d)",
    "location": "Cologne"
-  },
-  "56921306b9c757d75a99d8575d6c50fa": {
-   "id": "56921306b9c757d75a99d8575d6c50fa",
-   "company": "Xylem Inc.",
-   "role": "Servicetechniker International Uv- Und Ozonanlagen (m/w/d)",
-   "location": "Herford +1"
-  },
-  "aa56aa08ad5da4827f9ae813777e6eb9": {
-   "id": "aa56aa08ad5da4827f9ae813777e6eb9",
-   "company": "KONE Corporation",
-   "role": "Mechatroniker, Elektriker Als Servicetechniker Für Aufzüge",
-   "location": "Hamburg"
   },
   "3bdf2257f30ac051759ae8ec38671d0f": {
    "id": "3bdf2257f30ac051759ae8ec38671d0f",

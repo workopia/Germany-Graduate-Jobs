@@ -13138,4 +13138,12 @@
 <tr><td>MANGO</td><td>Verkäufer (m/w/d) In Teilzeit 30 Std./w. / Neuhauser</td><td>Munich</td><td>2027-01-01</td></tr>
 <tr><td>Salomon</td><td>Sales Associate - 10h/ Week</td><td>Hamburg</td><td>2027-01-01</td></tr>
 <tr><td>Salomon</td><td>Sales Associate - 30h/ Week</td><td>Hamburg</td><td>2027-01-01</td></tr>
+<tr><td>Volkswagen</td><td>Werkstudentin / Werkstudent Softwareentwicklung (w/m/d)</td><td>Unknown</td><td>2027-01-02</td></tr>
+<tr><td>ams-osram</td><td>Werkstudent *in (d/m/w) Im Bereich Softwareentwicklung - Activemq Monitoring</td><td>Unknown</td><td>2027-01-02</td></tr>
+<tr><td>Databricks Lakehouse</td><td>Software Engineer - New Grad (2027 Start) - Berlin</td><td>Berlin</td><td>2027-01-02</td></tr>
+<tr><td>VIE-INDIA</td><td>Software-entwickler C2-netzwerk (d/w/m) – Advanced Level</td><td>Ulm Area</td><td>2027-01-02</td></tr>
+<tr><td>Bechtle AG</td><td>Data Analyst (w/m/d)</td><td>Neckarsulm +1</td><td>2027-01-02</td></tr>
+<tr><td>Ivivamedical</td><td>Internship In Clinical Research (m/w/d), Home-based In Germany</td><td>Frankfurt Am Main</td><td>2027-01-02</td></tr>
+<tr><td>Xylem Inc.</td><td>Servicetechniker International Uv- Und Ozonanlagen (m/w/d)</td><td>Herford +1</td><td>2027-01-02</td></tr>
+<tr><td>KONE Corporation</td><td>Mechatroniker, Elektriker Als Servicetechniker Für Aufzüge</td><td>Hamburg</td><td>2027-01-02</td></tr>
 </table>
